@@ -1,0 +1,10 @@
+{
+    "name": "mavenbird/footwear-sample-data",
+    "description": "Footwear demo catalog",
+    "type": "magento2-module",
+    "license": "OSL-3.0",
+    "autoload": {
+        "files": ["registration.php"],
+        "psr-4": {"Mavenbird\\FootwearSampleData\\": ""}
+    }
+}

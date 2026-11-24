@@ -1,0 +1,1130 @@
+[
+  {
+    "sku": "ap-engine-oil-filter",
+    "name": "Engine Oil Filter",
+    "spec": "spin-on oil filter",
+    "price": 9.0,
+    "type": "configurable",
+    "department": "Auto Parts",
+    "category": "Engine/Filters",
+    "image": "/a/p/ap-engine-oil-filter_hero-photo.jpg",
+    "variants": [
+      "Hatchback",
+      "Sedan",
+      "SUV"
+    ]
+  },
+  {
+    "sku": "ap-panel-air-filter",
+    "name": "Panel Air Filter",
+    "spec": "pleated panel air filter",
+    "price": 14.0,
+    "type": "configurable",
+    "department": "Auto Parts",
+    "category": "Engine/Filters",
+    "image": "/a/p/ap-panel-air-filter_hero-photo.jpg",
+    "variants": [
+      "Hatchback",
+      "Sedan",
+      "SUV"
+    ]
+  },
+  {
+    "sku": "ap-cabin-pollen-filter",
+    "name": "Cabin Pollen Filter",
+    "spec": "pleated cabin filter",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Filters",
+    "image": "/a/p/ap-cabin-pollen-filter_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-inline-fuel-filter",
+    "name": "Inline Fuel Filter",
+    "spec": "metal inline fuel filter",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Filters",
+    "image": "/a/p/ap-inline-fuel-filter_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-performance-cone-air-filter",
+    "name": "Performance Cone Air Filter",
+    "spec": "red cone air filter",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Filters",
+    "image": "/a/p/ap-performance-cone-air-filter_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-filter-wrench",
+    "name": "Filter Wrench",
+    "spec": "steel oil filter wrench",
+    "price": 10.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Filters",
+    "image": "/a/p/ap-filter-wrench_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-iridium-spark-plugs-set",
+    "name": "Iridium Spark Plugs Set",
+    "spec": "four iridium spark plugs",
+    "price": 32.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Ignition & Belts",
+    "image": "/a/p/ap-iridium-spark-plugs-set_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-ignition-coil",
+    "name": "Ignition Coil",
+    "spec": "black ignition coil pack",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Ignition & Belts",
+    "image": "/a/p/ap-ignition-coil_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-serpentine-drive-belt",
+    "name": "Serpentine Drive Belt",
+    "spec": "ribbed serpentine belt coiled",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Ignition & Belts",
+    "image": "/a/p/ap-serpentine-drive-belt_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-timing-belt-kit",
+    "name": "Timing Belt Kit",
+    "spec": "timing belt with tensioner pulleys",
+    "price": 89.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Ignition & Belts",
+    "image": "/a/p/ap-timing-belt-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-spark-plug-wire-set",
+    "name": "Spark Plug Wire Set",
+    "spec": "set of ignition leads",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Ignition & Belts",
+    "image": "/a/p/ap-spark-plug-wire-set_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-glow-plugs-set",
+    "name": "Glow Plugs Set",
+    "spec": "four diesel glow plugs",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Ignition & Belts",
+    "image": "/a/p/ap-glow-plugs-set_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-ceramic-front-brake-pads",
+    "name": "Ceramic Front Brake Pads",
+    "spec": "set of ceramic brake pads",
+    "price": 45.0,
+    "type": "configurable",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension/Brakes",
+    "image": "/a/p/ap-ceramic-front-brake-pads_hero-photo.jpg",
+    "variants": [
+      "Hatchback",
+      "Sedan",
+      "SUV"
+    ]
+  },
+  {
+    "sku": "ap-vented-brake-disc",
+    "name": "Vented Brake Disc",
+    "spec": "vented brake rotor disc",
+    "price": 59.0,
+    "type": "configurable",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension/Brakes",
+    "image": "/a/p/ap-vented-brake-disc_hero-photo.jpg",
+    "variants": [
+      "Hatchback",
+      "Sedan",
+      "SUV"
+    ]
+  },
+  {
+    "sku": "ap-brake-fluid-dot-4",
+    "name": "Brake Fluid DOT 4",
+    "spec": "plain bottle of brake fluid",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension/Brakes",
+    "image": "/a/p/ap-brake-fluid-dot-4_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-brake-caliper",
+    "name": "Brake Caliper",
+    "spec": "remanufactured brake caliper",
+    "price": 79.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension/Brakes",
+    "image": "/a/p/ap-brake-caliper_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-rear-brake-shoes",
+    "name": "Rear Brake Shoes",
+    "spec": "pair of drum brake shoes",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension/Brakes",
+    "image": "/a/p/ap-rear-brake-shoes_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-brake-cleaner-spray",
+    "name": "Brake Cleaner Spray",
+    "spec": "plain aerosol of brake cleaner",
+    "price": 7.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension/Brakes",
+    "image": "/a/p/ap-brake-cleaner-spray_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-front-shock-absorber",
+    "name": "Front Shock Absorber",
+    "spec": "gas shock absorber strut",
+    "price": 69.0,
+    "type": "configurable",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension/Suspension",
+    "image": "/a/p/ap-front-shock-absorber_hero-photo.jpg",
+    "variants": [
+      "Hatchback",
+      "Sedan",
+      "SUV"
+    ]
+  },
+  {
+    "sku": "ap-coil-spring",
+    "name": "Coil Spring",
+    "spec": "red coil suspension spring",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension/Suspension",
+    "image": "/a/p/ap-coil-spring_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-control-arm",
+    "name": "Control Arm",
+    "spec": "lower control arm with bushings",
+    "price": 55.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension/Suspension",
+    "image": "/a/p/ap-control-arm_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-stabilizer-link",
+    "name": "Stabilizer Link",
+    "spec": "pair of stabilizer links",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension/Suspension",
+    "image": "/a/p/ap-stabilizer-link_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-ball-joint",
+    "name": "Ball Joint",
+    "spec": "suspension ball joint",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension/Suspension",
+    "image": "/a/p/ap-ball-joint_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-strut-mount-kit",
+    "name": "Strut Mount Kit",
+    "spec": "strut top mount with bearing",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension/Suspension",
+    "image": "/a/p/ap-strut-mount-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-12v-car-battery",
+    "name": "12V Car Battery",
+    "spec": "black 12V car battery",
+    "price": 119.0,
+    "type": "configurable",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting/Batteries & Electrical",
+    "image": "/a/p/ap-12v-car-battery_hero-photo.jpg",
+    "variants": [
+      "Hatchback",
+      "Sedan",
+      "SUV"
+    ]
+  },
+  {
+    "sku": "ap-jump-starter-pack",
+    "name": "Jump Starter Pack",
+    "spec": "portable jump starter with clamps",
+    "price": 79.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting/Batteries & Electrical",
+    "image": "/a/p/ap-jump-starter-pack_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-battery-charger",
+    "name": "Battery Charger",
+    "spec": "smart battery charger with clamps",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting/Batteries & Electrical",
+    "image": "/a/p/ap-battery-charger_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-alternator",
+    "name": "Alternator",
+    "spec": "remanufactured alternator",
+    "price": 149.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting/Batteries & Electrical",
+    "image": "/a/p/ap-alternator_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-starter-motor",
+    "name": "Starter Motor",
+    "spec": "starter motor",
+    "price": 129.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting/Batteries & Electrical",
+    "image": "/a/p/ap-starter-motor_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-fuse-assortment-kit",
+    "name": "Fuse Assortment Kit",
+    "spec": "box of assorted blade fuses",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting/Batteries & Electrical",
+    "image": "/a/p/ap-fuse-assortment-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-led-headlight-bulbs",
+    "name": "LED Headlight Bulbs",
+    "spec": "pair of LED headlight bulbs",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting/Lighting",
+    "image": "/a/p/ap-led-headlight-bulbs_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-halogen-h4-bulbs",
+    "name": "Halogen H4 Bulbs",
+    "spec": "pair of halogen bulbs",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting/Lighting",
+    "image": "/a/p/ap-halogen-h4-bulbs_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-tail-light-assembly",
+    "name": "Tail Light Assembly",
+    "spec": "red tail light assembly",
+    "price": 79.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting/Lighting",
+    "image": "/a/p/ap-tail-light-assembly_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-led-fog-lights",
+    "name": "LED Fog Lights",
+    "spec": "pair of round fog lights",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting/Lighting",
+    "image": "/a/p/ap-led-fog-lights_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-interior-led-kit",
+    "name": "Interior LED Kit",
+    "spec": "set of small LED interior bulbs",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting/Lighting",
+    "image": "/a/p/ap-interior-led-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-work-light-bar",
+    "name": "Work Light Bar",
+    "spec": "LED light bar",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting/Lighting",
+    "image": "/a/p/ap-work-light-bar_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-fully-synthetic-engine-oil-5w-30",
+    "name": "Fully Synthetic Engine Oil 5W-30",
+    "spec": "plain jug of motor oil",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Care & Accessories/Fluids & Care",
+    "image": "/a/p/ap-fully-synthetic-engine-oil-5w-30_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-coolant-antifreeze",
+    "name": "Coolant Antifreeze",
+    "spec": "plain jug of green coolant",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Care & Accessories/Fluids & Care",
+    "image": "/a/p/ap-coolant-antifreeze_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-windscreen-washer-fluid",
+    "name": "Windscreen Washer Fluid",
+    "spec": "plain jug of blue washer fluid",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Care & Accessories/Fluids & Care",
+    "image": "/a/p/ap-windscreen-washer-fluid_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-car-shampoo",
+    "name": "Car Shampoo",
+    "spec": "plain bottle of car shampoo",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Care & Accessories/Fluids & Care",
+    "image": "/a/p/ap-car-shampoo_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-microfibre-cloths-pack",
+    "name": "Microfibre Cloths Pack",
+    "spec": "stack of microfibre cloths",
+    "price": 10.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Care & Accessories/Fluids & Care",
+    "image": "/a/p/ap-microfibre-cloths-pack_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-tyre-shine-spray",
+    "name": "Tyre Shine Spray",
+    "spec": "plain spray bottle",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Care & Accessories/Fluids & Care",
+    "image": "/a/p/ap-tyre-shine-spray_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-all-weather-floor-mats",
+    "name": "All-Weather Floor Mats",
+    "spec": "set of black rubber floor mats",
+    "price": 45.0,
+    "type": "configurable",
+    "department": "Auto Parts",
+    "category": "Care & Accessories/Interior & Tools",
+    "image": "/a/p/ap-all-weather-floor-mats_hero-photo.jpg",
+    "variants": [
+      "Hatchback",
+      "Sedan",
+      "SUV"
+    ]
+  },
+  {
+    "sku": "ap-seat-covers-set",
+    "name": "Seat Covers Set",
+    "spec": "grey fabric seat covers",
+    "price": 69.0,
+    "type": "configurable",
+    "department": "Auto Parts",
+    "category": "Care & Accessories/Interior & Tools",
+    "image": "/a/p/ap-seat-covers-set_hero-photo.jpg",
+    "variants": [
+      "Hatchback",
+      "Sedan",
+      "SUV"
+    ]
+  },
+  {
+    "sku": "ap-wiper-blades-pair",
+    "name": "Wiper Blades Pair",
+    "spec": "pair of flat wiper blades",
+    "price": 22.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Care & Accessories/Interior & Tools",
+    "image": "/a/p/ap-wiper-blades-pair_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-digital-tyre-inflator",
+    "name": "Digital Tyre Inflator",
+    "spec": "portable tyre inflator",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Care & Accessories/Interior & Tools",
+    "image": "/a/p/ap-digital-tyre-inflator_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-socket-wrench-set",
+    "name": "Socket Wrench Set",
+    "spec": "socket set in case",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Care & Accessories/Interior & Tools",
+    "image": "/a/p/ap-socket-wrench-set_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-phone-car-mount",
+    "name": "Phone Car Mount",
+    "spec": "black dashboard phone mount",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Care & Accessories/Interior & Tools",
+    "image": "/a/p/ap-phone-car-mount_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-aluminium-radiator",
+    "name": "Aluminium Radiator",
+    "spec": "aluminium radiator",
+    "price": 129.0,
+    "type": "configurable",
+    "department": "Auto Parts",
+    "category": "Engine/Cooling",
+    "image": "/a/p/ap-aluminium-radiator_hero-photo.jpg",
+    "variants": [
+      "Hatchback",
+      "Sedan",
+      "SUV"
+    ]
+  },
+  {
+    "sku": "ap-water-pump",
+    "name": "Water Pump",
+    "spec": "water pump with gasket",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Cooling",
+    "image": "/a/p/ap-water-pump_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-thermostat-housing",
+    "name": "Thermostat Housing",
+    "spec": "thermostat with housing",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Cooling",
+    "image": "/a/p/ap-thermostat-housing_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-radiator-hose-kit",
+    "name": "Radiator Hose Kit",
+    "spec": "set of rubber hoses",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Cooling",
+    "image": "/a/p/ap-radiator-hose-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-electric-cooling-fan",
+    "name": "Electric Cooling Fan",
+    "spec": "radiator cooling fan",
+    "price": 89.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Cooling",
+    "image": "/a/p/ap-electric-cooling-fan_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-radiator-cap",
+    "name": "Radiator Cap",
+    "spec": "radiator pressure cap",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Cooling",
+    "image": "/a/p/ap-radiator-cap_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-catalytic-converter",
+    "name": "Catalytic Converter",
+    "spec": "catalytic converter",
+    "price": 249.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Exhaust",
+    "image": "/a/p/ap-catalytic-converter_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-rear-silencer",
+    "name": "Rear Silencer",
+    "spec": "stainless rear silencer",
+    "price": 99.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Exhaust",
+    "image": "/a/p/ap-rear-silencer_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-exhaust-gasket-set",
+    "name": "Exhaust Gasket Set",
+    "spec": "set of exhaust gaskets",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Exhaust",
+    "image": "/a/p/ap-exhaust-gasket-set_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-oxygen-sensor",
+    "name": "Oxygen Sensor",
+    "spec": "lambda oxygen sensor",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Exhaust",
+    "image": "/a/p/ap-oxygen-sensor_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-exhaust-clamp",
+    "name": "Exhaust Clamp",
+    "spec": "stainless exhaust clamp",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Exhaust",
+    "image": "/a/p/ap-exhaust-clamp_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-stainless-exhaust-tip",
+    "name": "Stainless Exhaust Tip",
+    "spec": "polished exhaust tip",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Engine/Exhaust",
+    "image": "/a/p/ap-stainless-exhaust-tip_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-tie-rod-end",
+    "name": "Tie Rod End",
+    "spec": "tie rod end",
+    "price": 22.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension/Steering",
+    "image": "/a/p/ap-tie-rod-end_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-power-steering-pump",
+    "name": "Power Steering Pump",
+    "spec": "power steering pump",
+    "price": 129.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension/Steering",
+    "image": "/a/p/ap-power-steering-pump_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-steering-rack-boot",
+    "name": "Steering Rack Boot",
+    "spec": "rubber rack boot",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension/Steering",
+    "image": "/a/p/ap-steering-rack-boot_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-leather-steering-wheel-cover",
+    "name": "Leather Steering Wheel Cover",
+    "spec": "black leather wheel cover",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension/Steering",
+    "image": "/a/p/ap-leather-steering-wheel-cover_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-wheel-bearing-hub",
+    "name": "Wheel Bearing Hub",
+    "spec": "wheel bearing hub assembly",
+    "price": 69.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension/Steering",
+    "image": "/a/p/ap-wheel-bearing-hub_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-cv-joint-kit",
+    "name": "CV Joint Kit",
+    "spec": "CV joint with boot",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension/Steering",
+    "image": "/a/p/ap-cv-joint-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-all-season-tyre-15-inch",
+    "name": "All-Season Tyre 15-inch",
+    "spec": "black all-season car tyre",
+    "price": 79.0,
+    "type": "configurable",
+    "department": "Auto Parts",
+    "category": "Wheels & Tyres/Tyres",
+    "image": "/a/p/ap-all-season-tyre-15-inch_hero-photo.jpg",
+    "variants": [
+      "Hatchback",
+      "Sedan",
+      "SUV"
+    ]
+  },
+  {
+    "sku": "ap-performance-tyre-17-inch",
+    "name": "Performance Tyre 17-inch",
+    "spec": "low-profile tyre",
+    "price": 119.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Wheels & Tyres/Tyres",
+    "image": "/a/p/ap-performance-tyre-17-inch_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-all-terrain-suv-tyre",
+    "name": "All-Terrain SUV Tyre",
+    "spec": "chunky all-terrain tyre",
+    "price": 149.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Wheels & Tyres/Tyres",
+    "image": "/a/p/ap-all-terrain-suv-tyre_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-puncture-repair-kit",
+    "name": "Puncture Repair Kit",
+    "spec": "tyre repair kit",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Wheels & Tyres/Tyres",
+    "image": "/a/p/ap-puncture-repair-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-digital-tyre-pressure-gauge",
+    "name": "Digital Tyre Pressure Gauge",
+    "spec": "digital tyre gauge",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Wheels & Tyres/Tyres",
+    "image": "/a/p/ap-digital-tyre-pressure-gauge_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-valve-caps-set",
+    "name": "Valve Caps Set",
+    "spec": "four chrome valve caps",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Wheels & Tyres/Tyres",
+    "image": "/a/p/ap-valve-caps-set_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-alloy-wheel-16-inch",
+    "name": "Alloy Wheel 16-inch",
+    "spec": "silver five-spoke alloy wheel",
+    "price": 129.0,
+    "type": "configurable",
+    "department": "Auto Parts",
+    "category": "Wheels & Tyres/Wheels",
+    "image": "/a/p/ap-alloy-wheel-16-inch_hero-photo.jpg",
+    "variants": [
+      "Hatchback",
+      "Sedan",
+      "SUV"
+    ]
+  },
+  {
+    "sku": "ap-steel-wheel",
+    "name": "Steel Wheel",
+    "spec": "black steel wheel",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Wheels & Tyres/Wheels",
+    "image": "/a/p/ap-steel-wheel_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-wheel-trims-set",
+    "name": "Wheel Trims Set",
+    "spec": "four silver wheel trims",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Wheels & Tyres/Wheels",
+    "image": "/a/p/ap-wheel-trims-set_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-locking-wheel-nuts",
+    "name": "Locking Wheel Nuts",
+    "spec": "locking wheel nuts with key",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Wheels & Tyres/Wheels",
+    "image": "/a/p/ap-locking-wheel-nuts_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-lug-nut-set",
+    "name": "Lug Nut Set",
+    "spec": "twenty chrome lug nuts",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Wheels & Tyres/Wheels",
+    "image": "/a/p/ap-lug-nut-set_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-spare-wheel-cover",
+    "name": "Spare Wheel Cover",
+    "spec": "black spare wheel cover",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Wheels & Tyres/Wheels",
+    "image": "/a/p/ap-spare-wheel-cover_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-parking-sensor-kit",
+    "name": "Parking Sensor Kit",
+    "spec": "four parking sensors with buzzer",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting/Sensors",
+    "image": "/a/p/ap-parking-sensor-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-reversing-camera",
+    "name": "Reversing Camera",
+    "spec": "small reversing camera",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting/Sensors",
+    "image": "/a/p/ap-reversing-camera_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-dash-cam",
+    "name": "Dash Cam",
+    "spec": "compact dash camera, screen off",
+    "price": 79.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting/Sensors",
+    "image": "/a/p/ap-dash-cam_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-obd2-diagnostic-scanner",
+    "name": "OBD2 Diagnostic Scanner",
+    "spec": "handheld OBD scanner, screen off",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting/Sensors",
+    "image": "/a/p/ap-obd2-diagnostic-scanner_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-abs-wheel-speed-sensor",
+    "name": "ABS Wheel Speed Sensor",
+    "spec": "ABS sensor with cable",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting/Sensors",
+    "image": "/a/p/ap-abs-wheel-speed-sensor_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-maf-sensor",
+    "name": "MAF Sensor",
+    "spec": "mass airflow sensor",
+    "price": 69.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting/Sensors",
+    "image": "/a/p/ap-maf-sensor_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-side-mirror-assembly",
+    "name": "Side Mirror Assembly",
+    "spec": "black side mirror",
+    "price": 69.0,
+    "type": "configurable",
+    "department": "Auto Parts",
+    "category": "Body & Exterior/Body Parts",
+    "image": "/a/p/ap-side-mirror-assembly_hero-photo.jpg",
+    "variants": [
+      "Hatchback",
+      "Sedan",
+      "SUV"
+    ]
+  },
+  {
+    "sku": "ap-front-bumper-grille",
+    "name": "Front Bumper Grille",
+    "spec": "black mesh grille",
+    "price": 89.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Body & Exterior/Body Parts",
+    "image": "/a/p/ap-front-bumper-grille_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-door-handle",
+    "name": "Door Handle",
+    "spec": "black exterior door handle",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Body & Exterior/Body Parts",
+    "image": "/a/p/ap-door-handle_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-bonnet-gas-struts",
+    "name": "Bonnet Gas Struts",
+    "spec": "pair of gas struts",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Body & Exterior/Body Parts",
+    "image": "/a/p/ap-bonnet-gas-struts_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-mud-flaps-set",
+    "name": "Mud Flaps Set",
+    "spec": "set of black mud flaps",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Body & Exterior/Body Parts",
+    "image": "/a/p/ap-mud-flaps-set_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-roof-rack-cross-bars",
+    "name": "Roof Rack Cross Bars",
+    "spec": "aluminium roof bars",
+    "price": 149.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Body & Exterior/Body Parts",
+    "image": "/a/p/ap-roof-rack-cross-bars_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-car-emergency-kit",
+    "name": "Car Emergency Kit",
+    "spec": "roadside emergency kit bag",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Care & Accessories/Emergency & Travel",
+    "image": "/a/p/ap-car-emergency-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-tow-rope",
+    "name": "Tow Rope",
+    "spec": "coiled tow strap",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Care & Accessories/Emergency & Travel",
+    "image": "/a/p/ap-tow-rope_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-booster-cables",
+    "name": "Booster Cables",
+    "spec": "coiled jump leads",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Care & Accessories/Emergency & Travel",
+    "image": "/a/p/ap-booster-cables_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-warning-triangle",
+    "name": "Warning Triangle",
+    "spec": "red warning triangle",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Care & Accessories/Emergency & Travel",
+    "image": "/a/p/ap-warning-triangle_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-car-fire-extinguisher",
+    "name": "Car Fire Extinguisher",
+    "spec": "small red extinguisher",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Care & Accessories/Emergency & Travel",
+    "image": "/a/p/ap-car-fire-extinguisher_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-boot-organiser",
+    "name": "Boot Organiser",
+    "spec": "black boot organiser",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Auto Parts",
+    "category": "Care & Accessories/Emergency & Travel",
+    "image": "/a/p/ap-boot-organiser_hero-photo.jpg"
+  },
+  {
+    "sku": "ap-bundle-engine",
+    "name": "Build Your Own Engine Set",
+    "type": "bundle",
+    "department": "Auto Parts",
+    "category": "Engine",
+    "image": "/a/p/ap-cabin-pollen-filter_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "ap-set-engine",
+    "name": "Engine Essentials Collection",
+    "type": "grouped",
+    "department": "Auto Parts",
+    "category": "Engine",
+    "image": "/a/p/ap-cabin-pollen-filter_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "ap-bundle-brakes-suspension",
+    "name": "Build Your Own Brakes & Suspension Set",
+    "type": "bundle",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension",
+    "image": "/a/p/ap-brake-fluid-dot-4_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "ap-set-brakes-suspension",
+    "name": "Brakes & Suspension Essentials Collection",
+    "type": "grouped",
+    "department": "Auto Parts",
+    "category": "Brakes & Suspension",
+    "image": "/a/p/ap-brake-fluid-dot-4_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "ap-bundle-electrical-lighting",
+    "name": "Build Your Own Electrical & Lighting Set",
+    "type": "bundle",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting",
+    "image": "/a/p/ap-jump-starter-pack_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "ap-set-electrical-lighting",
+    "name": "Electrical & Lighting Essentials Collection",
+    "type": "grouped",
+    "department": "Auto Parts",
+    "category": "Electrical & Lighting",
+    "image": "/a/p/ap-jump-starter-pack_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "ap-bundle-care-accessories",
+    "name": "Build Your Own Care & Accessories Set",
+    "type": "bundle",
+    "department": "Auto Parts",
+    "category": "Care & Accessories",
+    "image": "/a/p/ap-fully-synthetic-engine-oil-5w-30_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "ap-set-care-accessories",
+    "name": "Care & Accessories Essentials Collection",
+    "type": "grouped",
+    "department": "Auto Parts",
+    "category": "Care & Accessories",
+    "image": "/a/p/ap-fully-synthetic-engine-oil-5w-30_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "ap-bundle-wheels-tyres",
+    "name": "Build Your Own Wheels & Tyres Set",
+    "type": "bundle",
+    "department": "Auto Parts",
+    "category": "Wheels & Tyres",
+    "image": "/a/p/ap-performance-tyre-17-inch_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "ap-set-wheels-tyres",
+    "name": "Wheels & Tyres Essentials Collection",
+    "type": "grouped",
+    "department": "Auto Parts",
+    "category": "Wheels & Tyres",
+    "image": "/a/p/ap-performance-tyre-17-inch_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "ap-bundle-body-exterior",
+    "name": "Build Your Own Body & Exterior Set",
+    "type": "bundle",
+    "department": "Auto Parts",
+    "category": "Body & Exterior",
+    "image": "/a/p/ap-front-bumper-grille_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "ap-set-body-exterior",
+    "name": "Body & Exterior Essentials Collection",
+    "type": "grouped",
+    "department": "Auto Parts",
+    "category": "Body & Exterior",
+    "image": "/a/p/ap-front-bumper-grille_hero-photo.jpg",
+    "price": 0.0
+  }
+]

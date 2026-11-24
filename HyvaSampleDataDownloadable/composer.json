@@ -1,0 +1,30 @@
+{
+    "name": "mavenbird/hyva-sample-data-downloadable",
+    "description": "Mavenbird Hyvä Sample Data for Downloadable Products",
+    "type": "magento2-module",
+    "license": "OSL-3.0",
+    "require": {
+        "php": "~8.0.0||~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
+        "magento/framework": "*",
+        "magento/module-catalog": "*",
+        "magento/module-downloadable": "*",
+        "magento/module-sample-data": "*",
+        "mavenbird/hyva-sample-data-catalog": "*",
+        "mavenbird/hyva-sample-data-media": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Mavenbird\\HyvaSampleDataDownloadable\\": ""
+        }
+    },
+    "version": "1.0.0",
+    "authors": [
+        {
+            "name": "Mavenbird Technologies",
+            "homepage": "https://www.mavenbird.com"
+        }
+    ]
+}

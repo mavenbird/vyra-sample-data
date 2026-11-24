@@ -1,0 +1,1163 @@
+[
+  {
+    "sku": "wn-stonebridge-cabernet-sauvignon",
+    "name": "Stonebridge Cabernet Sauvignon",
+    "spec": "bottle of deep red cabernet sauvignon with plain cream label",
+    "price": 24.0,
+    "type": "configurable",
+    "department": "Wine",
+    "category": "Red Wine/Cabernet & Bordeaux Blends",
+    "image": "/w/n/wn-stonebridge-cabernet-sauvignon_hero-photo.jpg",
+    "variants": [
+      "375 ml",
+      "750 ml",
+      "1.5 L"
+    ]
+  },
+  {
+    "sku": "wn-ridgeline-reserve-cabernet",
+    "name": "Ridgeline Reserve Cabernet",
+    "spec": "dark bottle of reserve red wine with plain black label",
+    "price": 42.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Red Wine/Cabernet & Bordeaux Blends",
+    "image": "/w/n/wn-ridgeline-reserve-cabernet_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-valley-floor-bordeaux-blend",
+    "name": "Valley Floor Bordeaux Blend",
+    "spec": "bottle of red bordeaux-style blend",
+    "price": 28.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Red Wine/Cabernet & Bordeaux Blends",
+    "image": "/w/n/wn-valley-floor-bordeaux-blend_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-old-oak-merlot",
+    "name": "Old Oak Merlot",
+    "spec": "bottle of merlot red wine",
+    "price": 19.0,
+    "type": "configurable",
+    "department": "Wine",
+    "category": "Red Wine/Cabernet & Bordeaux Blends",
+    "image": "/w/n/wn-old-oak-merlot_hero-photo.jpg",
+    "variants": [
+      "375 ml",
+      "750 ml",
+      "1.5 L"
+    ]
+  },
+  {
+    "sku": "wn-hillcrest-cabernet-franc",
+    "name": "Hillcrest Cabernet Franc",
+    "spec": "bottle of cabernet franc",
+    "price": 26.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Red Wine/Cabernet & Bordeaux Blends",
+    "image": "/w/n/wn-hillcrest-cabernet-franc_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-twin-rivers-red-blend",
+    "name": "Twin Rivers Red Blend",
+    "spec": "bottle of everyday red blend",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Red Wine/Cabernet & Bordeaux Blends",
+    "image": "/w/n/wn-twin-rivers-red-blend_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-coastal-fog-pinot-noir",
+    "name": "Coastal Fog Pinot Noir",
+    "spec": "burgundy-shaped bottle of pinot noir",
+    "price": 29.0,
+    "type": "configurable",
+    "department": "Wine",
+    "category": "Red Wine/Pinot Noir & Light Reds",
+    "image": "/w/n/wn-coastal-fog-pinot-noir_hero-photo.jpg",
+    "variants": [
+      "375 ml",
+      "750 ml",
+      "1.5 L"
+    ]
+  },
+  {
+    "sku": "wn-misty-slope-pinot-noir-reserve",
+    "name": "Misty Slope Pinot Noir Reserve",
+    "spec": "burgundy bottle with plain white label",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Red Wine/Pinot Noir & Light Reds",
+    "image": "/w/n/wn-misty-slope-pinot-noir-reserve_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-garden-hill-gamay",
+    "name": "Garden Hill Gamay",
+    "spec": "bottle of light red gamay",
+    "price": 18.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Red Wine/Pinot Noir & Light Reds",
+    "image": "/w/n/wn-garden-hill-gamay_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-northfield-grenache",
+    "name": "Northfield Grenache",
+    "spec": "bottle of grenache",
+    "price": 21.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Red Wine/Pinot Noir & Light Reds",
+    "image": "/w/n/wn-northfield-grenache_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-little-vale-chilled-red",
+    "name": "Little Vale Chilled Red",
+    "spec": "bottle of light chillable red",
+    "price": 16.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Red Wine/Pinot Noir & Light Reds",
+    "image": "/w/n/wn-little-vale-chilled-red_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-copper-ridge-zinfandel",
+    "name": "Copper Ridge Zinfandel",
+    "spec": "bottle of zinfandel",
+    "price": 23.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Red Wine/Pinot Noir & Light Reds",
+    "image": "/w/n/wn-copper-ridge-zinfandel_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-red-earth-shiraz",
+    "name": "Red Earth Shiraz",
+    "spec": "bottle of shiraz",
+    "price": 22.0,
+    "type": "configurable",
+    "department": "Wine",
+    "category": "Red Wine/Shiraz & Bold Reds",
+    "image": "/w/n/wn-red-earth-shiraz_hero-photo.jpg",
+    "variants": [
+      "375 ml",
+      "750 ml",
+      "1.5 L"
+    ]
+  },
+  {
+    "sku": "wn-sunbaked-malbec",
+    "name": "Sunbaked Malbec",
+    "spec": "bottle of malbec",
+    "price": 20.0,
+    "type": "configurable",
+    "department": "Wine",
+    "category": "Red Wine/Shiraz & Bold Reds",
+    "image": "/w/n/wn-sunbaked-malbec_hero-photo.jpg",
+    "variants": [
+      "375 ml",
+      "750 ml",
+      "1.5 L"
+    ]
+  },
+  {
+    "sku": "wn-iron-gate-tempranillo",
+    "name": "Iron Gate Tempranillo",
+    "spec": "bottle of tempranillo",
+    "price": 24.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Red Wine/Shiraz & Bold Reds",
+    "image": "/w/n/wn-iron-gate-tempranillo_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-highland-syrah",
+    "name": "Highland Syrah",
+    "spec": "bottle of syrah",
+    "price": 27.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Red Wine/Shiraz & Bold Reds",
+    "image": "/w/n/wn-highland-syrah_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-fireside-petite-sirah",
+    "name": "Fireside Petite Sirah",
+    "spec": "bottle of inky petite sirah",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Red Wine/Shiraz & Bold Reds",
+    "image": "/w/n/wn-fireside-petite-sirah_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-terrace-sangiovese",
+    "name": "Terrace Sangiovese",
+    "spec": "bottle of sangiovese",
+    "price": 21.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Red Wine/Shiraz & Bold Reds",
+    "image": "/w/n/wn-terrace-sangiovese_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-golden-valley-chardonnay",
+    "name": "Golden Valley Chardonnay",
+    "spec": "bottle of golden chardonnay",
+    "price": 21.0,
+    "type": "configurable",
+    "department": "Wine",
+    "category": "White Wine/Chardonnay",
+    "image": "/w/n/wn-golden-valley-chardonnay_hero-photo.jpg",
+    "variants": [
+      "375 ml",
+      "750 ml",
+      "1.5 L"
+    ]
+  },
+  {
+    "sku": "wn-lakeside-unoaked-chardonnay",
+    "name": "Lakeside Unoaked Chardonnay",
+    "spec": "clear bottle of pale chardonnay",
+    "price": 18.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "White Wine/Chardonnay",
+    "image": "/w/n/wn-lakeside-unoaked-chardonnay_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-hilltop-reserve-chardonnay",
+    "name": "Hilltop Reserve Chardonnay",
+    "spec": "bottle of reserve chardonnay",
+    "price": 38.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "White Wine/Chardonnay",
+    "image": "/w/n/wn-hilltop-reserve-chardonnay_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-chalk-hill-white-burgundy-style",
+    "name": "Chalk Hill White Burgundy Style",
+    "spec": "burgundy bottle of white wine",
+    "price": 32.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "White Wine/Chardonnay",
+    "image": "/w/n/wn-chalk-hill-white-burgundy-style_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-sunny-fields-chardonnay",
+    "name": "Sunny Fields Chardonnay",
+    "spec": "bottle of everyday chardonnay",
+    "price": 14.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "White Wine/Chardonnay",
+    "image": "/w/n/wn-sunny-fields-chardonnay_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-barrel-room-chardonnay",
+    "name": "Barrel Room Chardonnay",
+    "spec": "bottle of barrel-fermented chardonnay",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "White Wine/Chardonnay",
+    "image": "/w/n/wn-barrel-room-chardonnay_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-seabreeze-sauvignon-blanc",
+    "name": "Seabreeze Sauvignon Blanc",
+    "spec": "clear bottle of pale sauvignon blanc",
+    "price": 17.0,
+    "type": "configurable",
+    "department": "Wine",
+    "category": "White Wine/Crisp Whites",
+    "image": "/w/n/wn-seabreeze-sauvignon-blanc_hero-photo.jpg",
+    "variants": [
+      "375 ml",
+      "750 ml",
+      "1.5 L"
+    ]
+  },
+  {
+    "sku": "wn-riverbend-pinot-grigio",
+    "name": "Riverbend Pinot Grigio",
+    "spec": "bottle of pinot grigio",
+    "price": 15.0,
+    "type": "configurable",
+    "department": "Wine",
+    "category": "White Wine/Crisp Whites",
+    "image": "/w/n/wn-riverbend-pinot-grigio_hero-photo.jpg",
+    "variants": [
+      "375 ml",
+      "750 ml",
+      "1.5 L"
+    ]
+  },
+  {
+    "sku": "wn-stone-terrace-riesling",
+    "name": "Stone Terrace Riesling",
+    "spec": "tall flute bottle of riesling",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "White Wine/Crisp Whites",
+    "image": "/w/n/wn-stone-terrace-riesling_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-harbour-albarino",
+    "name": "Harbour Albarino",
+    "spec": "bottle of albarino",
+    "price": 22.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "White Wine/Crisp Whites",
+    "image": "/w/n/wn-harbour-albarino_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-meadow-gruner-veltliner",
+    "name": "Meadow Gruner Veltliner",
+    "spec": "bottle of gruner veltliner",
+    "price": 20.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "White Wine/Crisp Whites",
+    "image": "/w/n/wn-meadow-gruner-veltliner_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-clearwater-vermentino",
+    "name": "Clearwater Vermentino",
+    "spec": "bottle of vermentino",
+    "price": 18.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "White Wine/Crisp Whites",
+    "image": "/w/n/wn-clearwater-vermentino_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-orchard-gewurztraminer",
+    "name": "Orchard Gewurztraminer",
+    "spec": "flute bottle of gewurztraminer",
+    "price": 21.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "White Wine/Aromatic Whites",
+    "image": "/w/n/wn-orchard-gewurztraminer_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-blossom-viognier",
+    "name": "Blossom Viognier",
+    "spec": "bottle of viognier",
+    "price": 23.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "White Wine/Aromatic Whites",
+    "image": "/w/n/wn-blossom-viognier_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-sweet-valley-moscato",
+    "name": "Sweet Valley Moscato",
+    "spec": "bottle of moscato",
+    "price": 14.0,
+    "type": "configurable",
+    "department": "Wine",
+    "category": "White Wine/Aromatic Whites",
+    "image": "/w/n/wn-sweet-valley-moscato_hero-photo.jpg",
+    "variants": [
+      "375 ml",
+      "750 ml",
+      "1.5 L"
+    ]
+  },
+  {
+    "sku": "wn-honeyfield-chenin-blanc",
+    "name": "Honeyfield Chenin Blanc",
+    "spec": "bottle of chenin blanc",
+    "price": 17.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "White Wine/Aromatic Whites",
+    "image": "/w/n/wn-honeyfield-chenin-blanc_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-garden-path-torrontes",
+    "name": "Garden Path Torrontes",
+    "spec": "bottle of torrontes",
+    "price": 16.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "White Wine/Aromatic Whites",
+    "image": "/w/n/wn-garden-path-torrontes_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-amber-skin-contact-white",
+    "name": "Amber Skin-Contact White",
+    "spec": "bottle of amber orange wine",
+    "price": 26.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "White Wine/Aromatic Whites",
+    "image": "/w/n/wn-amber-skin-contact-white_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-provence-style-dry-rose",
+    "name": "Provence Style Dry Rose",
+    "spec": "clear bottle of pale pink rose",
+    "price": 19.0,
+    "type": "configurable",
+    "department": "Wine",
+    "category": "Rose & Sparkling/Rose",
+    "image": "/w/n/wn-provence-style-dry-rose_hero-photo.jpg",
+    "variants": [
+      "375 ml",
+      "750 ml",
+      "1.5 L"
+    ]
+  },
+  {
+    "sku": "wn-summer-garden-rose",
+    "name": "Summer Garden Rose",
+    "spec": "bottle of salmon pink rose",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Rose & Sparkling/Rose",
+    "image": "/w/n/wn-summer-garden-rose_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-sunset-grenache-rose",
+    "name": "Sunset Grenache Rose",
+    "spec": "bottle of rose",
+    "price": 17.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Rose & Sparkling/Rose",
+    "image": "/w/n/wn-sunset-grenache-rose_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-blush-zinfandel",
+    "name": "Blush Zinfandel",
+    "spec": "bottle of blush wine",
+    "price": 13.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Rose & Sparkling/Rose",
+    "image": "/w/n/wn-blush-zinfandel_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-rose-magnum-party-bottle",
+    "name": "Rose Magnum Party Bottle",
+    "spec": "large magnum bottle of pink rose",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Rose & Sparkling/Rose",
+    "image": "/w/n/wn-rose-magnum-party-bottle_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-sparkling-rose-brut",
+    "name": "Sparkling Rose Brut",
+    "spec": "champagne-style bottle of sparkling rose with foil",
+    "price": 26.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Rose & Sparkling/Rose",
+    "image": "/w/n/wn-sparkling-rose-brut_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-traditional-method-brut",
+    "name": "Traditional Method Brut",
+    "spec": "sparkling wine bottle with gold foil",
+    "price": 32.0,
+    "type": "configurable",
+    "department": "Wine",
+    "category": "Rose & Sparkling/Sparkling",
+    "image": "/w/n/wn-traditional-method-brut_hero-photo.jpg",
+    "variants": [
+      "375 ml",
+      "750 ml",
+      "1.5 L"
+    ]
+  },
+  {
+    "sku": "wn-celebration-prosecco-style",
+    "name": "Celebration Prosecco Style",
+    "spec": "sparkling wine bottle with silver foil",
+    "price": 16.0,
+    "type": "configurable",
+    "department": "Wine",
+    "category": "Rose & Sparkling/Sparkling",
+    "image": "/w/n/wn-celebration-prosecco-style_hero-photo.jpg",
+    "variants": [
+      "375 ml",
+      "750 ml",
+      "1.5 L"
+    ]
+  },
+  {
+    "sku": "wn-blanc-de-blancs-reserve",
+    "name": "Blanc de Blancs Reserve",
+    "spec": "sparkling bottle with cream foil",
+    "price": 48.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Rose & Sparkling/Sparkling",
+    "image": "/w/n/wn-blanc-de-blancs-reserve_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-sparkling-moscato",
+    "name": "Sparkling Moscato",
+    "spec": "sparkling bottle with pink foil",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Rose & Sparkling/Sparkling",
+    "image": "/w/n/wn-sparkling-moscato_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-cava-style-brut-nature",
+    "name": "Cava Style Brut Nature",
+    "spec": "sparkling bottle with black foil",
+    "price": 18.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Rose & Sparkling/Sparkling",
+    "image": "/w/n/wn-cava-style-brut-nature_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-mini-sparkling-4-pack",
+    "name": "Mini Sparkling 4-Pack",
+    "spec": "four small sparkling wine bottles",
+    "price": 22.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Rose & Sparkling/Sparkling",
+    "image": "/w/n/wn-mini-sparkling-4-pack_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-tawny-port-style-10-year",
+    "name": "Tawny Port Style 10 Year",
+    "spec": "bottle of tawny fortified wine",
+    "price": 34.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Fortified & Dessert/Fortified",
+    "image": "/w/n/wn-tawny-port-style-10-year_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-ruby-port-style",
+    "name": "Ruby Port Style",
+    "spec": "bottle of ruby fortified wine",
+    "price": 22.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Fortified & Dessert/Fortified",
+    "image": "/w/n/wn-ruby-port-style_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-fino-dry-sherry-style",
+    "name": "Fino Dry Sherry Style",
+    "spec": "bottle of pale dry sherry-style wine",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Fortified & Dessert/Fortified",
+    "image": "/w/n/wn-fino-dry-sherry-style_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-cream-sherry-style",
+    "name": "Cream Sherry Style",
+    "spec": "bottle of dark sweet sherry-style wine",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Fortified & Dessert/Fortified",
+    "image": "/w/n/wn-cream-sherry-style_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-madeira-style-reserve",
+    "name": "Madeira Style Reserve",
+    "spec": "bottle of madeira-style wine",
+    "price": 36.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Fortified & Dessert/Fortified",
+    "image": "/w/n/wn-madeira-style-reserve_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-sweet-vermouth",
+    "name": "Sweet Vermouth",
+    "spec": "bottle of red vermouth",
+    "price": 16.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Fortified & Dessert/Fortified",
+    "image": "/w/n/wn-sweet-vermouth_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-late-harvest-riesling",
+    "name": "Late Harvest Riesling",
+    "spec": "half bottle of golden dessert wine",
+    "price": 24.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Fortified & Dessert/Dessert Wine",
+    "image": "/w/n/wn-late-harvest-riesling_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-ice-wine-style",
+    "name": "Ice Wine Style",
+    "spec": "slim half bottle of ice wine",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Fortified & Dessert/Dessert Wine",
+    "image": "/w/n/wn-ice-wine-style_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-botrytis-semillon",
+    "name": "Botrytis Semillon",
+    "spec": "half bottle of amber dessert wine",
+    "price": 32.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Fortified & Dessert/Dessert Wine",
+    "image": "/w/n/wn-botrytis-semillon_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-muscat-dessert-wine",
+    "name": "Muscat Dessert Wine",
+    "spec": "half bottle of muscat",
+    "price": 21.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Fortified & Dessert/Dessert Wine",
+    "image": "/w/n/wn-muscat-dessert-wine_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-red-dessert-wine",
+    "name": "Red Dessert Wine",
+    "spec": "half bottle of sweet red wine",
+    "price": 26.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Fortified & Dessert/Dessert Wine",
+    "image": "/w/n/wn-red-dessert-wine_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-dessert-wine-trio",
+    "name": "Dessert Wine Trio",
+    "spec": "three half bottles of dessert wine",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Fortified & Dessert/Dessert Wine",
+    "image": "/w/n/wn-dessert-wine-trio_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-alcohol-free-sparkling-white",
+    "name": "Alcohol-Free Sparkling White",
+    "spec": "sparkling bottle with green foil",
+    "price": 9.0,
+    "type": "configurable",
+    "department": "Wine",
+    "category": "Low & No Alcohol/Alcohol-Free",
+    "image": "/w/n/wn-alcohol-free-sparkling-white_hero-photo.jpg",
+    "variants": [
+      "Single",
+      "3-Pack",
+      "6-Pack"
+    ]
+  },
+  {
+    "sku": "wn-alcohol-free-red",
+    "name": "Alcohol-Free Red",
+    "spec": "bottle of alcohol-free red",
+    "price": 9.0,
+    "type": "configurable",
+    "department": "Wine",
+    "category": "Low & No Alcohol/Alcohol-Free",
+    "image": "/w/n/wn-alcohol-free-red_hero-photo.jpg",
+    "variants": [
+      "Single",
+      "3-Pack",
+      "6-Pack"
+    ]
+  },
+  {
+    "sku": "wn-alcohol-free-rose",
+    "name": "Alcohol-Free Rose",
+    "spec": "bottle of alcohol-free rose",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Low & No Alcohol/Alcohol-Free",
+    "image": "/w/n/wn-alcohol-free-rose_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-low-alcohol-spritz",
+    "name": "Low-Alcohol Spritz",
+    "spec": "can of white wine spritz",
+    "price": 4.0,
+    "type": "configurable",
+    "department": "Wine",
+    "category": "Low & No Alcohol/Alcohol-Free",
+    "image": "/w/n/wn-low-alcohol-spritz_hero-photo.jpg",
+    "variants": [
+      "Single",
+      "3-Pack",
+      "6-Pack"
+    ]
+  },
+  {
+    "sku": "wn-sparkling-grape-juice",
+    "name": "Sparkling Grape Juice",
+    "spec": "bottle of sparkling grape juice",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Low & No Alcohol/Alcohol-Free",
+    "image": "/w/n/wn-sparkling-grape-juice_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-alcohol-free-sangria",
+    "name": "Alcohol-Free Sangria",
+    "spec": "bottle of alcohol-free sangria",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Low & No Alcohol/Alcohol-Free",
+    "image": "/w/n/wn-alcohol-free-sangria_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-mixed-red-case",
+    "name": "Mixed Red Case",
+    "spec": "six red wine bottles in a wooden case",
+    "price": 129.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Gifts & Cases/Mixed Cases",
+    "image": "/w/n/wn-mixed-red-case_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-mixed-white-case",
+    "name": "Mixed White Case",
+    "spec": "six white wine bottles in a case",
+    "price": 119.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Gifts & Cases/Mixed Cases",
+    "image": "/w/n/wn-mixed-white-case_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-summer-rose-case",
+    "name": "Summer Rose Case",
+    "spec": "six rose bottles in a case",
+    "price": 99.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Gifts & Cases/Mixed Cases",
+    "image": "/w/n/wn-summer-rose-case_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-discovery-mixed-case",
+    "name": "Discovery Mixed Case",
+    "spec": "twelve assorted wine bottles in case",
+    "price": 189.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Gifts & Cases/Mixed Cases",
+    "image": "/w/n/wn-discovery-mixed-case_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-sparkling-celebration-case",
+    "name": "Sparkling Celebration Case",
+    "spec": "six sparkling bottles in a case",
+    "price": 159.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Gifts & Cases/Mixed Cases",
+    "image": "/w/n/wn-sparkling-celebration-case_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-everyday-value-case",
+    "name": "Everyday Value Case",
+    "spec": "twelve everyday wine bottles in a cardboard case",
+    "price": 119.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Gifts & Cases/Mixed Cases",
+    "image": "/w/n/wn-everyday-value-case_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-red-wine-gift-box",
+    "name": "Red Wine Gift Box",
+    "spec": "bottle of red wine in a wooden gift box",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Gifts & Cases/Gift Sets",
+    "image": "/w/n/wn-red-wine-gift-box_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-wine-and-cheese-hamper",
+    "name": "Wine and Cheese Hamper",
+    "spec": "wine bottle, cheese and crackers in a wicker hamper",
+    "price": 79.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Gifts & Cases/Gift Sets",
+    "image": "/w/n/wn-wine-and-cheese-hamper_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-sparkling-and-flutes-gift-set",
+    "name": "Sparkling and Flutes Gift Set",
+    "spec": "sparkling bottle with two flutes in a gift box",
+    "price": 55.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Gifts & Cases/Gift Sets",
+    "image": "/w/n/wn-sparkling-and-flutes-gift-set_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-wine-and-chocolate-gift-set",
+    "name": "Wine and Chocolate Gift Set",
+    "spec": "red wine with chocolate box",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Gifts & Cases/Gift Sets",
+    "image": "/w/n/wn-wine-and-chocolate-gift-set_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-duo-red-and-white-gift-box",
+    "name": "Duo Red and White Gift Box",
+    "spec": "two wine bottles in gift box",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Gifts & Cases/Gift Sets",
+    "image": "/w/n/wn-duo-red-and-white-gift-box_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-personalised-wine-gift-bag",
+    "name": "Personalised Wine Gift Bag",
+    "spec": "bottle in a linen gift bag",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Gifts & Cases/Gift Sets",
+    "image": "/w/n/wn-personalised-wine-gift-bag_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-bordeaux-wine-glasses-set",
+    "name": "Bordeaux Wine Glasses Set",
+    "spec": "set of four tall red wine glasses",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Accessories/Glassware",
+    "image": "/w/n/wn-bordeaux-wine-glasses-set_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-white-wine-glasses-set",
+    "name": "White Wine Glasses Set",
+    "spec": "set of four white wine glasses",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Accessories/Glassware",
+    "image": "/w/n/wn-white-wine-glasses-set_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-champagne-flutes-pair",
+    "name": "Champagne Flutes Pair",
+    "spec": "pair of champagne flutes",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Accessories/Glassware",
+    "image": "/w/n/wn-champagne-flutes-pair_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-stemless-wine-tumblers",
+    "name": "Stemless Wine Tumblers",
+    "spec": "set of four stemless wine glasses",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Accessories/Glassware",
+    "image": "/w/n/wn-stemless-wine-tumblers_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-crystal-wine-decanter",
+    "name": "Crystal Wine Decanter",
+    "spec": "crystal wine decanter",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Accessories/Glassware",
+    "image": "/w/n/wn-crystal-wine-decanter_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-aerating-pourer",
+    "name": "Aerating Pourer",
+    "spec": "wine aerator pourer",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Accessories/Glassware",
+    "image": "/w/n/wn-aerating-pourer_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-waiters-friend-corkscrew",
+    "name": "Waiters Friend Corkscrew",
+    "spec": "steel and wood waiters corkscrew",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Accessories/Openers & Tools",
+    "image": "/w/n/wn-waiters-friend-corkscrew_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-electric-wine-opener",
+    "name": "Electric Wine Opener",
+    "spec": "electric wine opener on charging base",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Accessories/Openers & Tools",
+    "image": "/w/n/wn-electric-wine-opener_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-vacuum-wine-stopper-set",
+    "name": "Vacuum Wine Stopper Set",
+    "spec": "wine vacuum pump with stoppers",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Accessories/Openers & Tools",
+    "image": "/w/n/wn-vacuum-wine-stopper-set_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-champagne-stopper",
+    "name": "Champagne Stopper",
+    "spec": "chrome champagne stopper",
+    "price": 10.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Accessories/Openers & Tools",
+    "image": "/w/n/wn-champagne-stopper_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-foil-cutter",
+    "name": "Foil Cutter",
+    "spec": "black foil cutter",
+    "price": 7.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Accessories/Openers & Tools",
+    "image": "/w/n/wn-foil-cutter_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-drip-ring-set",
+    "name": "Drip Ring Set",
+    "spec": "set of wine drip rings",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Accessories/Openers & Tools",
+    "image": "/w/n/wn-drip-ring-set_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-countertop-wine-rack",
+    "name": "Countertop Wine Rack",
+    "spec": "wooden six-bottle wine rack",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Accessories/Storage & Serving",
+    "image": "/w/n/wn-countertop-wine-rack_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-dual-zone-wine-fridge",
+    "name": "Dual-Zone Wine Fridge",
+    "spec": "small wine fridge with glass door",
+    "price": 349.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Accessories/Storage & Serving",
+    "image": "/w/n/wn-dual-zone-wine-fridge_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-wine-cooler-sleeve",
+    "name": "Wine Cooler Sleeve",
+    "spec": "blue wine cooler sleeve",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Accessories/Storage & Serving",
+    "image": "/w/n/wn-wine-cooler-sleeve_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-stainless-ice-bucket",
+    "name": "Stainless Ice Bucket",
+    "spec": "stainless ice bucket",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Accessories/Storage & Serving",
+    "image": "/w/n/wn-stainless-ice-bucket_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-leather-wine-carrier",
+    "name": "Leather Wine Carrier",
+    "spec": "brown leather two-bottle wine carrier",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Accessories/Storage & Serving",
+    "image": "/w/n/wn-leather-wine-carrier_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-wine-tasting-journal",
+    "name": "Wine Tasting Journal",
+    "spec": "linen-bound tasting notebook",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Wine",
+    "category": "Accessories/Storage & Serving",
+    "image": "/w/n/wn-wine-tasting-journal_hero-photo.jpg"
+  },
+  {
+    "sku": "wn-bundle-red-wine",
+    "name": "Build Your Own Red Wine Set",
+    "type": "bundle",
+    "department": "Wine",
+    "category": "Red Wine",
+    "image": "/w/n/wn-ridgeline-reserve-cabernet_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "wn-set-red-wine",
+    "name": "Red Wine Essentials Collection",
+    "type": "grouped",
+    "department": "Wine",
+    "category": "Red Wine",
+    "image": "/w/n/wn-ridgeline-reserve-cabernet_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "wn-bundle-white-wine",
+    "name": "Build Your Own White Wine Set",
+    "type": "bundle",
+    "department": "Wine",
+    "category": "White Wine",
+    "image": "/w/n/wn-lakeside-unoaked-chardonnay_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "wn-set-white-wine",
+    "name": "White Wine Essentials Collection",
+    "type": "grouped",
+    "department": "Wine",
+    "category": "White Wine",
+    "image": "/w/n/wn-lakeside-unoaked-chardonnay_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "wn-bundle-rose-sparkling",
+    "name": "Build Your Own Rose & Sparkling Set",
+    "type": "bundle",
+    "department": "Wine",
+    "category": "Rose & Sparkling",
+    "image": "/w/n/wn-summer-garden-rose_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "wn-set-rose-sparkling",
+    "name": "Rose & Sparkling Essentials Collection",
+    "type": "grouped",
+    "department": "Wine",
+    "category": "Rose & Sparkling",
+    "image": "/w/n/wn-summer-garden-rose_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "wn-bundle-fortified-dessert",
+    "name": "Build Your Own Fortified & Dessert Set",
+    "type": "bundle",
+    "department": "Wine",
+    "category": "Fortified & Dessert",
+    "image": "/w/n/wn-tawny-port-style-10-year_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "wn-set-fortified-dessert",
+    "name": "Fortified & Dessert Essentials Collection",
+    "type": "grouped",
+    "department": "Wine",
+    "category": "Fortified & Dessert",
+    "image": "/w/n/wn-tawny-port-style-10-year_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "wn-bundle-low-no-alcohol",
+    "name": "Build Your Own Low & No Alcohol Set",
+    "type": "bundle",
+    "department": "Wine",
+    "category": "Low & No Alcohol",
+    "image": "/w/n/wn-alcohol-free-rose_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "wn-set-low-no-alcohol",
+    "name": "Low & No Alcohol Essentials Collection",
+    "type": "grouped",
+    "department": "Wine",
+    "category": "Low & No Alcohol",
+    "image": "/w/n/wn-alcohol-free-rose_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "wn-bundle-gifts-cases",
+    "name": "Build Your Own Gifts & Cases Set",
+    "type": "bundle",
+    "department": "Wine",
+    "category": "Gifts & Cases",
+    "image": "/w/n/wn-mixed-red-case_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "wn-set-gifts-cases",
+    "name": "Gifts & Cases Essentials Collection",
+    "type": "grouped",
+    "department": "Wine",
+    "category": "Gifts & Cases",
+    "image": "/w/n/wn-mixed-red-case_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "wn-bundle-accessories",
+    "name": "Build Your Own Accessories Set",
+    "type": "bundle",
+    "department": "Wine",
+    "category": "Accessories",
+    "image": "/w/n/wn-bordeaux-wine-glasses-set_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "wn-set-accessories",
+    "name": "Accessories Essentials Collection",
+    "type": "grouped",
+    "department": "Wine",
+    "category": "Accessories",
+    "image": "/w/n/wn-bordeaux-wine-glasses-set_hero-photo.jpg",
+    "price": 0.0
+  }
+]

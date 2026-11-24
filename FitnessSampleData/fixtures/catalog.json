@@ -1,0 +1,1094 @@
+[
+  {
+    "sku": "fi-hex-rubber-dumbbells",
+    "name": "Hex Rubber Dumbbells",
+    "spec": "pair of black hex rubber dumbbells",
+    "price": 39.0,
+    "type": "configurable",
+    "department": "Fitness",
+    "category": "Strength/Weights",
+    "image": "/f/i/fi-hex-rubber-dumbbells_hero-photo.jpg",
+    "variants": [
+      "5 kg",
+      "10 kg",
+      "15 kg"
+    ]
+  },
+  {
+    "sku": "fi-cast-iron-kettlebell",
+    "name": "Cast Iron Kettlebell",
+    "spec": "black cast iron kettlebell",
+    "price": 35.0,
+    "type": "configurable",
+    "department": "Fitness",
+    "category": "Strength/Weights",
+    "image": "/f/i/fi-cast-iron-kettlebell_hero-photo.jpg",
+    "variants": [
+      "5 kg",
+      "10 kg",
+      "15 kg"
+    ]
+  },
+  {
+    "sku": "fi-adjustable-dumbbell-set",
+    "name": "Adjustable Dumbbell Set",
+    "spec": "adjustable dumbbell set with tray",
+    "price": 299.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Weights",
+    "image": "/f/i/fi-adjustable-dumbbell-set_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-weight-plates-pair",
+    "name": "Weight Plates Pair",
+    "spec": "pair of black bumper plates",
+    "price": 59.0,
+    "type": "configurable",
+    "department": "Fitness",
+    "category": "Strength/Weights",
+    "image": "/f/i/fi-weight-plates-pair_hero-photo.jpg",
+    "variants": [
+      "5 kg",
+      "10 kg",
+      "15 kg"
+    ]
+  },
+  {
+    "sku": "fi-olympic-barbell",
+    "name": "Olympic Barbell",
+    "spec": "chrome olympic barbell",
+    "price": 179.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Weights",
+    "image": "/f/i/fi-olympic-barbell_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-ankle-weights-pair",
+    "name": "Ankle Weights Pair",
+    "spec": "pair of ankle weights",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Weights",
+    "image": "/f/i/fi-ankle-weights-pair_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-adjustable-weight-bench",
+    "name": "Adjustable Weight Bench",
+    "spec": "black adjustable weight bench",
+    "price": 189.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Benches & Racks",
+    "image": "/f/i/fi-adjustable-weight-bench_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-squat-rack-stand",
+    "name": "Squat Rack Stand",
+    "spec": "black squat rack stands",
+    "price": 249.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Benches & Racks",
+    "image": "/f/i/fi-squat-rack-stand_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-pull-up-doorway-bar",
+    "name": "Pull-Up Doorway Bar",
+    "spec": "doorway pull-up bar",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Benches & Racks",
+    "image": "/f/i/fi-pull-up-doorway-bar_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-dip-station",
+    "name": "Dip Station",
+    "spec": "black dip station",
+    "price": 99.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Benches & Racks",
+    "image": "/f/i/fi-dip-station_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-dumbbell-rack",
+    "name": "Dumbbell Rack",
+    "spec": "two-tier dumbbell rack",
+    "price": 79.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Benches & Racks",
+    "image": "/f/i/fi-dumbbell-rack_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-wall-mounted-pull-up-bar",
+    "name": "Wall Mounted Pull-Up Bar",
+    "spec": "wall mounted pull-up bar",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Benches & Racks",
+    "image": "/f/i/fi-wall-mounted-pull-up-bar_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-folding-treadmill",
+    "name": "Folding Treadmill",
+    "spec": "compact folding treadmill, screen off",
+    "price": 699.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Machines",
+    "image": "/f/i/fi-folding-treadmill_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-upright-exercise-bike",
+    "name": "Upright Exercise Bike",
+    "spec": "upright exercise bike",
+    "price": 349.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Machines",
+    "image": "/f/i/fi-upright-exercise-bike_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-magnetic-rowing-machine",
+    "name": "Magnetic Rowing Machine",
+    "spec": "rowing machine",
+    "price": 449.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Machines",
+    "image": "/f/i/fi-magnetic-rowing-machine_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-elliptical-cross-trainer",
+    "name": "Elliptical Cross Trainer",
+    "spec": "elliptical trainer",
+    "price": 549.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Machines",
+    "image": "/f/i/fi-elliptical-cross-trainer_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-mini-stepper",
+    "name": "Mini Stepper",
+    "spec": "mini stepper with bands",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Machines",
+    "image": "/f/i/fi-mini-stepper_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-under-desk-bike",
+    "name": "Under-Desk Bike",
+    "spec": "compact pedal exerciser",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Machines",
+    "image": "/f/i/fi-under-desk-bike_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-speed-skipping-rope",
+    "name": "Speed Skipping Rope",
+    "spec": "black speed jump rope",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Accessories",
+    "image": "/f/i/fi-speed-skipping-rope_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-weighted-jump-rope",
+    "name": "Weighted Jump Rope",
+    "spec": "weighted jump rope",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Accessories",
+    "image": "/f/i/fi-weighted-jump-rope_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-agility-ladder",
+    "name": "Agility Ladder",
+    "spec": "yellow agility ladder coiled with cones",
+    "price": 22.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Accessories",
+    "image": "/f/i/fi-agility-ladder_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-heart-rate-chest-strap",
+    "name": "Heart Rate Chest Strap",
+    "spec": "heart rate chest strap",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Accessories",
+    "image": "/f/i/fi-heart-rate-chest-strap_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-aerobic-step-platform",
+    "name": "Aerobic Step Platform",
+    "spec": "adjustable step platform",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Accessories",
+    "image": "/f/i/fi-aerobic-step-platform_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-plyo-box",
+    "name": "Plyo Box",
+    "spec": "wooden plyometric box",
+    "price": 99.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Accessories",
+    "image": "/f/i/fi-plyo-box_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-non-slip-yoga-mat",
+    "name": "Non-Slip Yoga Mat",
+    "spec": "rolled purple yoga mat",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Yoga & Recovery/Yoga",
+    "image": "/f/i/fi-non-slip-yoga-mat_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-cork-yoga-blocks",
+    "name": "Cork Yoga Blocks",
+    "spec": "pair of cork yoga blocks",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Yoga & Recovery/Yoga",
+    "image": "/f/i/fi-cork-yoga-blocks_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-cotton-yoga-strap",
+    "name": "Cotton Yoga Strap",
+    "spec": "beige yoga strap",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Yoga & Recovery/Yoga",
+    "image": "/f/i/fi-cotton-yoga-strap_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-yoga-bolster",
+    "name": "Yoga Bolster",
+    "spec": "round grey bolster cushion",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Yoga & Recovery/Yoga",
+    "image": "/f/i/fi-yoga-bolster_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-meditation-cushion",
+    "name": "Meditation Cushion",
+    "spec": "round meditation cushion",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Yoga & Recovery/Yoga",
+    "image": "/f/i/fi-meditation-cushion_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-travel-yoga-mat",
+    "name": "Travel Yoga Mat",
+    "spec": "folded thin travel mat",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Yoga & Recovery/Yoga",
+    "image": "/f/i/fi-travel-yoga-mat_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-high-density-foam-roller",
+    "name": "High-Density Foam Roller",
+    "spec": "black textured foam roller",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Yoga & Recovery/Recovery",
+    "image": "/f/i/fi-high-density-foam-roller_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-massage-gun",
+    "name": "Massage Gun",
+    "spec": "handheld massage gun with heads",
+    "price": 129.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Yoga & Recovery/Recovery",
+    "image": "/f/i/fi-massage-gun_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-massage-ball-set",
+    "name": "Massage Ball Set",
+    "spec": "three massage balls",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Yoga & Recovery/Recovery",
+    "image": "/f/i/fi-massage-ball-set_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-resistance-bands-set",
+    "name": "Resistance Bands Set",
+    "spec": "five colour-graded resistance loop bands",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Yoga & Recovery/Recovery",
+    "image": "/f/i/fi-resistance-bands-set_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-pull-up-assist-bands",
+    "name": "Pull-Up Assist Bands",
+    "spec": "set of long resistance bands",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Yoga & Recovery/Recovery",
+    "image": "/f/i/fi-pull-up-assist-bands_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-stretching-strap",
+    "name": "Stretching Strap",
+    "spec": "loop stretching strap",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Yoga & Recovery/Recovery",
+    "image": "/f/i/fi-stretching-strap_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-dri-fit-training-tee",
+    "name": "Dri-Fit Training Tee",
+    "spec": "folded charcoal training tee",
+    "price": 25.0,
+    "type": "configurable",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Activewear",
+    "image": "/f/i/fi-dri-fit-training-tee_hero-photo.jpg",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "fi-high-waist-gym-leggings",
+    "name": "High-Waist Gym Leggings",
+    "spec": "folded black leggings",
+    "price": 35.0,
+    "type": "configurable",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Activewear",
+    "image": "/f/i/fi-high-waist-gym-leggings_hero-photo.jpg",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "fi-training-shorts",
+    "name": "Training Shorts",
+    "spec": "folded navy training shorts",
+    "price": 22.0,
+    "type": "configurable",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Activewear",
+    "image": "/f/i/fi-training-shorts_hero-photo.jpg",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "fi-sports-bra",
+    "name": "Sports Bra",
+    "spec": "folded grey sports bra",
+    "price": 29.0,
+    "type": "configurable",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Activewear",
+    "image": "/f/i/fi-sports-bra_hero-photo.jpg",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "fi-weightlifting-gloves",
+    "name": "Weightlifting Gloves",
+    "spec": "pair of training gloves",
+    "price": 18.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Activewear",
+    "image": "/f/i/fi-weightlifting-gloves_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-lifting-belt",
+    "name": "Lifting Belt",
+    "spec": "black leather lifting belt",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Activewear",
+    "image": "/f/i/fi-lifting-belt_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-whey-protein-vanilla",
+    "name": "Whey Protein Vanilla",
+    "spec": "plain tub of protein powder with scoop",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Nutrition & Bottles",
+    "image": "/f/i/fi-whey-protein-vanilla_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-plant-protein-chocolate",
+    "name": "Plant Protein Chocolate",
+    "spec": "plain tub of plant protein",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Nutrition & Bottles",
+    "image": "/f/i/fi-plant-protein-chocolate_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-creatine-monohydrate",
+    "name": "Creatine Monohydrate",
+    "spec": "plain tub of creatine",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Nutrition & Bottles",
+    "image": "/f/i/fi-creatine-monohydrate_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-electrolyte-tablets",
+    "name": "Electrolyte Tablets",
+    "spec": "tube of effervescent tablets",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Nutrition & Bottles",
+    "image": "/f/i/fi-electrolyte-tablets_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-shaker-bottle",
+    "name": "Shaker Bottle",
+    "spec": "black shaker bottle",
+    "price": 10.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Nutrition & Bottles",
+    "image": "/f/i/fi-shaker-bottle_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-insulated-sports-bottle",
+    "name": "Insulated Sports Bottle",
+    "spec": "steel insulated bottle",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Nutrition & Bottles",
+    "image": "/f/i/fi-insulated-sports-bottle_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-suspension-trainer",
+    "name": "Suspension Trainer",
+    "spec": "black suspension straps",
+    "price": 79.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Functional Training",
+    "image": "/f/i/fi-suspension-trainer_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-medicine-ball",
+    "name": "Medicine Ball",
+    "spec": "black medicine ball",
+    "price": 35.0,
+    "type": "configurable",
+    "department": "Fitness",
+    "category": "Strength/Functional Training",
+    "image": "/f/i/fi-medicine-ball_hero-photo.jpg",
+    "variants": [
+      "5 kg",
+      "10 kg",
+      "15 kg"
+    ]
+  },
+  {
+    "sku": "fi-slam-ball",
+    "name": "Slam Ball",
+    "spec": "black slam ball",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Functional Training",
+    "image": "/f/i/fi-slam-ball_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-battle-rope",
+    "name": "Battle Rope",
+    "spec": "coiled battle rope",
+    "price": 69.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Functional Training",
+    "image": "/f/i/fi-battle-rope_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-sandbag-trainer",
+    "name": "Sandbag Trainer",
+    "spec": "black sandbag trainer",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Functional Training",
+    "image": "/f/i/fi-sandbag-trainer_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-parallettes-pair",
+    "name": "Parallettes Pair",
+    "spec": "pair of parallettes",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Functional Training",
+    "image": "/f/i/fi-parallettes-pair_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-lifting-straps",
+    "name": "Lifting Straps",
+    "spec": "pair of lifting straps",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Grips & Accessories",
+    "image": "/f/i/fi-lifting-straps_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-wrist-wraps",
+    "name": "Wrist Wraps",
+    "spec": "pair of wrist wraps",
+    "price": 14.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Grips & Accessories",
+    "image": "/f/i/fi-wrist-wraps_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-liquid-chalk",
+    "name": "Liquid Chalk",
+    "spec": "bottle of liquid chalk",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Grips & Accessories",
+    "image": "/f/i/fi-liquid-chalk_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-barbell-collars",
+    "name": "Barbell Collars",
+    "spec": "pair of barbell collars",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Grips & Accessories",
+    "image": "/f/i/fi-barbell-collars_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-hand-grip-strengthener",
+    "name": "Hand Grip Strengthener",
+    "spec": "hand grippers",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Strength/Grips & Accessories",
+    "image": "/f/i/fi-hand-grip-strengthener_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-knee-sleeves",
+    "name": "Knee Sleeves",
+    "spec": "pair of knee sleeves",
+    "price": 35.0,
+    "type": "configurable",
+    "department": "Fitness",
+    "category": "Strength/Grips & Accessories",
+    "image": "/f/i/fi-knee-sleeves_hero-photo.jpg",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "fi-cycling-helmet",
+    "name": "Cycling Helmet",
+    "spec": "matte cycling helmet",
+    "price": 59.0,
+    "type": "configurable",
+    "department": "Fitness",
+    "category": "Cardio/Outdoor Cycling",
+    "image": "/f/i/fi-cycling-helmet_hero-photo.jpg",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "fi-bike-light-set",
+    "name": "Bike Light Set",
+    "spec": "front and rear bike lights",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Outdoor Cycling",
+    "image": "/f/i/fi-bike-light-set_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-cycling-gloves",
+    "name": "Cycling Gloves",
+    "spec": "padded cycling gloves",
+    "price": 19.0,
+    "type": "configurable",
+    "department": "Fitness",
+    "category": "Cardio/Outdoor Cycling",
+    "image": "/f/i/fi-cycling-gloves_hero-photo.jpg",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "fi-bike-bottle-cage",
+    "name": "Bike Bottle Cage",
+    "spec": "black bottle cage",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Outdoor Cycling",
+    "image": "/f/i/fi-bike-bottle-cage_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-mini-bike-pump",
+    "name": "Mini Bike Pump",
+    "spec": "mini pump",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Outdoor Cycling",
+    "image": "/f/i/fi-mini-bike-pump_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-saddle-bag",
+    "name": "Saddle Bag",
+    "spec": "small saddle bag",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Outdoor Cycling",
+    "image": "/f/i/fi-saddle-bag_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-pilates-ring",
+    "name": "Pilates Ring",
+    "spec": "pilates ring",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Yoga & Recovery/Pilates",
+    "image": "/f/i/fi-pilates-ring_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-mini-pilates-ball",
+    "name": "Mini Pilates Ball",
+    "spec": "small soft ball",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Yoga & Recovery/Pilates",
+    "image": "/f/i/fi-mini-pilates-ball_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-core-sliders",
+    "name": "Core Sliders",
+    "spec": "pair of core sliders",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Yoga & Recovery/Pilates",
+    "image": "/f/i/fi-core-sliders_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-balance-board",
+    "name": "Balance Board",
+    "spec": "wooden balance board",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Yoga & Recovery/Pilates",
+    "image": "/f/i/fi-balance-board_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-ab-wheel-roller",
+    "name": "Ab Wheel Roller",
+    "spec": "ab wheel",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Yoga & Recovery/Pilates",
+    "image": "/f/i/fi-ab-wheel-roller_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-stability-ball-65cm",
+    "name": "Stability Ball 65cm",
+    "spec": "stability ball with pump",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Yoga & Recovery/Pilates",
+    "image": "/f/i/fi-stability-ball-65cm_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-training-shoes",
+    "name": "Training Shoes",
+    "spec": "black training shoes",
+    "price": 79.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Footwear & Socks",
+    "image": "/f/i/fi-training-shoes_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-grip-yoga-socks",
+    "name": "Grip Yoga Socks",
+    "spec": "pair of grip socks",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Footwear & Socks",
+    "image": "/f/i/fi-grip-yoga-socks_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-compression-calf-sleeves",
+    "name": "Compression Calf Sleeves",
+    "spec": "pair of calf sleeves",
+    "price": 19.0,
+    "type": "configurable",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Footwear & Socks",
+    "image": "/f/i/fi-compression-calf-sleeves_hero-photo.jpg",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "fi-running-socks-pack",
+    "name": "Running Socks Pack",
+    "spec": "three pairs running socks",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Footwear & Socks",
+    "image": "/f/i/fi-running-socks-pack_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-recovery-slides",
+    "name": "Recovery Slides",
+    "spec": "foam recovery slides",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Footwear & Socks",
+    "image": "/f/i/fi-recovery-slides_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-shoe-deodoriser-balls",
+    "name": "Shoe Deodoriser Balls",
+    "spec": "pair of shoe fresheners",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Footwear & Socks",
+    "image": "/f/i/fi-shoe-deodoriser-balls_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-gym-duffel-bag",
+    "name": "Gym Duffel Bag",
+    "spec": "black duffel bag",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Bags & Gear",
+    "image": "/f/i/fi-gym-duffel-bag_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-drawstring-gym-sack",
+    "name": "Drawstring Gym Sack",
+    "spec": "drawstring bag",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Bags & Gear",
+    "image": "/f/i/fi-drawstring-gym-sack_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-cooling-towel",
+    "name": "Cooling Towel",
+    "spec": "blue cooling towel",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Bags & Gear",
+    "image": "/f/i/fi-cooling-towel_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-microfibre-gym-towel",
+    "name": "Microfibre Gym Towel",
+    "spec": "grey gym towel",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Bags & Gear",
+    "image": "/f/i/fi-microfibre-gym-towel_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-running-belt",
+    "name": "Running Belt",
+    "spec": "black running belt",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Bags & Gear",
+    "image": "/f/i/fi-running-belt_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-armband-phone-holder",
+    "name": "Armband Phone Holder",
+    "spec": "phone armband",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Bags & Gear",
+    "image": "/f/i/fi-armband-phone-holder_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-protein-bars-box",
+    "name": "Protein Bars Box",
+    "spec": "box of protein bars",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Snacks & Energy",
+    "image": "/f/i/fi-protein-bars-box_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-energy-gels-pack",
+    "name": "Energy Gels Pack",
+    "spec": "six energy gels",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Snacks & Energy",
+    "image": "/f/i/fi-energy-gels-pack_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-bcaa-powder",
+    "name": "BCAA Powder",
+    "spec": "plain tub of BCAA",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Snacks & Energy",
+    "image": "/f/i/fi-bcaa-powder_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-peanut-butter-protein",
+    "name": "Peanut Butter Protein",
+    "spec": "jar of peanut butter",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Snacks & Energy",
+    "image": "/f/i/fi-peanut-butter-protein_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-pre-workout-powder",
+    "name": "Pre-Workout Powder",
+    "spec": "plain tub of pre-workout",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Snacks & Energy",
+    "image": "/f/i/fi-pre-workout-powder_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-mass-gainer",
+    "name": "Mass Gainer",
+    "spec": "plain large tub",
+    "price": 55.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition/Snacks & Energy",
+    "image": "/f/i/fi-mass-gainer_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-boxing-gloves",
+    "name": "Boxing Gloves",
+    "spec": "pair of boxing gloves",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Boxing",
+    "image": "/f/i/fi-boxing-gloves_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-hand-wraps",
+    "name": "Hand Wraps",
+    "spec": "pair of hand wraps",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Boxing",
+    "image": "/f/i/fi-hand-wraps_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-freestanding-punch-bag",
+    "name": "Freestanding Punch Bag",
+    "spec": "freestanding punch bag",
+    "price": 199.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Boxing",
+    "image": "/f/i/fi-freestanding-punch-bag_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-heavy-bag",
+    "name": "Heavy Bag",
+    "spec": "hanging heavy bag",
+    "price": 129.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Boxing",
+    "image": "/f/i/fi-heavy-bag_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-focus-mitts",
+    "name": "Focus Mitts",
+    "spec": "pair of focus mitts",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Boxing",
+    "image": "/f/i/fi-focus-mitts_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-mouth-guard",
+    "name": "Mouth Guard",
+    "spec": "mouth guard in case",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Fitness",
+    "category": "Cardio/Boxing",
+    "image": "/f/i/fi-mouth-guard_hero-photo.jpg"
+  },
+  {
+    "sku": "fi-bundle-strength",
+    "name": "Build Your Own Strength Set",
+    "type": "bundle",
+    "department": "Fitness",
+    "category": "Strength",
+    "image": "/f/i/fi-adjustable-dumbbell-set_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fi-set-strength",
+    "name": "Strength Essentials Collection",
+    "type": "grouped",
+    "department": "Fitness",
+    "category": "Strength",
+    "image": "/f/i/fi-adjustable-dumbbell-set_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fi-bundle-cardio",
+    "name": "Build Your Own Cardio Set",
+    "type": "bundle",
+    "department": "Fitness",
+    "category": "Cardio",
+    "image": "/f/i/fi-folding-treadmill_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fi-set-cardio",
+    "name": "Cardio Essentials Collection",
+    "type": "grouped",
+    "department": "Fitness",
+    "category": "Cardio",
+    "image": "/f/i/fi-folding-treadmill_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fi-bundle-yoga-recovery",
+    "name": "Build Your Own Yoga & Recovery Set",
+    "type": "bundle",
+    "department": "Fitness",
+    "category": "Yoga & Recovery",
+    "image": "/f/i/fi-non-slip-yoga-mat_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fi-set-yoga-recovery",
+    "name": "Yoga & Recovery Essentials Collection",
+    "type": "grouped",
+    "department": "Fitness",
+    "category": "Yoga & Recovery",
+    "image": "/f/i/fi-non-slip-yoga-mat_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fi-bundle-apparel-nutrition",
+    "name": "Build Your Own Apparel & Nutrition Set",
+    "type": "bundle",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition",
+    "image": "/f/i/fi-weightlifting-gloves_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fi-set-apparel-nutrition",
+    "name": "Apparel & Nutrition Essentials Collection",
+    "type": "grouped",
+    "department": "Fitness",
+    "category": "Apparel & Nutrition",
+    "image": "/f/i/fi-weightlifting-gloves_hero-photo.jpg",
+    "price": 0.0
+  }
+]

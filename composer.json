@@ -1,0 +1,22 @@
+{
+    "name": "mavenbird/hyva-sample-data",
+    "version": "1.0.0",
+    "description": "Mavenbird fashion jewelry sample data for Magento 2 / Hyv\u00e4 Themes (all product types)",
+    "type": "metapackage",
+    "license": "OSL-3.0",
+    "authors": [
+        {
+            "name": "Mavenbird Technologies",
+            "homepage": "https://www.mavenbird.com"
+        }
+    ],
+    "require": {
+        "mavenbird/hyva-sample-data-media": "*",
+        "mavenbird/hyva-sample-data-catalog": "*",
+        "mavenbird/hyva-sample-data-configurable": "*",
+        "mavenbird/hyva-sample-data-swatches": "*",
+        "mavenbird/hyva-sample-data-grouped-product": "*",
+        "mavenbird/hyva-sample-data-downloadable": "*",
+        "mavenbird/hyva-sample-data-bundle": "*"
+    }
+}

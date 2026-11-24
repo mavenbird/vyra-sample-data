@@ -1,0 +1,1070 @@
+[
+  {
+    "sku": "hc-digital-blood-pressure-monitor",
+    "name": "Digital Blood Pressure Monitor",
+    "spec": "white upper-arm digital blood pressure monitor with grey cuff",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Monitors",
+    "image": "/h/c/hc-digital-blood-pressure-monitor_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-fingertip-pulse-oximeter",
+    "name": "Fingertip Pulse Oximeter",
+    "spec": "compact white and blue fingertip pulse oximeter",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Monitors",
+    "image": "/h/c/hc-fingertip-pulse-oximeter_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-infrared-forehead-thermometer",
+    "name": "Infrared Forehead Thermometer",
+    "spec": "white non-contact infrared forehead thermometer",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Monitors",
+    "image": "/h/c/hc-infrared-forehead-thermometer_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-digital-stick-thermometer",
+    "name": "Digital Stick Thermometer",
+    "spec": "slim white digital stick thermometer with case",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Monitors",
+    "image": "/h/c/hc-digital-stick-thermometer_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-blood-glucose-monitor-kit",
+    "name": "Blood Glucose Monitor Kit",
+    "spec": "compact glucose meter kit in zip case with lancing device",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Monitors",
+    "image": "/h/c/hc-blood-glucose-monitor-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-smart-body-weight-scale",
+    "name": "Smart Body Weight Scale",
+    "spec": "white glass digital bathroom scale",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Monitors",
+    "image": "/h/c/hc-smart-body-weight-scale_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-compact-nebulizer-machine",
+    "name": "Compact Nebulizer Machine",
+    "spec": "white portable compressor nebulizer with mask and tubing",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Respiratory",
+    "image": "/h/c/hc-compact-nebulizer-machine_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-mesh-pocket-nebulizer",
+    "name": "Mesh Pocket Nebulizer",
+    "spec": "small handheld white mesh nebulizer",
+    "price": 69.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Respiratory",
+    "image": "/h/c/hc-mesh-pocket-nebulizer_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-steam-inhaler",
+    "name": "Steam Inhaler",
+    "spec": "white facial steam inhaler with mask",
+    "price": 32.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Respiratory",
+    "image": "/h/c/hc-steam-inhaler_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-peak-flow-meter",
+    "name": "Peak Flow Meter",
+    "spec": "clear plastic peak flow meter",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Respiratory",
+    "image": "/h/c/hc-peak-flow-meter_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-spacer-chamber-for-inhalers",
+    "name": "Spacer Chamber for Inhalers",
+    "spec": "clear spacer chamber with mouthpiece",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Respiratory",
+    "image": "/h/c/hc-spacer-chamber-for-inhalers_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-cool-mist-humidifier",
+    "name": "Cool Mist Humidifier",
+    "spec": "white tabletop cool mist humidifier",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Respiratory",
+    "image": "/h/c/hc-cool-mist-humidifier_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-home-first-aid-kit",
+    "name": "Home First Aid Kit",
+    "spec": "red zip first aid pouch open with bandages and supplies",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Kits & Dressings",
+    "image": "/h/c/hc-home-first-aid-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-travel-first-aid-pouch",
+    "name": "Travel First Aid Pouch",
+    "spec": "small red travel first aid pouch",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Kits & Dressings",
+    "image": "/h/c/hc-travel-first-aid-pouch_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-sterile-gauze-pads-box",
+    "name": "Sterile Gauze Pads Box",
+    "spec": "box of sterile gauze pads with a few pads beside it",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Kits & Dressings",
+    "image": "/h/c/hc-sterile-gauze-pads-box_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-assorted-fabric-plasters",
+    "name": "Assorted Fabric Plasters",
+    "spec": "box of assorted fabric plasters spilled beside it",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Kits & Dressings",
+    "image": "/h/c/hc-assorted-fabric-plasters_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-elastic-crepe-bandage",
+    "name": "Elastic Crepe Bandage",
+    "spec": "rolled beige elastic crepe bandage with clips",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Kits & Dressings",
+    "image": "/h/c/hc-elastic-crepe-bandage_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-instant-cold-packs",
+    "name": "Instant Cold Packs",
+    "spec": "two white instant cold compress packs",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Kits & Dressings",
+    "image": "/h/c/hc-instant-cold-packs_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-rubber-hot-water-bottle",
+    "name": "Rubber Hot Water Bottle",
+    "spec": "ribbed red rubber hot water bottle with knitted cover",
+    "price": 14.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Hot & Cold Therapy",
+    "image": "/h/c/hc-rubber-hot-water-bottle_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-reusable-gel-ice-pack",
+    "name": "Reusable Gel Ice Pack",
+    "spec": "blue reusable gel ice pack",
+    "price": 10.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Hot & Cold Therapy",
+    "image": "/h/c/hc-reusable-gel-ice-pack_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-electric-heating-pad",
+    "name": "Electric Heating Pad",
+    "spec": "grey fleece electric heating pad with controller",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Hot & Cold Therapy",
+    "image": "/h/c/hc-electric-heating-pad_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-microwave-wheat-neck-wrap",
+    "name": "Microwave Wheat Neck Wrap",
+    "spec": "grey fabric wheat-filled neck wrap",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Hot & Cold Therapy",
+    "image": "/h/c/hc-microwave-wheat-neck-wrap_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-cold-therapy-knee-wrap",
+    "name": "Cold Therapy Knee Wrap",
+    "spec": "blue gel knee wrap with strap",
+    "price": 22.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Hot & Cold Therapy",
+    "image": "/h/c/hc-cold-therapy-knee-wrap_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-eye-mask-cooling-gel",
+    "name": "Eye Mask Cooling Gel",
+    "spec": "blue cooling gel eye mask",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Hot & Cold Therapy",
+    "image": "/h/c/hc-eye-mask-cooling-gel_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-knee-support-brace",
+    "name": "Knee Support Brace",
+    "spec": "black neoprene knee support brace",
+    "price": 24.0,
+    "type": "configurable",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Braces & Supports",
+    "image": "/h/c/hc-knee-support-brace_hero-photo.jpg",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "hc-wrist-support-splint",
+    "name": "Wrist Support Splint",
+    "spec": "black wrist splint with metal stay",
+    "price": 18.0,
+    "type": "configurable",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Braces & Supports",
+    "image": "/h/c/hc-wrist-support-splint_hero-photo.jpg",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "hc-lumbar-back-support-belt",
+    "name": "Lumbar Back Support Belt",
+    "spec": "black lumbar back support belt",
+    "price": 32.0,
+    "type": "configurable",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Braces & Supports",
+    "image": "/h/c/hc-lumbar-back-support-belt_hero-photo.jpg",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "hc-ankle-compression-sleeve",
+    "name": "Ankle Compression Sleeve",
+    "spec": "grey ankle compression sleeve",
+    "price": 14.0,
+    "type": "configurable",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Braces & Supports",
+    "image": "/h/c/hc-ankle-compression-sleeve_hero-photo.jpg",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "hc-posture-corrector",
+    "name": "Posture Corrector",
+    "spec": "black adjustable posture corrector harness",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Braces & Supports",
+    "image": "/h/c/hc-posture-corrector_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-cervical-neck-collar",
+    "name": "Cervical Neck Collar",
+    "spec": "beige foam cervical neck collar",
+    "price": 16.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Braces & Supports",
+    "image": "/h/c/hc-cervical-neck-collar_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-adjustable-walking-stick",
+    "name": "Adjustable Walking Stick",
+    "spec": "black aluminium adjustable walking stick",
+    "price": 22.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Mobility Aids",
+    "image": "/h/c/hc-adjustable-walking-stick_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-folding-walking-frame",
+    "name": "Folding Walking Frame",
+    "spec": "silver folding walking frame",
+    "price": 65.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Mobility Aids",
+    "image": "/h/c/hc-folding-walking-frame_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-lightweight-wheelchair",
+    "name": "Lightweight Wheelchair",
+    "spec": "black and silver folding lightweight wheelchair",
+    "price": 299.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Mobility Aids",
+    "image": "/h/c/hc-lightweight-wheelchair_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-shower-chair-stool",
+    "name": "Shower Chair Stool",
+    "spec": "white shower stool with aluminium legs",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Mobility Aids",
+    "image": "/h/c/hc-shower-chair-stool_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-toilet-seat-raiser",
+    "name": "Toilet Seat Raiser",
+    "spec": "white raised toilet seat",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Mobility Aids",
+    "image": "/h/c/hc-toilet-seat-raiser_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-reaching-grabber-tool",
+    "name": "Reaching Grabber Tool",
+    "spec": "grey reacher grabber tool",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Mobility Aids",
+    "image": "/h/c/hc-reaching-grabber-tool_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-nitrile-examination-gloves",
+    "name": "Nitrile Examination Gloves",
+    "spec": "box of blue nitrile gloves",
+    "price": 12.0,
+    "type": "configurable",
+    "department": "Healthcare",
+    "category": "Daily Care/Hygiene",
+    "image": "/h/c/hc-nitrile-examination-gloves_hero-photo.jpg",
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "sku": "hc-disposable-face-masks-box",
+    "name": "Disposable Face Masks Box",
+    "spec": "box of light blue three-ply face masks",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Hygiene",
+    "image": "/h/c/hc-disposable-face-masks-box_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-hand-sanitizer-gel",
+    "name": "Hand Sanitizer Gel",
+    "spec": "clear pump bottle of hand sanitizer gel",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Hygiene",
+    "image": "/h/c/hc-hand-sanitizer-gel_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-antiseptic-wipes-pack",
+    "name": "Antiseptic Wipes Pack",
+    "spec": "resealable pack of antiseptic wipes",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Hygiene",
+    "image": "/h/c/hc-antiseptic-wipes-pack_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-adult-incontinence-pads",
+    "name": "Adult Incontinence Pads",
+    "spec": "pack of adult incontinence pads",
+    "price": 14.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Hygiene",
+    "image": "/h/c/hc-adult-incontinence-pads_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-bedside-commode-liners",
+    "name": "Bedside Commode Liners",
+    "spec": "roll of disposable liners",
+    "price": 10.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Hygiene",
+    "image": "/h/c/hc-bedside-commode-liners_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-electric-toothbrush",
+    "name": "Electric Toothbrush",
+    "spec": "white rechargeable electric toothbrush on charger",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Oral & Personal Care",
+    "image": "/h/c/hc-electric-toothbrush_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-water-flosser",
+    "name": "Water Flosser",
+    "spec": "white countertop water flosser",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Oral & Personal Care",
+    "image": "/h/c/hc-water-flosser_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-denture-care-kit",
+    "name": "Denture Care Kit",
+    "spec": "denture box with brush and cleaning tablets",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Oral & Personal Care",
+    "image": "/h/c/hc-denture-care-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-pill-organiser-weekly",
+    "name": "Pill Organiser Weekly",
+    "spec": "seven-day colourful pill organiser",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Oral & Personal Care",
+    "image": "/h/c/hc-pill-organiser-weekly_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-pill-cutter-and-crusher",
+    "name": "Pill Cutter and Crusher",
+    "spec": "white pill cutter with crusher",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Oral & Personal Care",
+    "image": "/h/c/hc-pill-cutter-and-crusher_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-compression-travel-socks",
+    "name": "Compression Travel Socks",
+    "spec": "pair of navy compression socks",
+    "price": 16.0,
+    "type": "configurable",
+    "department": "Healthcare",
+    "category": "Daily Care/Oral & Personal Care",
+    "image": "/h/c/hc-compression-travel-socks_hero-photo.jpg",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "hc-stethoscope-dual-head",
+    "name": "Stethoscope Dual Head",
+    "spec": "black dual-head stethoscope",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Diagnostics",
+    "image": "/h/c/hc-stethoscope-dual-head_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-aneroid-sphygmomanometer",
+    "name": "Aneroid Sphygmomanometer",
+    "spec": "manual blood pressure cuff with gauge",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Diagnostics",
+    "image": "/h/c/hc-aneroid-sphygmomanometer_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-ear-thermometer",
+    "name": "Ear Thermometer",
+    "spec": "white digital ear thermometer",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Diagnostics",
+    "image": "/h/c/hc-ear-thermometer_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-pocket-penlight",
+    "name": "Pocket Penlight",
+    "spec": "silver medical penlight",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Diagnostics",
+    "image": "/h/c/hc-pocket-penlight_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-tuning-fork-set",
+    "name": "Tuning Fork Set",
+    "spec": "steel tuning forks",
+    "price": 18.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Diagnostics",
+    "image": "/h/c/hc-tuning-fork-set_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-reflex-hammer",
+    "name": "Reflex Hammer",
+    "spec": "taylor reflex hammer",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Diagnostics",
+    "image": "/h/c/hc-reflex-hammer_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-tens-pain-relief-unit",
+    "name": "TENS Pain Relief Unit",
+    "spec": "compact TENS unit with electrode pads, screen off",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Massagers & TENS",
+    "image": "/h/c/hc-tens-pain-relief-unit_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-handheld-back-massager",
+    "name": "Handheld Back Massager",
+    "spec": "handheld percussion massager",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Massagers & TENS",
+    "image": "/h/c/hc-handheld-back-massager_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-foot-spa-massager",
+    "name": "Foot Spa Massager",
+    "spec": "white foot spa basin",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Massagers & TENS",
+    "image": "/h/c/hc-foot-spa-massager_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-shiatsu-neck-massager",
+    "name": "Shiatsu Neck Massager",
+    "spec": "grey shiatsu neck pillow massager",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Massagers & TENS",
+    "image": "/h/c/hc-shiatsu-neck-massager_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-eye-massager",
+    "name": "Eye Massager",
+    "spec": "grey heated eye massager",
+    "price": 69.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Massagers & TENS",
+    "image": "/h/c/hc-eye-massager_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-replacement-tens-pads",
+    "name": "Replacement TENS Pads",
+    "spec": "pack of electrode pads",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Medical Devices/Massagers & TENS",
+    "image": "/h/c/hc-replacement-tens-pads_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-adhesive-wound-dressings",
+    "name": "Adhesive Wound Dressings",
+    "spec": "box of large wound dressings",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Wound Care",
+    "image": "/h/c/hc-adhesive-wound-dressings_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-medical-tape-roll",
+    "name": "Medical Tape Roll",
+    "spec": "rolls of white medical tape",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Wound Care",
+    "image": "/h/c/hc-medical-tape-roll_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-non-adherent-dressings",
+    "name": "Non-Adherent Dressings",
+    "spec": "pack of non-adherent pads",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Wound Care",
+    "image": "/h/c/hc-non-adherent-dressings_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-steri-strip-closures",
+    "name": "Steri-Strip Closures",
+    "spec": "pack of wound closure strips",
+    "price": 7.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Wound Care",
+    "image": "/h/c/hc-steri-strip-closures_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-triangular-bandage",
+    "name": "Triangular Bandage",
+    "spec": "folded triangular bandage",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Wound Care",
+    "image": "/h/c/hc-triangular-bandage_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-tweezers-and-scissors-set",
+    "name": "Tweezers and Scissors Set",
+    "spec": "steel tweezers and scissors",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Wound Care",
+    "image": "/h/c/hc-tweezers-and-scissors-set_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-foil-emergency-blanket",
+    "name": "Foil Emergency Blanket",
+    "spec": "folded silver foil blanket",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Emergency",
+    "image": "/h/c/hc-foil-emergency-blanket_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-cpr-face-shield",
+    "name": "CPR Face Shield",
+    "spec": "CPR face shield keyring pouch",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Emergency",
+    "image": "/h/c/hc-cpr-face-shield_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-burn-dressing-gel-pads",
+    "name": "Burn Dressing Gel Pads",
+    "spec": "pack of burn gel dressings",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Emergency",
+    "image": "/h/c/hc-burn-dressing-gel-pads_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-eye-wash-station-bottle",
+    "name": "Eye Wash Station Bottle",
+    "spec": "eye wash bottle",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Emergency",
+    "image": "/h/c/hc-eye-wash-station-bottle_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-splint-roll",
+    "name": "Splint Roll",
+    "spec": "rolled padded splint",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Emergency",
+    "image": "/h/c/hc-splint-roll_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-tourniquet",
+    "name": "Tourniquet",
+    "spec": "black tourniquet",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "First Aid/Emergency",
+    "image": "/h/c/hc-tourniquet_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-bath-grab-rail",
+    "name": "Bath Grab Rail",
+    "spec": "white grab rail",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Bed & Bath Safety",
+    "image": "/h/c/hc-bath-grab-rail_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-bed-rail",
+    "name": "Bed Rail",
+    "spec": "folding bed rail",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Bed & Bath Safety",
+    "image": "/h/c/hc-bed-rail_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-non-slip-bath-mat",
+    "name": "Non-Slip Bath Mat",
+    "spec": "white non-slip bath mat",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Bed & Bath Safety",
+    "image": "/h/c/hc-non-slip-bath-mat_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-transfer-bench",
+    "name": "Transfer Bench",
+    "spec": "bath transfer bench",
+    "price": 79.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Bed & Bath Safety",
+    "image": "/h/c/hc-transfer-bench_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-long-handled-sponge",
+    "name": "Long-Handled Sponge",
+    "spec": "long-handled bath sponge",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Bed & Bath Safety",
+    "image": "/h/c/hc-long-handled-sponge_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-bed-wedge-pillow",
+    "name": "Bed Wedge Pillow",
+    "spec": "white foam wedge pillow",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Bed & Bath Safety",
+    "image": "/h/c/hc-bed-wedge-pillow_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-memory-foam-seat-cushion",
+    "name": "Memory Foam Seat Cushion",
+    "spec": "grey memory foam seat cushion",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Pressure Care",
+    "image": "/h/c/hc-memory-foam-seat-cushion_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-ring-cushion",
+    "name": "Ring Cushion",
+    "spec": "grey donut ring cushion",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Pressure Care",
+    "image": "/h/c/hc-ring-cushion_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-heel-protectors-pair",
+    "name": "Heel Protectors Pair",
+    "spec": "pair of padded heel protectors",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Pressure Care",
+    "image": "/h/c/hc-heel-protectors-pair_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-alternating-air-mattress",
+    "name": "Alternating Air Mattress",
+    "spec": "air mattress overlay with pump",
+    "price": 129.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Pressure Care",
+    "image": "/h/c/hc-alternating-air-mattress_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-lumbar-roll-pillow",
+    "name": "Lumbar Roll Pillow",
+    "spec": "lumbar roll pillow",
+    "price": 22.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Pressure Care",
+    "image": "/h/c/hc-lumbar-roll-pillow_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-knee-pillow",
+    "name": "Knee Pillow",
+    "spec": "contoured knee pillow",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Mobility & Support/Pressure Care",
+    "image": "/h/c/hc-knee-pillow_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-contour-memory-foam-pillow",
+    "name": "Contour Memory Foam Pillow",
+    "spec": "contoured white pillow",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Sleep & Comfort",
+    "image": "/h/c/hc-contour-memory-foam-pillow_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-white-noise-machine",
+    "name": "White Noise Machine",
+    "spec": "small white noise machine",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Sleep & Comfort",
+    "image": "/h/c/hc-white-noise-machine_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-weighted-blanket",
+    "name": "Weighted Blanket",
+    "spec": "folded grey weighted blanket",
+    "price": 89.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Sleep & Comfort",
+    "image": "/h/c/hc-weighted-blanket_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-anti-snore-chin-strap",
+    "name": "Anti-Snore Chin Strap",
+    "spec": "black chin strap",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Sleep & Comfort",
+    "image": "/h/c/hc-anti-snore-chin-strap_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-sleep-eye-mask",
+    "name": "Sleep Eye Mask",
+    "spec": "silk sleep mask",
+    "price": 10.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Sleep & Comfort",
+    "image": "/h/c/hc-sleep-eye-mask_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-foam-earplugs-pack",
+    "name": "Foam Earplugs Pack",
+    "spec": "jar of foam earplugs",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Sleep & Comfort",
+    "image": "/h/c/hc-foam-earplugs-pack_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-electric-breast-pump",
+    "name": "Electric Breast Pump",
+    "spec": "electric breast pump set",
+    "price": 129.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Mother & Baby Care",
+    "image": "/h/c/hc-electric-breast-pump_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-baby-nasal-aspirator",
+    "name": "Baby Nasal Aspirator",
+    "spec": "baby nasal aspirator",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Mother & Baby Care",
+    "image": "/h/c/hc-baby-nasal-aspirator_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-digital-baby-thermometer",
+    "name": "Digital Baby Thermometer",
+    "spec": "baby thermometer",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Mother & Baby Care",
+    "image": "/h/c/hc-digital-baby-thermometer_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-nursing-pads-pack",
+    "name": "Nursing Pads Pack",
+    "spec": "box of nursing pads",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Mother & Baby Care",
+    "image": "/h/c/hc-nursing-pads-pack_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-baby-grooming-kit",
+    "name": "Baby Grooming Kit",
+    "spec": "baby grooming kit in case",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Healthcare",
+    "category": "Daily Care/Mother & Baby Care",
+    "image": "/h/c/hc-baby-grooming-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "hc-maternity-support-belt",
+    "name": "Maternity Support Belt",
+    "spec": "beige maternity belt",
+    "price": 29.0,
+    "type": "configurable",
+    "department": "Healthcare",
+    "category": "Daily Care/Mother & Baby Care",
+    "image": "/h/c/hc-maternity-support-belt_hero-photo.jpg",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "hc-bundle-medical-devices",
+    "name": "Build Your Own Medical Devices Set",
+    "type": "bundle",
+    "department": "Healthcare",
+    "category": "Medical Devices",
+    "image": "/h/c/hc-digital-blood-pressure-monitor_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "hc-set-medical-devices",
+    "name": "Medical Devices Essentials Collection",
+    "type": "grouped",
+    "department": "Healthcare",
+    "category": "Medical Devices",
+    "image": "/h/c/hc-digital-blood-pressure-monitor_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "hc-bundle-first-aid",
+    "name": "Build Your Own First Aid Set",
+    "type": "bundle",
+    "department": "Healthcare",
+    "category": "First Aid",
+    "image": "/h/c/hc-home-first-aid-kit_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "hc-set-first-aid",
+    "name": "First Aid Essentials Collection",
+    "type": "grouped",
+    "department": "Healthcare",
+    "category": "First Aid",
+    "image": "/h/c/hc-home-first-aid-kit_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "hc-bundle-mobility-support",
+    "name": "Build Your Own Mobility & Support Set",
+    "type": "bundle",
+    "department": "Healthcare",
+    "category": "Mobility & Support",
+    "image": "/h/c/hc-posture-corrector_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "hc-set-mobility-support",
+    "name": "Mobility & Support Essentials Collection",
+    "type": "grouped",
+    "department": "Healthcare",
+    "category": "Mobility & Support",
+    "image": "/h/c/hc-posture-corrector_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "hc-bundle-daily-care",
+    "name": "Build Your Own Daily Care Set",
+    "type": "bundle",
+    "department": "Healthcare",
+    "category": "Daily Care",
+    "image": "/h/c/hc-disposable-face-masks-box_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "hc-set-daily-care",
+    "name": "Daily Care Essentials Collection",
+    "type": "grouped",
+    "department": "Healthcare",
+    "category": "Daily Care",
+    "image": "/h/c/hc-disposable-face-masks-box_hero-photo.jpg",
+    "price": 0.0
+  }
+]

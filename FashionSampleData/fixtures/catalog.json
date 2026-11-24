@@ -1,0 +1,386 @@
+[
+  {
+    "sku": "fs-oxford-button-down-shirt",
+    "name": "Oxford Button-Down Shirt",
+    "spec": "pale blue cotton oxford long-sleeve shirt",
+    "price": 39.0,
+    "type": "configurable",
+    "department": "Fashion",
+    "category": "Men/Tops",
+    "image": "/f/s/fs-oxford-button-down-shirt_hero.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "fs-everyday-crewneck-t-shirt",
+    "name": "Everyday Crewneck T-Shirt",
+    "spec": "white cotton short-sleeve crewneck tee",
+    "price": 18.0,
+    "type": "configurable",
+    "department": "Fashion",
+    "category": "Men/Tops",
+    "image": "/f/s/fs-everyday-crewneck-t-shirt_hero.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "fs-indigo-straight-jeans",
+    "name": "Indigo Straight Jeans",
+    "spec": "dark indigo straight-leg denim jeans",
+    "price": 55.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Men/Bottoms",
+    "image": "/f/s/fs-indigo-straight-jeans_hero.jpg"
+  },
+  {
+    "sku": "fs-sand-chino-trousers",
+    "name": "Sand Chino Trousers",
+    "spec": "sand beige cotton chino trousers",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Men/Bottoms",
+    "image": "/f/s/fs-sand-chino-trousers_hero.jpg"
+  },
+  {
+    "sku": "fs-olive-utility-overshirt",
+    "name": "Olive Utility Overshirt",
+    "spec": "olive twill overshirt with two chest pockets",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Men/Hoodies & Jackets",
+    "image": "/f/s/fs-olive-utility-overshirt_hero.jpg"
+  },
+  {
+    "sku": "fs-navy-zip-hoodie",
+    "name": "Navy Zip Hoodie",
+    "spec": "navy cotton zip-front hoodie",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Men/Hoodies & Jackets",
+    "image": "/f/s/fs-navy-zip-hoodie_hero.jpg"
+  },
+  {
+    "sku": "fs-charcoal-knit-sweater",
+    "name": "Charcoal Knit Sweater",
+    "spec": "charcoal grey fine-gauge crewneck sweater",
+    "price": 48.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Men/Tops",
+    "image": "/f/s/fs-charcoal-knit-sweater_hero.jpg"
+  },
+  {
+    "sku": "fs-black-track-joggers",
+    "name": "Black Track Joggers",
+    "spec": "black tapered jersey joggers",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Men/Bottoms",
+    "image": "/f/s/fs-black-track-joggers_hero.jpg"
+  },
+  {
+    "sku": "fs-tan-canvas-belt",
+    "name": "Tan Canvas Belt",
+    "spec": "tan woven canvas belt with brushed buckle",
+    "price": 16.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Men/Accessories",
+    "image": "/f/s/fs-tan-canvas-belt_hero.jpg"
+  },
+  {
+    "sku": "fs-striped-cotton-socks-pack",
+    "name": "Striped Cotton Socks Pack",
+    "spec": "three pairs navy grey white striped socks",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Men/Accessories",
+    "image": "/f/s/fs-striped-cotton-socks-pack_hero.jpg"
+  },
+  {
+    "sku": "fs-relaxed-linen-shirt",
+    "name": "Relaxed Linen Shirt",
+    "spec": "ivory linen long-sleeve blouse",
+    "price": 42.0,
+    "type": "configurable",
+    "department": "Fashion",
+    "category": "Women/Tops",
+    "image": "/f/s/fs-relaxed-linen-shirt_hero.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "fs-ribbed-cotton-top",
+    "name": "Ribbed Cotton Top",
+    "spec": "sage green ribbed short-sleeve fitted top",
+    "price": 24.0,
+    "type": "configurable",
+    "department": "Fashion",
+    "category": "Women/Tops",
+    "image": "/f/s/fs-ribbed-cotton-top_hero.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "fs-midnight-wide-leg-trousers",
+    "name": "Midnight Wide-Leg Trousers",
+    "spec": "black high-waisted wide-leg trousers",
+    "price": 52.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Women/Bottoms",
+    "image": "/f/s/fs-midnight-wide-leg-trousers_hero.jpg"
+  },
+  {
+    "sku": "fs-blue-denim-midi-skirt",
+    "name": "Blue Denim Midi Skirt",
+    "spec": "medium blue A-line denim midi skirt",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Women/Dresses & Skirts",
+    "image": "/f/s/fs-blue-denim-midi-skirt_hero.jpg"
+  },
+  {
+    "sku": "fs-terracotta-wrap-dress",
+    "name": "Terracotta Wrap Dress",
+    "spec": "rust terracotta wrap midi dress",
+    "price": 65.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Women/Dresses & Skirts",
+    "image": "/f/s/fs-terracotta-wrap-dress_hero.jpg"
+  },
+  {
+    "sku": "fs-oatmeal-knit-cardigan",
+    "name": "Oatmeal Knit Cardigan",
+    "spec": "oatmeal beige button-front cardigan",
+    "price": 54.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Women/Hoodies & Jackets",
+    "image": "/f/s/fs-oatmeal-knit-cardigan_hero.jpg"
+  },
+  {
+    "sku": "fs-stone-tailored-blazer",
+    "name": "Stone Tailored Blazer",
+    "spec": "stone beige single-breasted blazer",
+    "price": 79.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Women/Hoodies & Jackets",
+    "image": "/f/s/fs-stone-tailored-blazer_hero.jpg"
+  },
+  {
+    "sku": "fs-black-everyday-leggings",
+    "name": "Black Everyday Leggings",
+    "spec": "black opaque high-rise leggings",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Women/Bottoms",
+    "image": "/f/s/fs-black-everyday-leggings_hero.jpg"
+  },
+  {
+    "sku": "fs-floral-lightweight-scarf",
+    "name": "Floral Lightweight Scarf",
+    "spec": "cream scarf with subtle coral botanical print",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Women/Accessories",
+    "image": "/f/s/fs-floral-lightweight-scarf_hero.jpg"
+  },
+  {
+    "sku": "fs-soft-cotton-ankle-socks",
+    "name": "Soft Cotton Ankle Socks",
+    "spec": "three pairs pastel ankle socks",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Women/Accessories",
+    "image": "/f/s/fs-soft-cotton-ankle-socks_hero.jpg"
+  },
+  {
+    "sku": "fs-kids-rainbow-stripe-tee",
+    "name": "Kids Rainbow Stripe Tee",
+    "spec": "white cotton tee with muted rainbow chest stripes",
+    "price": 16.0,
+    "type": "configurable",
+    "department": "Fashion",
+    "category": "Kids/Tops & Outerwear",
+    "image": "/f/s/fs-kids-rainbow-stripe-tee_hero.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "fs-kids-navy-zip-hoodie",
+    "name": "Kids Navy Zip Hoodie",
+    "spec": "child-sized navy jersey zip hoodie",
+    "price": 29.0,
+    "type": "configurable",
+    "department": "Fashion",
+    "category": "Kids/Tops & Outerwear",
+    "image": "/f/s/fs-kids-navy-zip-hoodie_hero.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "sku": "fs-kids-olive-cargo-shorts",
+    "name": "Kids Olive Cargo Shorts",
+    "spec": "child-sized olive cotton cargo shorts",
+    "price": 24.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Kids/Bottoms",
+    "image": "/f/s/fs-kids-olive-cargo-shorts_hero.jpg"
+  },
+  {
+    "sku": "fs-kids-blue-denim-overalls",
+    "name": "Kids Blue Denim Overalls",
+    "spec": "child-sized blue denim bib overalls",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Kids/Bottoms",
+    "image": "/f/s/fs-kids-blue-denim-overalls_hero.jpg"
+  },
+  {
+    "sku": "fs-kids-yellow-rain-jacket",
+    "name": "Kids Yellow Rain Jacket",
+    "spec": "child-sized mustard yellow hooded rain jacket",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Kids/Tops & Outerwear",
+    "image": "/f/s/fs-kids-yellow-rain-jacket_hero.jpg"
+  },
+  {
+    "sku": "fs-kids-sage-cotton-pajamas",
+    "name": "Kids Sage Cotton Pajamas",
+    "spec": "child-sized sage green long-sleeve pajama set",
+    "price": 28.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Kids/Dresses & Sleepwear",
+    "image": "/f/s/fs-kids-sage-cotton-pajamas_hero.jpg"
+  },
+  {
+    "sku": "fs-kids-coral-summer-dress",
+    "name": "Kids Coral Summer Dress",
+    "spec": "child-sized coral sleeveless cotton dress",
+    "price": 26.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Kids/Dresses & Sleepwear",
+    "image": "/f/s/fs-kids-coral-summer-dress_hero.jpg"
+  },
+  {
+    "sku": "fs-kids-grey-sweatpants",
+    "name": "Kids Grey Sweatpants",
+    "spec": "child-sized heather grey cuffed sweatpants",
+    "price": 22.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Kids/Bottoms",
+    "image": "/f/s/fs-kids-grey-sweatpants_hero.jpg"
+  },
+  {
+    "sku": "fs-kids-colourblock-beanie",
+    "name": "Kids Colourblock Beanie",
+    "spec": "child-sized navy mustard cream knit beanie",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Kids/Accessories",
+    "image": "/f/s/fs-kids-colourblock-beanie_hero.jpg"
+  },
+  {
+    "sku": "fs-kids-crew-socks-pack",
+    "name": "Kids Crew Socks Pack",
+    "spec": "five pairs child-sized plain colourful cotton socks",
+    "price": 10.0,
+    "type": "simple",
+    "department": "Fashion",
+    "category": "Kids/Accessories",
+    "image": "/f/s/fs-kids-crew-socks-pack_hero.jpg"
+  },
+  {
+    "sku": "fs-bundle-men",
+    "name": "Build Your Own Men Set",
+    "type": "bundle",
+    "department": "Fashion",
+    "category": "Men",
+    "image": "/f/s/fs-indigo-straight-jeans_hero.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fs-set-men",
+    "name": "Men Essentials Collection",
+    "type": "grouped",
+    "department": "Fashion",
+    "category": "Men",
+    "image": "/f/s/fs-indigo-straight-jeans_hero.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fs-bundle-women",
+    "name": "Build Your Own Women Set",
+    "type": "bundle",
+    "department": "Fashion",
+    "category": "Women",
+    "image": "/f/s/fs-midnight-wide-leg-trousers_hero.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fs-set-women",
+    "name": "Women Essentials Collection",
+    "type": "grouped",
+    "department": "Fashion",
+    "category": "Women",
+    "image": "/f/s/fs-midnight-wide-leg-trousers_hero.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fs-bundle-kids",
+    "name": "Build Your Own Kids Set",
+    "type": "bundle",
+    "department": "Fashion",
+    "category": "Kids",
+    "image": "/f/s/fs-kids-olive-cargo-shorts_hero.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fs-set-kids",
+    "name": "Kids Essentials Collection",
+    "type": "grouped",
+    "department": "Fashion",
+    "category": "Kids",
+    "image": "/f/s/fs-kids-olive-cargo-shorts_hero.jpg",
+    "price": 0.0
+  }
+]

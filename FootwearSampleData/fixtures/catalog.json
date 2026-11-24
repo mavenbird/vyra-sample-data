@@ -1,0 +1,1233 @@
+[
+  {
+    "sku": "fw-white-leather-court-sneakers",
+    "name": "White Leather Court Sneakers",
+    "spec": "clean white leather low-top court sneakers with white rubber cupsole",
+    "price": 79.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Men/Sneakers",
+    "image": "/f/w/fw-white-leather-court-sneakers_hero-photo.jpg",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "sku": "fw-navy-canvas-low-tops",
+    "name": "Navy Canvas Low-Tops",
+    "spec": "navy blue canvas low-top lace-up sneakers with white rubber sole",
+    "price": 45.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Men/Sneakers",
+    "image": "/f/w/fw-navy-canvas-low-tops_hero-photo.jpg",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "sku": "fw-grey-knit-slip-on-sneakers",
+    "name": "Grey Knit Slip-On Sneakers",
+    "spec": "heather grey knit slip-on sneakers with light foam sole",
+    "price": 65.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Men/Sneakers",
+    "image": "/f/w/fw-grey-knit-slip-on-sneakers_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-black-suede-high-tops",
+    "name": "Black Suede High-Tops",
+    "spec": "black suede high-top sneakers with gum rubber sole",
+    "price": 89.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Men/Sneakers",
+    "image": "/f/w/fw-black-suede-high-tops_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-retro-tan-runner-sneakers",
+    "name": "Retro Tan Runner Sneakers",
+    "spec": "retro tan suede and beige mesh runner-style sneakers",
+    "price": 75.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Men/Sneakers",
+    "image": "/f/w/fw-retro-tan-runner-sneakers_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-olive-canvas-hi-tops",
+    "name": "Olive Canvas Hi-Tops",
+    "spec": "olive green canvas high-top sneakers with off-white sole",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Men/Sneakers",
+    "image": "/f/w/fw-olive-canvas-hi-tops_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-black-cap-toe-oxfords",
+    "name": "Black Cap-Toe Oxfords",
+    "spec": "polished black leather cap-toe oxford dress shoes",
+    "price": 129.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Men/Formal Shoes",
+    "image": "/f/w/fw-black-cap-toe-oxfords_hero-photo.jpg",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "sku": "fw-brown-brogue-derby-shoes",
+    "name": "Brown Brogue Derby Shoes",
+    "spec": "chestnut brown leather wingtip brogue derby shoes",
+    "price": 119.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Men/Formal Shoes",
+    "image": "/f/w/fw-brown-brogue-derby-shoes_hero-photo.jpg",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "sku": "fw-cognac-penny-loafers",
+    "name": "Cognac Penny Loafers",
+    "spec": "cognac brown leather penny loafers",
+    "price": 109.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Men/Formal Shoes",
+    "image": "/f/w/fw-cognac-penny-loafers_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-burgundy-leather-monk-straps",
+    "name": "Burgundy Leather Monk Straps",
+    "spec": "burgundy leather double monk strap shoes",
+    "price": 135.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Men/Formal Shoes",
+    "image": "/f/w/fw-burgundy-leather-monk-straps_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-dark-brown-suede-tassel-loafers",
+    "name": "Dark Brown Suede Tassel Loafers",
+    "spec": "dark brown suede tassel loafers",
+    "price": 99.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Men/Formal Shoes",
+    "image": "/f/w/fw-dark-brown-suede-tassel-loafers_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-black-patent-evening-shoes",
+    "name": "Black Patent Evening Shoes",
+    "spec": "glossy black patent leather plain-toe evening shoes",
+    "price": 125.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Men/Formal Shoes",
+    "image": "/f/w/fw-black-patent-evening-shoes_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-tan-suede-chukka-boots",
+    "name": "Tan Suede Chukka Boots",
+    "spec": "tan suede ankle chukka boots with crepe sole",
+    "price": 115.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Men/Boots",
+    "image": "/f/w/fw-tan-suede-chukka-boots_hero-photo.jpg",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "sku": "fw-brown-leather-chelsea-boots",
+    "name": "Brown Leather Chelsea Boots",
+    "spec": "dark brown leather chelsea boots with elastic side panels",
+    "price": 139.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Men/Boots",
+    "image": "/f/w/fw-brown-leather-chelsea-boots_hero-photo.jpg",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "sku": "fw-wheat-nubuck-work-boots",
+    "name": "Wheat Nubuck Work Boots",
+    "spec": "wheat yellow nubuck lace-up work boots with lug sole",
+    "price": 149.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Men/Boots",
+    "image": "/f/w/fw-wheat-nubuck-work-boots_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-black-leather-combat-boots",
+    "name": "Black Leather Combat Boots",
+    "spec": "black leather lace-up combat boots with chunky sole",
+    "price": 145.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Men/Boots",
+    "image": "/f/w/fw-black-leather-combat-boots_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-waxed-leather-moc-toe-boots",
+    "name": "Waxed Leather Moc-Toe Boots",
+    "spec": "reddish brown waxed leather moc-toe lace-up boots with white wedge sole",
+    "price": 159.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Men/Boots",
+    "image": "/f/w/fw-waxed-leather-moc-toe-boots_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-grey-insulated-snow-boots",
+    "name": "Grey Insulated Snow Boots",
+    "spec": "charcoal grey insulated waterproof snow boots with faux-fur collar",
+    "price": 129.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Men/Boots",
+    "image": "/f/w/fw-grey-insulated-snow-boots_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-black-rubber-pool-slides",
+    "name": "Black Rubber Pool Slides",
+    "spec": "black moulded rubber pool slides",
+    "price": 25.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Men/Sandals & Slides",
+    "image": "/f/w/fw-black-rubber-pool-slides_hero-photo.jpg",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "sku": "fw-brown-leather-fisherman-sandals",
+    "name": "Brown Leather Fisherman Sandals",
+    "spec": "brown woven leather closed-toe fisherman sandals",
+    "price": 69.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Men/Sandals & Slides",
+    "image": "/f/w/fw-brown-leather-fisherman-sandals_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-two-strap-cork-sandals",
+    "name": "Two-Strap Cork Sandals",
+    "spec": "two-strap dark brown leather sandals on a cork footbed",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Men/Sandals & Slides",
+    "image": "/f/w/fw-two-strap-cork-sandals_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-navy-sport-sandals",
+    "name": "Navy Sport Sandals",
+    "spec": "navy webbing hook-and-loop sport sandals with rugged sole",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Men/Sandals & Slides",
+    "image": "/f/w/fw-navy-sport-sandals_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-tan-leather-flip-flops",
+    "name": "Tan Leather Flip-Flops",
+    "spec": "tan leather thong flip-flops with flat sole",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Men/Sandals & Slides",
+    "image": "/f/w/fw-tan-leather-flip-flops_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-nude-pointed-stiletto-pumps",
+    "name": "Nude Pointed Stiletto Pumps",
+    "spec": "nude beige patent pointed-toe stiletto pumps",
+    "price": 89.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Women/Heels",
+    "image": "/f/w/fw-nude-pointed-stiletto-pumps_hero-photo.jpg",
+    "sizes": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "sku": "fw-black-suede-block-heel-pumps",
+    "name": "Black Suede Block-Heel Pumps",
+    "spec": "black suede round-toe block-heel pumps",
+    "price": 79.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Women/Heels",
+    "image": "/f/w/fw-black-suede-block-heel-pumps_hero-photo.jpg",
+    "sizes": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "sku": "fw-red-satin-slingback-heels",
+    "name": "Red Satin Slingback Heels",
+    "spec": "red satin slingback kitten heels",
+    "price": 85.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Heels",
+    "image": "/f/w/fw-red-satin-slingback-heels_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-gold-strappy-evening-sandals",
+    "name": "Gold Strappy Evening Sandals",
+    "spec": "metallic gold strappy high-heel evening sandals",
+    "price": 95.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Heels",
+    "image": "/f/w/fw-gold-strappy-evening-sandals_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-tan-cork-wedge-sandals",
+    "name": "Tan Cork Wedge Sandals",
+    "spec": "tan leather ankle-strap sandals on a cork wedge heel",
+    "price": 69.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Heels",
+    "image": "/f/w/fw-tan-cork-wedge-sandals_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-black-leather-mules",
+    "name": "Black Leather Mules",
+    "spec": "black leather pointed-toe mules with low block heel",
+    "price": 75.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Heels",
+    "image": "/f/w/fw-black-leather-mules_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-black-ballet-flats",
+    "name": "Black Ballet Flats",
+    "spec": "black soft leather ballet flats with small bow",
+    "price": 55.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Women/Flats",
+    "image": "/f/w/fw-black-ballet-flats_hero-photo.jpg",
+    "sizes": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "sku": "fw-blush-pointed-flats",
+    "name": "Blush Pointed Flats",
+    "spec": "blush pink suede pointed-toe flats",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Flats",
+    "image": "/f/w/fw-blush-pointed-flats_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-tan-woven-loafers",
+    "name": "Tan Woven Loafers",
+    "spec": "tan woven leather loafers",
+    "price": 79.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Flats",
+    "image": "/f/w/fw-tan-woven-loafers_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-natural-jute-espadrilles",
+    "name": "Natural Jute Espadrilles",
+    "spec": "cream canvas espadrilles with natural jute rope sole",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Flats",
+    "image": "/f/w/fw-natural-jute-espadrilles_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-silver-embellished-juttis",
+    "name": "Silver Embellished Juttis",
+    "spec": "silver embroidered flat juttis with subtle beadwork",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Flats",
+    "image": "/f/w/fw-silver-embellished-juttis_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-navy-striped-boat-shoes",
+    "name": "Navy Striped Boat Shoes",
+    "spec": "navy leather boat shoes with white stitching and lace",
+    "price": 69.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Flats",
+    "image": "/f/w/fw-navy-striped-boat-shoes_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-white-platform-sneakers",
+    "name": "White Platform Sneakers",
+    "spec": "white leather platform low-top sneakers",
+    "price": 85.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Women/Sneakers",
+    "image": "/f/w/fw-white-platform-sneakers_hero-photo.jpg",
+    "sizes": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "sku": "fw-blush-knit-trainers",
+    "name": "Blush Knit Trainers",
+    "spec": "blush pink knit lace-up trainers with white foam sole",
+    "price": 69.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Women/Sneakers",
+    "image": "/f/w/fw-blush-knit-trainers_hero-photo.jpg",
+    "sizes": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "sku": "fw-cream-canvas-slip-ons",
+    "name": "Cream Canvas Slip-Ons",
+    "spec": "cream canvas slip-on sneakers with white sole",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Sneakers",
+    "image": "/f/w/fw-cream-canvas-slip-ons_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-lilac-retro-runners",
+    "name": "Lilac Retro Runners",
+    "spec": "lilac and white suede-mesh retro runner sneakers",
+    "price": 79.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Sneakers",
+    "image": "/f/w/fw-lilac-retro-runners_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-black-sock-knit-sneakers",
+    "name": "Black Sock-Knit Sneakers",
+    "spec": "black stretch sock-knit high-collar sneakers",
+    "price": 75.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Sneakers",
+    "image": "/f/w/fw-black-sock-knit-sneakers_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-metallic-silver-low-tops",
+    "name": "Metallic Silver Low-Tops",
+    "spec": "metallic silver leather low-top sneakers",
+    "price": 89.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Sneakers",
+    "image": "/f/w/fw-metallic-silver-low-tops_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-black-leather-ankle-boots",
+    "name": "Black Leather Ankle Boots",
+    "spec": "black leather ankle boots with side zip and block heel",
+    "price": 119.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Women/Boots",
+    "image": "/f/w/fw-black-leather-ankle-boots_hero-photo.jpg",
+    "sizes": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "sku": "fw-cognac-knee-high-riding-boots",
+    "name": "Cognac Knee-High Riding Boots",
+    "spec": "cognac brown leather knee-high flat riding boots",
+    "price": 179.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Women/Boots",
+    "image": "/f/w/fw-cognac-knee-high-riding-boots_hero-photo.jpg",
+    "sizes": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "sku": "fw-taupe-suede-heeled-booties",
+    "name": "Taupe Suede Heeled Booties",
+    "spec": "taupe suede pointed heeled ankle booties",
+    "price": 109.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Boots",
+    "image": "/f/w/fw-taupe-suede-heeled-booties_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-black-lug-sole-chelsea-boots",
+    "name": "Black Lug-Sole Chelsea Boots",
+    "spec": "black leather chelsea boots with chunky lug sole",
+    "price": 129.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Boots",
+    "image": "/f/w/fw-black-lug-sole-chelsea-boots_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-cream-shearling-lined-boots",
+    "name": "Cream Shearling-Lined Boots",
+    "spec": "cream suede mid-calf boots with shearling lining",
+    "price": 139.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Boots",
+    "image": "/f/w/fw-cream-shearling-lined-boots_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-white-western-ankle-boots",
+    "name": "White Western Ankle Boots",
+    "spec": "off-white leather western ankle boots with stitched shaft",
+    "price": 135.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Boots",
+    "image": "/f/w/fw-white-western-ankle-boots_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-tan-leather-slide-sandals",
+    "name": "Tan Leather Slide Sandals",
+    "spec": "tan leather wide-strap flat slide sandals",
+    "price": 49.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Women/Sandals",
+    "image": "/f/w/fw-tan-leather-slide-sandals_hero-photo.jpg",
+    "sizes": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "sku": "fw-gold-toe-ring-sandals",
+    "name": "Gold Toe-Ring Sandals",
+    "spec": "gold metallic flat toe-ring sandals",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Sandals",
+    "image": "/f/w/fw-gold-toe-ring-sandals_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-black-gladiator-sandals",
+    "name": "Black Gladiator Sandals",
+    "spec": "black leather multi-strap flat gladiator sandals",
+    "price": 65.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Sandals",
+    "image": "/f/w/fw-black-gladiator-sandals_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-white-chunky-sport-sandals",
+    "name": "White Chunky Sport Sandals",
+    "spec": "white chunky-sole strappy sport sandals",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Sandals",
+    "image": "/f/w/fw-white-chunky-sport-sandals_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-woven-raffia-slides",
+    "name": "Woven Raffia Slides",
+    "spec": "natural woven raffia flat slides",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Sandals",
+    "image": "/f/w/fw-woven-raffia-slides_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-rose-kolhapuri-chappals",
+    "name": "Rose Kolhapuri Chappals",
+    "spec": "rose-tan handcrafted leather kolhapuri chappals",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Women/Sandals",
+    "image": "/f/w/fw-rose-kolhapuri-chappals_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-kids-light-up-sneakers",
+    "name": "Kids Light-Up Sneakers",
+    "spec": "child-sized white and blue sneakers with hook-and-loop straps and light-up sole",
+    "price": 39.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Kids/Sneakers",
+    "image": "/f/w/fw-kids-light-up-sneakers_hero-photo.jpg",
+    "sizes": [
+      "11K",
+      "12K",
+      "13K",
+      "1",
+      "2"
+    ]
+  },
+  {
+    "sku": "fw-kids-rainbow-canvas-high-tops",
+    "name": "Kids Rainbow Canvas High-Tops",
+    "spec": "child-sized white canvas high-tops with muted rainbow trim",
+    "price": 35.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Kids/Sneakers",
+    "image": "/f/w/fw-kids-rainbow-canvas-high-tops_hero-photo.jpg",
+    "sizes": [
+      "11K",
+      "12K",
+      "13K",
+      "1",
+      "2"
+    ]
+  },
+  {
+    "sku": "fw-kids-navy-velcro-trainers",
+    "name": "Kids Navy Velcro Trainers",
+    "spec": "child-sized navy mesh trainers with two hook-and-loop straps",
+    "price": 32.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Kids/Sneakers",
+    "image": "/f/w/fw-kids-navy-velcro-trainers_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-kids-pink-glitter-sneakers",
+    "name": "Kids Pink Glitter Sneakers",
+    "spec": "child-sized soft pink glitter low-top sneakers",
+    "price": 34.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Kids/Sneakers",
+    "image": "/f/w/fw-kids-pink-glitter-sneakers_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-kids-dino-slip-on-sneakers",
+    "name": "Kids Dino Slip-On Sneakers",
+    "spec": "child-sized green slip-on canvas sneakers with small dinosaur print",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Kids/Sneakers",
+    "image": "/f/w/fw-kids-dino-slip-on-sneakers_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-kids-black-school-shoes",
+    "name": "Kids Black School Shoes",
+    "spec": "child-sized black leather hook-and-loop school shoes",
+    "price": 42.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Kids/School Shoes",
+    "image": "/f/w/fw-kids-black-school-shoes_hero-photo.jpg",
+    "sizes": [
+      "11K",
+      "12K",
+      "13K",
+      "1",
+      "2"
+    ]
+  },
+  {
+    "sku": "fw-kids-mary-jane-school-shoes",
+    "name": "Kids Mary Jane School Shoes",
+    "spec": "child-sized black patent mary jane shoes with buckle strap",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Kids/School Shoes",
+    "image": "/f/w/fw-kids-mary-jane-school-shoes_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-kids-lace-up-brogues",
+    "name": "Kids Lace-Up Brogues",
+    "spec": "child-sized black leather lace-up brogue school shoes",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Kids/School Shoes",
+    "image": "/f/w/fw-kids-lace-up-brogues_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-kids-white-pt-shoes",
+    "name": "Kids White PT Shoes",
+    "spec": "child-sized plain white canvas PT shoes",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Kids/School Shoes",
+    "image": "/f/w/fw-kids-white-pt-shoes_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-kids-brown-t-bar-shoes",
+    "name": "Kids Brown T-Bar Shoes",
+    "spec": "child-sized brown leather t-bar shoes",
+    "price": 38.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Kids/School Shoes",
+    "image": "/f/w/fw-kids-brown-t-bar-shoes_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-kids-yellow-rain-boots",
+    "name": "Kids Yellow Rain Boots",
+    "spec": "child-sized mustard yellow rubber rain boots",
+    "price": 25.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Kids/Sandals & Boots",
+    "image": "/f/w/fw-kids-yellow-rain-boots_hero-photo.jpg",
+    "sizes": [
+      "11K",
+      "12K",
+      "13K",
+      "1",
+      "2"
+    ]
+  },
+  {
+    "sku": "fw-kids-blue-sport-sandals",
+    "name": "Kids Blue Sport Sandals",
+    "spec": "child-sized blue closed-toe sport sandals with straps",
+    "price": 27.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Kids/Sandals & Boots",
+    "image": "/f/w/fw-kids-blue-sport-sandals_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-kids-pink-jelly-sandals",
+    "name": "Kids Pink Jelly Sandals",
+    "spec": "child-sized translucent pink jelly sandals",
+    "price": 18.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Kids/Sandals & Boots",
+    "image": "/f/w/fw-kids-pink-jelly-sandals_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-kids-fleece-lined-snow-boots",
+    "name": "Kids Fleece-Lined Snow Boots",
+    "spec": "child-sized red waterproof snow boots with fleece lining",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Kids/Sandals & Boots",
+    "image": "/f/w/fw-kids-fleece-lined-snow-boots_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-baby-soft-leather-booties",
+    "name": "Baby Soft Leather Booties",
+    "spec": "baby soft tan leather crib booties",
+    "price": 22.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Kids/Sandals & Boots",
+    "image": "/f/w/fw-baby-soft-leather-booties_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-cloudstride-road-running-shoes",
+    "name": "Cloudstride Road Running Shoes",
+    "spec": "grey and neon-coral mesh road running shoes with thick foam midsole",
+    "price": 119.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Sports/Running",
+    "image": "/f/w/fw-cloudstride-road-running-shoes_hero-photo.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "sku": "fw-tempo-lightweight-racers",
+    "name": "Tempo Lightweight Racers",
+    "spec": "white and electric blue lightweight racing running shoes",
+    "price": 129.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Sports/Running",
+    "image": "/f/w/fw-tempo-lightweight-racers_hero-photo.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "sku": "fw-daily-cushion-trainers",
+    "name": "Daily Cushion Trainers",
+    "spec": "black mesh daily running shoes with white cushioned midsole",
+    "price": 99.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Sports/Running",
+    "image": "/f/w/fw-daily-cushion-trainers_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-trail-grip-running-shoes",
+    "name": "Trail Grip Running Shoes",
+    "spec": "olive and orange trail running shoes with aggressive lugs",
+    "price": 125.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Sports/Running",
+    "image": "/f/w/fw-trail-grip-running-shoes_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-reflective-night-runners",
+    "name": "Reflective Night Runners",
+    "spec": "charcoal running shoes with reflective silver overlays",
+    "price": 109.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Sports/Running",
+    "image": "/f/w/fw-reflective-night-runners_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-cross-training-shoes",
+    "name": "Cross Training Shoes",
+    "spec": "black and white low-profile cross training shoes",
+    "price": 95.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Sports/Training & Court",
+    "image": "/f/w/fw-cross-training-shoes_hero-photo.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "sku": "fw-white-tennis-court-shoes",
+    "name": "White Tennis Court Shoes",
+    "spec": "white and green tennis court shoes with herringbone sole",
+    "price": 99.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Sports/Training & Court",
+    "image": "/f/w/fw-white-tennis-court-shoes_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-indoor-court-badminton-shoes",
+    "name": "Indoor Court Badminton Shoes",
+    "spec": "white and blue indoor court shoes with gum sole",
+    "price": 85.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Sports/Training & Court",
+    "image": "/f/w/fw-indoor-court-badminton-shoes_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-mid-top-basketball-shoes",
+    "name": "Mid-Top Basketball Shoes",
+    "spec": "red and black mid-top basketball shoes",
+    "price": 135.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Sports/Training & Court",
+    "image": "/f/w/fw-mid-top-basketball-shoes_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-studded-football-boots",
+    "name": "Studded Football Boots",
+    "spec": "black and yellow firm-ground football boots with studs",
+    "price": 89.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Sports/Training & Court",
+    "image": "/f/w/fw-studded-football-boots_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-waterproof-hiking-boots",
+    "name": "Waterproof Hiking Boots",
+    "spec": "brown and grey waterproof mid hiking boots with lug sole",
+    "price": 149.0,
+    "type": "configurable",
+    "department": "Footwear",
+    "category": "Sports/Hiking & Outdoor",
+    "image": "/f/w/fw-waterproof-hiking-boots_hero-photo.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "sku": "fw-low-hiking-shoes",
+    "name": "Low Hiking Shoes",
+    "spec": "grey and teal low-cut hiking shoes",
+    "price": 115.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Sports/Hiking & Outdoor",
+    "image": "/f/w/fw-low-hiking-shoes_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-water-shoes",
+    "name": "Water Shoes",
+    "spec": "black and blue quick-dry water shoes with drainage holes",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Sports/Hiking & Outdoor",
+    "image": "/f/w/fw-water-shoes_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-insulated-winter-hikers",
+    "name": "Insulated Winter Hikers",
+    "spec": "black insulated winter hiking boots with red laces",
+    "price": 165.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Sports/Hiking & Outdoor",
+    "image": "/f/w/fw-insulated-winter-hikers_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-outdoor-recovery-clogs",
+    "name": "Outdoor Recovery Clogs",
+    "spec": "sage green foam outdoor clogs",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Sports/Hiking & Outdoor",
+    "image": "/f/w/fw-outdoor-recovery-clogs_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-cushioned-running-socks-pack",
+    "name": "Cushioned Running Socks Pack",
+    "spec": "three pairs white cushioned ankle running socks",
+    "price": 18.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Accessories/Socks",
+    "image": "/f/w/fw-cushioned-running-socks-pack_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-merino-hiking-socks",
+    "name": "Merino Hiking Socks",
+    "spec": "grey and orange merino wool crew hiking socks",
+    "price": 22.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Accessories/Socks",
+    "image": "/f/w/fw-merino-hiking-socks_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-no-show-liner-socks-pack",
+    "name": "No-Show Liner Socks Pack",
+    "spec": "five pairs beige and black no-show liner socks",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Accessories/Socks",
+    "image": "/f/w/fw-no-show-liner-socks-pack_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-ribbed-dress-socks-pack",
+    "name": "Ribbed Dress Socks Pack",
+    "spec": "three pairs navy, charcoal and black ribbed dress socks",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Accessories/Socks",
+    "image": "/f/w/fw-ribbed-dress-socks-pack_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-kids-animal-socks-pack",
+    "name": "Kids Animal Socks Pack",
+    "spec": "five pairs child-sized colourful animal-print socks",
+    "price": 14.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Accessories/Socks",
+    "image": "/f/w/fw-kids-animal-socks-pack_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-leather-shoe-care-kit",
+    "name": "Leather Shoe Care Kit",
+    "spec": "wooden box shoe care kit with horsehair brushes, polish tins and cloth",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Accessories/Shoe Care",
+    "image": "/f/w/fw-leather-shoe-care-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-suede-cleaning-brush-set",
+    "name": "Suede Cleaning Brush Set",
+    "spec": "suede brush and crepe eraser set",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Accessories/Shoe Care",
+    "image": "/f/w/fw-suede-cleaning-brush-set_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-sneaker-cleaning-kit",
+    "name": "Sneaker Cleaning Kit",
+    "spec": "sneaker cleaning kit with foam bottle, brush and microfibre cloth",
+    "price": 24.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Accessories/Shoe Care",
+    "image": "/f/w/fw-sneaker-cleaning-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-cedar-shoe-trees",
+    "name": "Cedar Shoe Trees",
+    "spec": "pair of natural cedar wood shoe trees",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Accessories/Shoe Care",
+    "image": "/f/w/fw-cedar-shoe-trees_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-waterproofing-protector-spray",
+    "name": "Waterproofing Protector Spray",
+    "spec": "plain unbranded aerosol can of shoe waterproofing spray",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Accessories/Shoe Care",
+    "image": "/f/w/fw-waterproofing-protector-spray_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-memory-foam-insoles",
+    "name": "Memory Foam Insoles",
+    "spec": "pair of grey memory foam insoles",
+    "price": 16.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Accessories/Insoles & Laces",
+    "image": "/f/w/fw-memory-foam-insoles_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-arch-support-insoles",
+    "name": "Arch Support Insoles",
+    "spec": "pair of blue and black arch support orthotic insoles",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Accessories/Insoles & Laces",
+    "image": "/f/w/fw-arch-support-insoles_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-waxed-cotton-laces-set",
+    "name": "Waxed Cotton Laces Set",
+    "spec": "four pairs of waxed cotton round laces in black, brown, tan and white",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Accessories/Insoles & Laces",
+    "image": "/f/w/fw-waxed-cotton-laces-set_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-flat-sneaker-laces-pack",
+    "name": "Flat Sneaker Laces Pack",
+    "spec": "five pairs of flat sneaker laces in assorted colours",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Accessories/Insoles & Laces",
+    "image": "/f/w/fw-flat-sneaker-laces-pack_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-leather-shoe-horn",
+    "name": "Leather Shoe Horn",
+    "spec": "long brown leather and steel shoe horn",
+    "price": 14.0,
+    "type": "simple",
+    "department": "Footwear",
+    "category": "Accessories/Insoles & Laces",
+    "image": "/f/w/fw-leather-shoe-horn_hero-photo.jpg"
+  },
+  {
+    "sku": "fw-bundle-men",
+    "name": "Build Your Own Men Set",
+    "type": "bundle",
+    "department": "Footwear",
+    "category": "Men",
+    "image": "/f/w/fw-grey-knit-slip-on-sneakers_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fw-set-men",
+    "name": "Men Essentials Collection",
+    "type": "grouped",
+    "department": "Footwear",
+    "category": "Men",
+    "image": "/f/w/fw-grey-knit-slip-on-sneakers_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fw-bundle-women",
+    "name": "Build Your Own Women Set",
+    "type": "bundle",
+    "department": "Footwear",
+    "category": "Women",
+    "image": "/f/w/fw-red-satin-slingback-heels_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fw-set-women",
+    "name": "Women Essentials Collection",
+    "type": "grouped",
+    "department": "Footwear",
+    "category": "Women",
+    "image": "/f/w/fw-red-satin-slingback-heels_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fw-bundle-kids",
+    "name": "Build Your Own Kids Set",
+    "type": "bundle",
+    "department": "Footwear",
+    "category": "Kids",
+    "image": "/f/w/fw-kids-navy-velcro-trainers_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fw-set-kids",
+    "name": "Kids Essentials Collection",
+    "type": "grouped",
+    "department": "Footwear",
+    "category": "Kids",
+    "image": "/f/w/fw-kids-navy-velcro-trainers_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fw-bundle-sports",
+    "name": "Build Your Own Sports Set",
+    "type": "bundle",
+    "department": "Footwear",
+    "category": "Sports",
+    "image": "/f/w/fw-daily-cushion-trainers_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fw-set-sports",
+    "name": "Sports Essentials Collection",
+    "type": "grouped",
+    "department": "Footwear",
+    "category": "Sports",
+    "image": "/f/w/fw-daily-cushion-trainers_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fw-bundle-accessories",
+    "name": "Build Your Own Accessories Set",
+    "type": "bundle",
+    "department": "Footwear",
+    "category": "Accessories",
+    "image": "/f/w/fw-cushioned-running-socks-pack_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fw-set-accessories",
+    "name": "Accessories Essentials Collection",
+    "type": "grouped",
+    "department": "Footwear",
+    "category": "Accessories",
+    "image": "/f/w/fw-cushioned-running-socks-pack_hero-photo.jpg",
+    "price": 0.0
+  }
+]

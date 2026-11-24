@@ -1,0 +1,1667 @@
+[
+  {
+    "sku": "fn-atlas-pouf",
+    "name": "Atlas Pouf",
+    "price": 480.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Seating",
+    "image": "/a/t/atlas-pouf_hero.jpg",
+    "images": [
+      "/a/t/atlas-pouf_hero.jpg",
+      "/a/t/atlas-pouf_inhabited.jpg",
+      "/a/t/atlas-pouf_lifestyle.jpg",
+      "/a/t/atlas-pouf_detail.jpg",
+      "/b/e/bed-haven-king-cream_detail.jpg",
+      "/b/e/bed-haven-king-cream_hero.jpg",
+      "/b/e/bed-haven-king-cream_inhabited.jpg",
+      "/b/e/bed-haven-king-cream_lifestyle.jpg",
+      "/b/e/bed-haven-king-oatmeal_detail.jpg",
+      "/b/e/bed-haven-king-oatmeal_hero.jpg",
+      "/b/e/bed-haven-king-oatmeal_inhabited.jpg",
+      "/b/e/bed-haven-king-oatmeal_lifestyle.jpg",
+      "/b/e/bed-haven-king-sage_detail.jpg",
+      "/b/e/bed-haven-king-sage_hero.jpg",
+      "/b/e/bed-haven-king-sage_inhabited.jpg",
+      "/b/e/bed-haven-king-sage_lifestyle.jpg",
+      "/b/e/bed-haven-queen-cream_detail.jpg",
+      "/b/e/bed-haven-queen-cream_hero.jpg",
+      "/b/e/bed-haven-queen-cream_inhabited.jpg",
+      "/b/e/bed-haven-queen-cream_lifestyle.jpg",
+      "/b/e/bed-haven-queen-oatmeal_detail.jpg",
+      "/b/e/bed-haven-queen-oatmeal_hero.jpg",
+      "/b/e/bed-haven-queen-oatmeal_inhabited.jpg",
+      "/b/e/bed-haven-queen-oatmeal_lifestyle.jpg",
+      "/b/e/bed-haven-queen-sage_detail.jpg",
+      "/b/e/bed-haven-queen-sage_hero.jpg",
+      "/b/e/bed-haven-queen-sage_inhabited.jpg",
+      "/b/e/bed-haven-queen-sage_lifestyle.jpg",
+      "/b/e/bedding-linen-cream_detail.jpg",
+      "/b/e/bedding-linen-cream_hero.jpg",
+      "/b/e/bedding-linen-cream_inhabited.jpg",
+      "/b/e/bedding-linen-cream_lifestyle.jpg",
+      "/b/e/bedding-linen-grey_detail.jpg",
+      "/b/e/bedding-linen-grey_hero.jpg",
+      "/b/e/bedding-linen-grey_inhabited.jpg",
+      "/b/e/bedding-linen-grey_lifestyle.jpg",
+      "/b/e/bedding-linen-sage_detail.jpg",
+      "/b/e/bedding-linen-sage_hero.jpg",
+      "/b/e/bedding-linen-sage_inhabited.jpg",
+      "/b/e/bedding-linen-sage_lifestyle.jpg",
+      "/b/e/bedding-linen-white_detail.jpg",
+      "/b/e/bedding-linen-white_hero.jpg",
+      "/b/e/bedding-linen-white_inhabited.jpg",
+      "/b/e/bedding-linen-white_lifestyle.jpg",
+      "/c/h/chair-mjuk-charcoal_detail.jpg",
+      "/c/h/chair-mjuk-charcoal_hero.jpg",
+      "/c/h/chair-mjuk-charcoal_inhabited.jpg",
+      "/c/h/chair-mjuk-charcoal_lifestyle.jpg",
+      "/c/h/chair-mjuk-cream_detail.jpg",
+      "/c/h/chair-mjuk-cream_hero.jpg",
+      "/c/h/chair-mjuk-cream_inhabited.jpg",
+      "/c/h/chair-mjuk-cream_lifestyle.jpg",
+      "/c/h/chair-mjuk-oatmeal_detail.jpg",
+      "/c/h/chair-mjuk-oatmeal_hero.jpg",
+      "/c/h/chair-mjuk-oatmeal_inhabited.jpg",
+      "/c/h/chair-mjuk-oatmeal_lifestyle.jpg",
+      "/c/h/chair-mjuk-sage_detail.jpg",
+      "/c/h/chair-mjuk-sage_hero.jpg",
+      "/c/h/chair-mjuk-sage_inhabited.jpg",
+      "/c/h/chair-mjuk-sage_lifestyle.jpg",
+      "/c/h/chair-vila-boucle_detail.jpg",
+      "/c/h/chair-vila-boucle_hero.jpg",
+      "/c/h/chair-vila-boucle_inhabited.jpg",
+      "/c/h/chair-vila-boucle_lifestyle.jpg",
+      "/c/h/chair-vila-leather_detail.jpg",
+      "/c/h/chair-vila-leather_hero.jpg",
+      "/c/h/chair-vila-leather_inhabited.jpg",
+      "/c/h/chair-vila-leather_lifestyle.jpg",
+      "/c/h/chair-vila-linen_detail.jpg",
+      "/c/h/chair-vila-linen_hero.jpg",
+      "/c/h/chair-vila-linen_inhabited.jpg",
+      "/c/h/chair-vila-linen_lifestyle.jpg",
+      "/c/h/chair-vila-velvet_detail.jpg",
+      "/c/h/chair-vila-velvet_hero.jpg",
+      "/c/h/chair-vila-velvet_inhabited.jpg",
+      "/c/h/chair-vila-velvet_lifestyle.jpg",
+      "/c/u/cushion-boucle-charcoal_detail.jpg",
+      "/c/u/cushion-boucle-charcoal_hero.jpg",
+      "/c/u/cushion-boucle-charcoal_inhabited.jpg",
+      "/c/u/cushion-boucle-charcoal_lifestyle.jpg",
+      "/c/u/cushion-boucle-cream_detail.jpg",
+      "/c/u/cushion-boucle-cream_hero.jpg",
+      "/c/u/cushion-boucle-cream_inhabited.jpg",
+      "/c/u/cushion-boucle-cream_lifestyle.jpg",
+      "/c/u/cushion-boucle-oatmeal_detail.jpg",
+      "/c/u/cushion-boucle-oatmeal_hero.jpg",
+      "/c/u/cushion-boucle-oatmeal_inhabited.jpg",
+      "/c/u/cushion-boucle-oatmeal_lifestyle.jpg",
+      "/c/u/cushion-boucle-sage_detail.jpg",
+      "/c/u/cushion-boucle-sage_hero.jpg",
+      "/c/u/cushion-boucle-sage_inhabited.jpg",
+      "/c/u/cushion-boucle-sage_lifestyle.jpg",
+      "/s/o/sofa-meridian-2seat-charcoal_detail.jpg",
+      "/s/o/sofa-meridian-2seat-charcoal_hero.jpg",
+      "/s/o/sofa-meridian-2seat-charcoal_inhabited.jpg",
+      "/s/o/sofa-meridian-2seat-charcoal_lifestyle.jpg",
+      "/s/o/sofa-meridian-2seat-cream_detail.jpg",
+      "/s/o/sofa-meridian-2seat-cream_hero.jpg",
+      "/s/o/sofa-meridian-2seat-cream_inhabited.jpg",
+      "/s/o/sofa-meridian-2seat-cream_lifestyle.jpg",
+      "/s/o/sofa-meridian-2seat-sage_detail.jpg",
+      "/s/o/sofa-meridian-2seat-sage_hero.jpg",
+      "/s/o/sofa-meridian-2seat-sage_inhabited.jpg",
+      "/s/o/sofa-meridian-2seat-sage_lifestyle.jpg",
+      "/s/o/sofa-meridian-3seat-charcoal_detail.jpg",
+      "/s/o/sofa-meridian-3seat-charcoal_hero.jpg",
+      "/s/o/sofa-meridian-3seat-charcoal_inhabited.jpg",
+      "/s/o/sofa-meridian-3seat-charcoal_lifestyle.jpg",
+      "/s/o/sofa-meridian-3seat-cream_detail.jpg",
+      "/s/o/sofa-meridian-3seat-cream_hero.jpg",
+      "/s/o/sofa-meridian-3seat-cream_inhabited.jpg",
+      "/s/o/sofa-meridian-3seat-cream_lifestyle.jpg",
+      "/s/o/sofa-meridian-3seat-sage_detail.jpg",
+      "/s/o/sofa-meridian-3seat-sage_hero.jpg",
+      "/s/o/sofa-meridian-3seat-sage_inhabited.jpg",
+      "/s/o/sofa-meridian-3seat-sage_lifestyle.jpg",
+      "/s/o/sofa-meridian-corner-charcoal_detail.jpg",
+      "/s/o/sofa-meridian-corner-charcoal_hero.jpg",
+      "/s/o/sofa-meridian-corner-charcoal_inhabited.jpg",
+      "/s/o/sofa-meridian-corner-charcoal_lifestyle.jpg",
+      "/s/o/sofa-meridian-corner-cream_detail.jpg",
+      "/s/o/sofa-meridian-corner-cream_hero.jpg",
+      "/s/o/sofa-meridian-corner-cream_inhabited.jpg",
+      "/s/o/sofa-meridian-corner-cream_lifestyle.jpg",
+      "/s/o/sofa-meridian-corner-sage_detail.jpg",
+      "/s/o/sofa-meridian-corner-sage_hero.jpg",
+      "/s/o/sofa-meridian-corner-sage_inhabited.jpg",
+      "/s/o/sofa-meridian-corner-sage_lifestyle.jpg",
+      "/s/o/sofa-meridian-ottoman-charcoal_detail.jpg",
+      "/s/o/sofa-meridian-ottoman-charcoal_hero.jpg",
+      "/s/o/sofa-meridian-ottoman-charcoal_inhabited.jpg",
+      "/s/o/sofa-meridian-ottoman-charcoal_lifestyle.jpg",
+      "/s/o/sofa-meridian-ottoman-cream_detail.jpg",
+      "/s/o/sofa-meridian-ottoman-cream_hero.jpg",
+      "/s/o/sofa-meridian-ottoman-cream_inhabited.jpg",
+      "/s/o/sofa-meridian-ottoman-cream_lifestyle.jpg",
+      "/s/o/sofa-meridian-ottoman-sage_detail.jpg",
+      "/s/o/sofa-meridian-ottoman-sage_hero.jpg",
+      "/s/o/sofa-meridian-ottoman-sage_inhabited.jpg",
+      "/s/o/sofa-meridian-ottoman-sage_lifestyle.jpg",
+      "/t/a/table-ovale-4seat_detail.jpg",
+      "/t/a/table-ovale-4seat_hero.jpg",
+      "/t/a/table-ovale-4seat_inhabited.jpg",
+      "/t/a/table-ovale-4seat_lifestyle.jpg",
+      "/t/a/table-ovale-8seat_detail.jpg",
+      "/t/a/table-ovale-8seat_hero.jpg",
+      "/t/a/table-ovale-8seat_inhabited.jpg",
+      "/t/a/table-ovale-8seat_lifestyle.jpg",
+      "/t/a/table-side-nook-charcoal_detail.jpg",
+      "/t/a/table-side-nook-charcoal_hero.jpg",
+      "/t/a/table-side-nook-charcoal_inhabited.jpg",
+      "/t/a/table-side-nook-charcoal_lifestyle.jpg",
+      "/t/a/table-side-nook-oak_detail.jpg",
+      "/t/a/table-side-nook-oak_hero.jpg",
+      "/t/a/table-side-nook-oak_inhabited.jpg",
+      "/t/a/table-side-nook-oak_lifestyle.jpg",
+      "/t/a/table-side-nook-sage_detail.jpg",
+      "/t/a/table-side-nook-sage_hero.jpg",
+      "/t/a/table-side-nook-sage_inhabited.jpg",
+      "/t/a/table-side-nook-sage_lifestyle.jpg"
+    ]
+  },
+  {
+    "sku": "fn-bed-walnut-cane",
+    "name": "Cane Bed Frame",
+    "price": 1800.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Bedroom/Beds",
+    "image": "/b/e/bed-walnut-cane_hero.jpg",
+    "images": [
+      "/b/e/bed-walnut-cane_hero.jpg",
+      "/b/e/bed-walnut-cane_inhabited.jpg",
+      "/b/e/bed-walnut-cane_lifestyle.jpg",
+      "/b/e/bed-walnut-cane_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-bench-bedroom-bolster",
+    "name": "Sven Bedroom Bench",
+    "price": 650.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Bedroom/Seating",
+    "image": "/b/e/bench-bedroom-bolster_hero.jpg",
+    "images": [
+      "/b/e/bench-bedroom-bolster_hero.jpg",
+      "/b/e/bench-bedroom-bolster_inhabited.jpg",
+      "/b/e/bench-bedroom-bolster_lifestyle.jpg",
+      "/b/e/bench-bedroom-bolster_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-bench-dining",
+    "name": "Sittbänk Dining Bench",
+    "price": 680.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Dining/Seating",
+    "image": "/b/e/bench-dining_hero.jpg",
+    "images": [
+      "/b/e/bench-dining_hero.jpg",
+      "/b/e/bench-dining_inhabited.jpg",
+      "/b/e/bench-dining_lifestyle.jpg",
+      "/b/e/bench-dining_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-blanket-waffle-weave",
+    "name": "Waffle Blanket",
+    "price": 125.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Bedroom/Textiles",
+    "image": "/b/l/blanket-waffle-weave_hero.jpg",
+    "images": [
+      "/b/l/blanket-waffle-weave_hero.jpg",
+      "/b/l/blanket-waffle-weave_inhabited.jpg",
+      "/b/l/blanket-waffle-weave_lifestyle.jpg",
+      "/b/l/blanket-waffle-weave_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-bookends-travertine",
+    "name": "Sten Travertine Bookends",
+    "price": 95.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Accessories/Objects",
+    "image": "/b/o/bookends-travertine_hero.jpg",
+    "images": [
+      "/b/o/bookends-travertine_hero.jpg",
+      "/b/o/bookends-travertine_inhabited.jpg",
+      "/b/o/bookends-travertine_lifestyle.jpg",
+      "/b/o/bookends-travertine_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-books-coffee-table",
+    "name": "Koti Book Collection",
+    "price": 85.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Accessories/Objects",
+    "image": "/b/o/books-coffee-table_hero.jpg",
+    "images": [
+      "/b/o/books-coffee-table_hero.jpg",
+      "/b/o/books-coffee-table_inhabited.jpg",
+      "/b/o/books-coffee-table_lifestyle.jpg",
+      "/b/o/books-coffee-table_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-bookshelf-asymmetric",
+    "name": "Geometri Bookshelf",
+    "price": 950.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Office/Storage",
+    "image": "/b/o/bookshelf-asymmetric_hero.jpg",
+    "images": [
+      "/b/o/bookshelf-asymmetric_hero.jpg",
+      "/b/o/bookshelf-asymmetric_inhabited.jpg",
+      "/b/o/bookshelf-asymmetric_lifestyle.jpg",
+      "/b/o/bookshelf-asymmetric_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-bowl-brass",
+    "name": "Luna Brass Bowl",
+    "price": 75.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Accessories/Vases & Vessels",
+    "image": "/b/o/bowl-brass_hero.jpg",
+    "images": [
+      "/b/o/bowl-brass_hero.jpg",
+      "/b/o/bowl-brass_inhabited.jpg",
+      "/b/o/bowl-brass_lifestyle.jpg",
+      "/b/o/bowl-brass_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-bowl-grov-serving",
+    "name": "Grov Serving Bowl",
+    "price": 65.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Dining/Tableware",
+    "image": "/b/o/bowl-grov-serving_hero.jpg",
+    "images": [
+      "/b/o/bowl-grov-serving_hero.jpg",
+      "/b/o/bowl-grov-serving_lifestyle.jpg",
+      "/b/o/bowl-grov-serving_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-bowls-serving-stoneware",
+    "name": "Nesting Serving Bowls",
+    "price": 85.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Dining/Tableware",
+    "image": "/b/o/bowls-serving-stoneware_hero.jpg",
+    "images": [
+      "/b/o/bowls-serving-stoneware_hero.jpg",
+      "/b/o/bowls-serving-stoneware_inhabited.jpg",
+      "/b/o/bowls-serving-stoneware_lifestyle.jpg",
+      "/b/o/bowls-serving-stoneware_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-cabinet-bar",
+    "name": "Spegel Bar Cabinet",
+    "price": 2100.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Dining/Storage",
+    "image": "/c/a/cabinet-bar_hero.jpg",
+    "images": [
+      "/c/a/cabinet-bar_hero.jpg",
+      "/c/a/cabinet-bar_inhabited.jpg",
+      "/c/a/cabinet-bar_lifestyle.jpg",
+      "/c/a/cabinet-bar_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-cabinet-display-fluted",
+    "name": "Fluted Display Cabinet",
+    "price": 2100.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Storage",
+    "image": "/c/a/cabinet-display-fluted_hero.jpg",
+    "images": [
+      "/c/a/cabinet-display-fluted_hero.jpg",
+      "/c/a/cabinet-display-fluted_inhabited.jpg",
+      "/c/a/cabinet-display-fluted_lifestyle.jpg",
+      "/c/a/cabinet-display-fluted_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-cabinet-record-arcade",
+    "name": "Arcade Record Cabinet",
+    "price": 1200.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Storage",
+    "image": "/c/a/cabinet-record-arcade_hero.jpg",
+    "images": [
+      "/c/a/cabinet-record-arcade_hero.jpg",
+      "/c/a/cabinet-record-arcade_inhabited.jpg",
+      "/c/a/cabinet-record-arcade_lifestyle.jpg",
+      "/c/a/cabinet-record-arcade_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-candle-ceramic",
+    "name": "Doft Scented Candle",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Accessories/Objects",
+    "image": "/c/a/candle-ceramic_hero.jpg",
+    "images": [
+      "/c/a/candle-ceramic_hero.jpg",
+      "/c/a/candle-ceramic_inhabited.jpg",
+      "/c/a/candle-ceramic_lifestyle.jpg",
+      "/c/a/candle-ceramic_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-candlesticks-brass-trio",
+    "name": "Trio Candlesticks",
+    "price": 95.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Dining/Tableware",
+    "image": "/c/a/candlesticks-brass-trio_hero.jpg",
+    "images": [
+      "/c/a/candlesticks-brass-trio_hero.jpg",
+      "/c/a/candlesticks-brass-trio_inhabited.jpg",
+      "/c/a/candlesticks-brass-trio_lifestyle.jpg",
+      "/c/a/candlesticks-brass-trio_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-chair-desk-wood",
+    "name": "Arbete Desk Chair",
+    "price": 750.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Office/Seating",
+    "image": "/c/h/chair-desk-wood_hero.jpg",
+    "images": [
+      "/c/h/chair-desk-wood_hero.jpg",
+      "/c/h/chair-desk-wood_inhabited.jpg",
+      "/c/h/chair-desk-wood_lifestyle.jpg",
+      "/c/h/chair-desk-wood_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-chair-dining-wood",
+    "name": "Kaari Dining Chair",
+    "price": 450.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Dining/Seating",
+    "image": "/c/h/chair-dining-wood_hero.jpg",
+    "images": [
+      "/c/h/chair-dining-wood_hero.jpg",
+      "/c/h/chair-dining-wood_inhabited.jpg",
+      "/c/h/chair-dining-wood_lifestyle.jpg",
+      "/c/h/chair-dining-wood_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-chair-hanging-egg",
+    "name": "Svev Hanging Chair",
+    "price": 1200.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "More/Outdoor/Seating",
+    "image": "/c/h/chair-hanging-egg_hero.jpg",
+    "images": [
+      "/c/h/chair-hanging-egg_hero.jpg",
+      "/c/h/chair-hanging-egg_inhabited.jpg",
+      "/c/h/chair-hanging-egg_lifestyle.jpg",
+      "/c/h/chair-hanging-egg_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-chair-host-arms",
+    "name": "Carver Host Chair",
+    "price": 750.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Dining/Seating",
+    "image": "/c/h/chair-host-arms_hero.jpg",
+    "images": [
+      "/c/h/chair-host-arms_hero.jpg",
+      "/c/h/chair-host-arms_inhabited.jpg",
+      "/c/h/chair-host-arms_lifestyle.jpg",
+      "/c/h/chair-host-arms_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-chair-outdoor-lounge",
+    "name": "Tropisk Lounge Chair",
+    "price": 950.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "More/Outdoor/Seating",
+    "image": "/c/h/chair-outdoor-lounge_hero.jpg",
+    "images": [
+      "/c/h/chair-outdoor-lounge_hero.jpg",
+      "/c/h/chair-outdoor-lounge_inhabited.jpg",
+      "/c/h/chair-outdoor-lounge_lifestyle.jpg",
+      "/c/h/chair-outdoor-lounge_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-chair-task-brass",
+    "name": "Pivot Task Chair",
+    "price": 580.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Office/Seating",
+    "image": "/c/h/chair-task-brass_hero.jpg",
+    "images": [
+      "/c/h/chair-task-brass_hero.jpg",
+      "/c/h/chair-task-brass_inhabited.jpg",
+      "/c/h/chair-task-brass_lifestyle.jpg",
+      "/c/h/chair-task-brass_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-chandelier-cluster",
+    "name": "Orb Cluster Chandelier",
+    "price": 420.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Dining/Lighting",
+    "image": "/c/h/chandelier-cluster_hero.jpg",
+    "images": [
+      "/c/h/chandelier-cluster_hero.jpg",
+      "/c/h/chandelier-cluster_inhabited.jpg",
+      "/c/h/chandelier-cluster_lifestyle.jpg",
+      "/c/h/chandelier-cluster_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-clock-minimal",
+    "name": "Tid Clock",
+    "price": 95.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Accessories/Wall Decor",
+    "image": "/c/l/clock-minimal_hero.jpg",
+    "images": [
+      "/c/l/clock-minimal_hero.jpg",
+      "/c/l/clock-minimal_inhabited.jpg",
+      "/c/l/clock-minimal_lifestyle.jpg",
+      "/c/l/clock-minimal_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-credenza-filing",
+    "name": "Arkiv Filing Credenza",
+    "price": 1100.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Office/Storage",
+    "image": "/c/r/credenza-filing_hero.jpg",
+    "images": [
+      "/c/r/credenza-filing_hero.jpg",
+      "/c/r/credenza-filing_inhabited.jpg",
+      "/c/r/credenza-filing_lifestyle.jpg",
+      "/c/r/credenza-filing_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-curtains-linen-panel",
+    "name": "Linen Curtain Panels",
+    "price": 185.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Textiles",
+    "image": "/c/u/curtains-linen-panel_hero.jpg",
+    "images": [
+      "/c/u/curtains-linen-panel_hero.jpg",
+      "/c/u/curtains-linen-panel_inhabited.jpg",
+      "/c/u/curtains-linen-panel_lifestyle.jpg",
+      "/c/u/curtains-linen-panel_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-cushion-leather",
+    "name": "Hide Leather Cushion",
+    "price": 125.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Accessories/Textiles",
+    "image": "/c/u/cushion-leather_hero.jpg",
+    "images": [
+      "/c/u/cushion-leather_hero.jpg",
+      "/c/u/cushion-leather_inhabited.jpg",
+      "/c/u/cushion-leather_lifestyle.jpg",
+      "/c/u/cushion-leather_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-desk-executive",
+    "name": "Direktør Executive Desk",
+    "price": 1400.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Office/Desks",
+    "image": "/d/e/desk-executive_hero.jpg",
+    "images": [
+      "/d/e/desk-executive_hero.jpg",
+      "/d/e/desk-executive_inhabited.jpg",
+      "/d/e/desk-executive_lifestyle.jpg",
+      "/d/e/desk-executive_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-desk-pad-leather",
+    "name": "Executive Desk Pad",
+    "price": 95.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Office/Accessories",
+    "image": "/d/e/desk-pad-leather_hero.jpg",
+    "images": [
+      "/d/e/desk-pad-leather_hero.jpg",
+      "/d/e/desk-pad-leather_inhabited.jpg",
+      "/d/e/desk-pad-leather_lifestyle.jpg",
+      "/d/e/desk-pad-leather_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-desk-wall-fold",
+    "name": "Fold Wall Desk",
+    "price": 520.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Office/Desks",
+    "image": "/d/e/desk-wall-fold_hero.jpg",
+    "images": [
+      "/d/e/desk-wall-fold_hero.jpg",
+      "/d/e/desk-wall-fold_inhabited.jpg",
+      "/d/e/desk-wall-fold_lifestyle.jpg",
+      "/d/e/desk-wall-fold_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-desk-writing",
+    "name": "Skriva Writing Desk",
+    "price": 680.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Office/Desks",
+    "image": "/d/e/desk-writing_hero.jpg",
+    "images": [
+      "/d/e/desk-writing_hero.jpg",
+      "/d/e/desk-writing_inhabited.jpg",
+      "/d/e/desk-writing_lifestyle.jpg",
+      "/d/e/desk-writing_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-dinnerware-speckled-cream",
+    "name": "Speckled Dinnerware Set",
+    "price": 145.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Dining/Tableware",
+    "image": "/d/i/dinnerware-speckled-cream_hero.jpg",
+    "images": [
+      "/d/i/dinnerware-speckled-cream_hero.jpg",
+      "/d/i/dinnerware-speckled-cream_inhabited.jpg",
+      "/d/i/dinnerware-speckled-cream_lifestyle.jpg",
+      "/d/i/dinnerware-speckled-cream_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-dresser-fluted",
+    "name": "Fluted Dresser",
+    "price": 1600.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Bedroom/Dressers",
+    "image": "/d/r/dresser-fluted_hero.jpg",
+    "images": [
+      "/d/r/dresser-fluted_hero.jpg",
+      "/d/r/dresser-fluted_inhabited.jpg",
+      "/d/r/dresser-fluted_lifestyle.jpg",
+      "/d/r/dresser-fluted_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-dresser-tall-brass",
+    "name": "Seren Tall Chest",
+    "price": 1200.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Bedroom/Dressers",
+    "image": "/d/r/dresser-tall-brass_hero.jpg",
+    "images": [
+      "/d/r/dresser-tall-brass_hero.jpg",
+      "/d/r/dresser-tall-brass_inhabited.jpg",
+      "/d/r/dresser-tall-brass_lifestyle.jpg",
+      "/d/r/dresser-tall-brass_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-fireplace-cylinder-white",
+    "name": "Orb Floor Fireplace",
+    "price": 1800.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Fireplaces",
+    "image": "/f/i/fireplace-cylinder-white_hero.jpg",
+    "images": [
+      "/f/i/fireplace-cylinder-white_hero.jpg",
+      "/f/i/fireplace-cylinder-white_inhabited.jpg",
+      "/f/i/fireplace-cylinder-white_lifestyle.jpg",
+      "/f/i/fireplace-cylinder-white_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-fireplace-dome-black",
+    "name": "Ignis Dome Fireplace",
+    "price": 2400.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Fireplaces",
+    "image": "/f/i/fireplace-dome-black_hero.jpg",
+    "images": [
+      "/f/i/fireplace-dome-black_hero.jpg",
+      "/f/i/fireplace-dome-black_inhabited.jpg",
+      "/f/i/fireplace-dome-black_lifestyle.jpg",
+      "/f/i/fireplace-dome-black_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-fireplace-ground-grey",
+    "name": "Terra Ground Fireplace",
+    "price": 1100.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Fireplaces",
+    "image": "/f/i/fireplace-ground-grey_hero.jpg",
+    "images": [
+      "/f/i/fireplace-ground-grey_hero.jpg",
+      "/f/i/fireplace-ground-grey_inhabited.jpg",
+      "/f/i/fireplace-ground-grey_lifestyle.jpg",
+      "/f/i/fireplace-ground-grey_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-fireplace-oval-wall",
+    "name": "Luna Wall Fireplace",
+    "price": 1500.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Fireplaces",
+    "image": "/f/i/fireplace-oval-wall_hero.jpg",
+    "images": [
+      "/f/i/fireplace-oval-wall_hero.jpg",
+      "/f/i/fireplace-oval-wall_inhabited.jpg",
+      "/f/i/fireplace-oval-wall_lifestyle.jpg",
+      "/f/i/fireplace-oval-wall_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-hutch-display",
+    "name": "Hylla Hutch",
+    "price": 1400.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Dining/Storage",
+    "image": "/h/u/hutch-display_hero.jpg",
+    "images": [
+      "/h/u/hutch-display_hero.jpg",
+      "/h/u/hutch-display_inhabited.jpg",
+      "/h/u/hutch-display_lifestyle.jpg",
+      "/h/u/hutch-display_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-lamp-arc-floor",
+    "name": "Arc Floor Lamp",
+    "price": 380.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Lighting",
+    "image": "/l/a/lamp-arc-floor_hero.jpg",
+    "images": [
+      "/l/a/lamp-arc-floor_hero.jpg",
+      "/l/a/lamp-arc-floor_inhabited.jpg",
+      "/l/a/lamp-arc-floor_lifestyle.jpg",
+      "/l/a/lamp-arc-floor_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-lamp-bedside-mushroom",
+    "name": "Svamp Bedside Lamp",
+    "price": 165.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Bedroom/Lighting",
+    "image": "/l/a/lamp-bedside-mushroom_hero.jpg",
+    "images": [
+      "/l/a/lamp-bedside-mushroom_hero.jpg",
+      "/l/a/lamp-bedside-mushroom_inhabited.jpg",
+      "/l/a/lamp-bedside-mushroom_lifestyle.jpg",
+      "/l/a/lamp-bedside-mushroom_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-lamp-desk-brass",
+    "name": "Flex Desk Lamp",
+    "price": 245.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Office/Lighting",
+    "image": "/l/a/lamp-desk-brass_hero.jpg",
+    "images": [
+      "/l/a/lamp-desk-brass_hero.jpg",
+      "/l/a/lamp-desk-brass_inhabited.jpg",
+      "/l/a/lamp-desk-brass_lifestyle.jpg",
+      "/l/a/lamp-desk-brass_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-lamp-table-sculptural",
+    "name": "Forma Table Lamp",
+    "price": 180.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Lighting",
+    "image": "/l/a/lamp-table-sculptural_hero.jpg",
+    "images": [
+      "/l/a/lamp-table-sculptural_hero.jpg",
+      "/l/a/lamp-table-sculptural_inhabited.jpg",
+      "/l/a/lamp-table-sculptural_lifestyle.jpg",
+      "/l/a/lamp-table-sculptural_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-lamp-wall-reading",
+    "name": "Flex Reading Lamp",
+    "price": 195.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Bedroom/Lighting",
+    "image": "/l/a/lamp-wall-reading_hero.jpg",
+    "images": [
+      "/l/a/lamp-wall-reading_hero.jpg",
+      "/l/a/lamp-wall-reading_inhabited.jpg",
+      "/l/a/lamp-wall-reading_lifestyle.jpg",
+      "/l/a/lamp-wall-reading_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-lantern-outdoor-floor",
+    "name": "Lumina Floor Lantern",
+    "price": 145.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "More/Outdoor/Accessories",
+    "image": "/l/a/lantern-outdoor-floor_hero.jpg",
+    "images": [
+      "/l/a/lantern-outdoor-floor_hero.jpg",
+      "/l/a/lantern-outdoor-floor_inhabited.jpg",
+      "/l/a/lantern-outdoor-floor_lifestyle.jpg",
+      "/l/a/lantern-outdoor-floor_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-letter-tray-brass",
+    "name": "Brev Letter Tray",
+    "price": 65.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Office/Accessories",
+    "image": "/l/e/letter-tray-brass_hero.jpg",
+    "images": [
+      "/l/e/letter-tray-brass_hero.jpg",
+      "/l/e/letter-tray-brass_inhabited.jpg",
+      "/l/e/letter-tray-brass_lifestyle.jpg",
+      "/l/e/letter-tray-brass_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-light-monitor-bar",
+    "name": "Screen Light Bar",
+    "price": 125.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Office/Lighting",
+    "image": "/l/i/light-monitor-bar_hero.jpg",
+    "images": [
+      "/l/i/light-monitor-bar_hero.jpg",
+      "/l/i/light-monitor-bar_inhabited.jpg",
+      "/l/i/light-monitor-bar_lifestyle.jpg",
+      "/l/i/light-monitor-bar_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-mirror-round-wood",
+    "name": "Cirkel Mirror",
+    "price": 280.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Accessories/Wall Decor",
+    "image": "/m/i/mirror-round-wood_hero.jpg",
+    "images": [
+      "/m/i/mirror-round-wood_hero.jpg",
+      "/m/i/mirror-round-wood_inhabited.jpg",
+      "/m/i/mirror-round-wood_lifestyle.jpg",
+      "/m/i/mirror-round-wood_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-nightstand-floating",
+    "name": "Drift Nightstand",
+    "price": 280.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Bedroom/Nightstands",
+    "image": "/n/i/nightstand-floating_hero.jpg",
+    "images": [
+      "/n/i/nightstand-floating_hero.jpg",
+      "/n/i/nightstand-floating_inhabited.jpg",
+      "/n/i/nightstand-floating_lifestyle.jpg",
+      "/n/i/nightstand-floating_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-nightstand-rounded",
+    "name": "Luna Nightstand",
+    "price": 380.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Bedroom/Nightstands",
+    "image": "/n/i/nightstand-rounded_hero.jpg",
+    "images": [
+      "/n/i/nightstand-rounded_hero.jpg",
+      "/n/i/nightstand-rounded_inhabited.jpg",
+      "/n/i/nightstand-rounded_lifestyle.jpg",
+      "/n/i/nightstand-rounded_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-nightstand-terrazzo",
+    "name": "Pillar Nightstand",
+    "price": 320.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Bedroom/Nightstands",
+    "image": "/n/i/nightstand-terrazzo_hero.jpg",
+    "images": [
+      "/n/i/nightstand-terrazzo_hero.jpg",
+      "/n/i/nightstand-terrazzo_inhabited.jpg",
+      "/n/i/nightstand-terrazzo_lifestyle.jpg",
+      "/n/i/nightstand-terrazzo_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-orbit-swivel-chair",
+    "name": "Orbit Swivel Chair",
+    "price": 1100.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Seating",
+    "image": "/o/r/orbit-swivel-chair_hero.jpg",
+    "images": [
+      "/o/r/orbit-swivel-chair_hero.jpg",
+      "/o/r/orbit-swivel-chair_inhabited.jpg",
+      "/o/r/orbit-swivel-chair_lifestyle.jpg",
+      "/o/r/orbit-swivel-chair_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-organiser-desktop",
+    "name": "Ordna Desktop Organiser",
+    "price": 185.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Office/Storage",
+    "image": "/o/r/organiser-desktop_hero.jpg",
+    "images": [
+      "/o/r/organiser-desktop_hero.jpg",
+      "/o/r/organiser-desktop_inhabited.jpg",
+      "/o/r/organiser-desktop_lifestyle.jpg",
+      "/o/r/organiser-desktop_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-pen-holder-concrete",
+    "name": "Forma Pen Holder",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Office/Accessories",
+    "image": "/p/e/pen-holder-concrete_hero.jpg",
+    "images": [
+      "/p/e/pen-holder-concrete_hero.jpg",
+      "/p/e/pen-holder-concrete_inhabited.jpg",
+      "/p/e/pen-holder-concrete_lifestyle.jpg",
+      "/p/e/pen-holder-concrete_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-pendant-globe-cluster",
+    "name": "Orion Pendant Cluster",
+    "price": 420.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Lighting",
+    "image": "/p/e/pendant-globe-cluster_hero.jpg",
+    "images": [
+      "/p/e/pendant-globe-cluster_hero.jpg",
+      "/p/e/pendant-globe-cluster_inhabited.jpg",
+      "/p/e/pendant-globe-cluster_lifestyle.jpg",
+      "/p/e/pendant-globe-cluster_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-pendant-linear-dining",
+    "name": "Linje Linear Pendant",
+    "price": 380.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Dining/Lighting",
+    "image": "/p/e/pendant-linear-dining_hero.jpg",
+    "images": [
+      "/p/e/pendant-linear-dining_hero.jpg",
+      "/p/e/pendant-linear-dining_inhabited.jpg",
+      "/p/e/pendant-linear-dining_lifestyle.jpg",
+      "/p/e/pendant-linear-dining_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-plant-stand-teak",
+    "name": "Tier Plant Stand",
+    "price": 120.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "More/Outdoor/Accessories",
+    "image": "/p/l/plant-stand-teak_hero.jpg",
+    "images": [
+      "/p/l/plant-stand-teak_hero.jpg",
+      "/p/l/plant-stand-teak_inhabited.jpg",
+      "/p/l/plant-stand-teak_lifestyle.jpg",
+      "/p/l/plant-stand-teak_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-planter-concrete-large",
+    "name": "Ribbed Planter",
+    "price": 180.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "More/Outdoor/Accessories",
+    "image": "/p/l/planter-concrete-large_hero.jpg",
+    "images": [
+      "/p/l/planter-concrete-large_hero.jpg",
+      "/p/l/planter-concrete-large_inhabited.jpg",
+      "/p/l/planter-concrete-large_lifestyle.jpg",
+      "/p/l/planter-concrete-large_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-planter-desktop",
+    "name": "Gro Desktop Planter",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Office/Accessories",
+    "image": "/p/l/planter-desktop_hero.jpg",
+    "images": [
+      "/p/l/planter-desktop_hero.jpg",
+      "/p/l/planter-desktop_inhabited.jpg",
+      "/p/l/planter-desktop_lifestyle.jpg",
+      "/p/l/planter-desktop_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-planter-terrazzo",
+    "name": "Chip Terrazzo Planter",
+    "price": 85.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Accessories/Vases & Vessels",
+    "image": "/p/l/planter-terrazzo_hero.jpg",
+    "images": [
+      "/p/l/planter-terrazzo_hero.jpg",
+      "/p/l/planter-terrazzo_inhabited.jpg",
+      "/p/l/planter-terrazzo_lifestyle.jpg",
+      "/p/l/planter-terrazzo_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-rug-wool-grid",
+    "name": "Grid Wool Rug",
+    "price": 420.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Textiles",
+    "image": "/r/u/rug-wool-grid_hero.jpg",
+    "images": [
+      "/r/u/rug-wool-grid_hero.jpg",
+      "/r/u/rug-wool-grid_inhabited.jpg",
+      "/r/u/rug-wool-grid_lifestyle.jpg",
+      "/r/u/rug-wool-grid_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-sconce-wall-brass",
+    "name": "Luna Wall Sconce",
+    "price": 145.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Lighting",
+    "image": "/s/c/sconce-wall-brass_hero.jpg",
+    "images": [
+      "/s/c/sconce-wall-brass_hero.jpg",
+      "/s/c/sconce-wall-brass_inhabited.jpg",
+      "/s/c/sconce-wall-brass_lifestyle.jpg",
+      "/s/c/sconce-wall-brass_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-sculpture-ceramic",
+    "name": "Forma Ceramic Sculpture",
+    "price": 120.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Accessories/Objects",
+    "image": "/s/c/sculpture-ceramic_hero.jpg",
+    "images": [
+      "/s/c/sculpture-ceramic_hero.jpg",
+      "/s/c/sculpture-ceramic_inhabited.jpg",
+      "/s/c/sculpture-ceramic_lifestyle.jpg",
+      "/s/c/sculpture-ceramic_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-shams-euro-boucle",
+    "name": "Bouclé Euro Shams",
+    "price": 85.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Bedroom/Textiles",
+    "image": "/s/h/shams-euro-boucle_hero.jpg",
+    "images": [
+      "/s/h/shams-euro-boucle_hero.jpg",
+      "/s/h/shams-euro-boucle_inhabited.jpg",
+      "/s/h/shams-euro-boucle_lifestyle.jpg",
+      "/s/h/shams-euro-boucle_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-shelf-floating-set",
+    "name": "Float Shelf Set",
+    "price": 165.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Accessories/Wall Decor",
+    "image": "/s/h/shelf-floating-set_hero.jpg",
+    "images": [
+      "/s/h/shelf-floating-set_hero.jpg",
+      "/s/h/shelf-floating-set_inhabited.jpg",
+      "/s/h/shelf-floating-set_lifestyle.jpg",
+      "/s/h/shelf-floating-set_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-shelving-wall-modular",
+    "name": "Horizon Shelving System",
+    "price": 950.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Storage",
+    "image": "/s/h/shelving-wall-modular_hero.jpg",
+    "images": [
+      "/s/h/shelving-wall-modular_hero.jpg",
+      "/s/h/shelving-wall-modular_inhabited.jpg",
+      "/s/h/shelving-wall-modular_lifestyle.jpg",
+      "/s/h/shelving-wall-modular_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-sideboard-arched",
+    "name": "Arcade Sideboard",
+    "price": 1800.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Dining/Storage",
+    "image": "/s/i/sideboard-arched_hero.jpg",
+    "images": [
+      "/s/i/sideboard-arched_hero.jpg",
+      "/s/i/sideboard-arched_inhabited.jpg",
+      "/s/i/sideboard-arched_lifestyle.jpg",
+      "/s/i/sideboard-arched_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-stool-vanity-velvet",
+    "name": "Elsa Vanity Stool",
+    "price": 380.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Bedroom/Seating",
+    "image": "/s/t/stool-vanity-velvet_hero.jpg",
+    "images": [
+      "/s/t/stool-vanity-velvet_hero.jpg",
+      "/s/t/stool-vanity-velvet_inhabited.jpg",
+      "/s/t/stool-vanity-velvet_lifestyle.jpg",
+      "/s/t/stool-vanity-velvet_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-sylvan-armchair",
+    "name": "Sylvan Armchair",
+    "price": 850.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Seating",
+    "image": "/s/y/sylvan-armchair_hero.jpg",
+    "images": [
+      "/s/y/sylvan-armchair_hero.jpg",
+      "/s/y/sylvan-armchair_inhabited.jpg",
+      "/s/y/sylvan-armchair_lifestyle.jpg",
+      "/s/y/sylvan-armchair_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-table-console-haven",
+    "name": "Haven Console Table",
+    "price": 520.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Tables",
+    "image": "/t/a/table-console-haven_hero.jpg",
+    "images": [
+      "/t/a/table-console-haven_hero.jpg",
+      "/t/a/table-console-haven_inhabited.jpg",
+      "/t/a/table-console-haven_lifestyle.jpg",
+      "/t/a/table-console-haven_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-table-dining-extendable",
+    "name": "Fold Extendable Table",
+    "price": 2200.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Dining/Tables",
+    "image": "/t/a/table-dining-extendable_hero.jpg",
+    "images": [
+      "/t/a/table-dining-extendable_hero.jpg",
+      "/t/a/table-dining-extendable_inhabited.jpg",
+      "/t/a/table-dining-extendable_lifestyle.jpg",
+      "/t/a/table-dining-extendable_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-table-dining-round",
+    "name": "Cirkel Dining Table",
+    "price": 1400.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Dining/Tables",
+    "image": "/t/a/table-dining-round_hero.jpg",
+    "images": [
+      "/t/a/table-dining-round_hero.jpg",
+      "/t/a/table-dining-round_inhabited.jpg",
+      "/t/a/table-dining-round_lifestyle.jpg",
+      "/t/a/table-dining-round_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-table-nesting-echo",
+    "name": "Echo Nesting Tables",
+    "price": 450.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Tables",
+    "image": "/t/a/table-nesting-echo_hero.jpg",
+    "images": [
+      "/t/a/table-nesting-echo_hero.jpg",
+      "/t/a/table-nesting-echo_inhabited.jpg",
+      "/t/a/table-nesting-echo_lifestyle.jpg",
+      "/t/a/table-nesting-echo_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-table-outdoor-coffee",
+    "name": "Fjaell Coffee Table",
+    "price": 650.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "More/Outdoor/Tables",
+    "image": "/t/a/table-outdoor-coffee_hero.jpg",
+    "images": [
+      "/t/a/table-outdoor-coffee_hero.jpg",
+      "/t/a/table-outdoor-coffee_inhabited.jpg",
+      "/t/a/table-outdoor-coffee_lifestyle.jpg",
+      "/t/a/table-outdoor-coffee_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-table-outdoor-dining",
+    "name": "Sten Dining Table",
+    "price": 1100.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "More/Outdoor/Tables",
+    "image": "/t/a/table-outdoor-dining_hero.jpg",
+    "images": [
+      "/t/a/table-outdoor-dining_hero.jpg",
+      "/t/a/table-outdoor-dining_inhabited.jpg",
+      "/t/a/table-outdoor-dining_lifestyle.jpg",
+      "/t/a/table-outdoor-dining_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-table-outdoor-side",
+    "name": "Teak Side Table",
+    "price": 380.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "More/Outdoor/Tables",
+    "image": "/t/a/table-outdoor-side_hero.jpg",
+    "images": [
+      "/t/a/table-outdoor-side_hero.jpg",
+      "/t/a/table-outdoor-side_inhabited.jpg",
+      "/t/a/table-outdoor-side_lifestyle.jpg",
+      "/t/a/table-outdoor-side_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-table-oval-coffee",
+    "name": "Fluted Coffee Table",
+    "price": 650.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Tables",
+    "image": "/t/a/table-oval-coffee_hero.jpg",
+    "images": [
+      "/t/a/table-oval-coffee_hero.jpg",
+      "/t/a/table-oval-coffee_inhabited.jpg",
+      "/t/a/table-oval-coffee_lifestyle.jpg",
+      "/t/a/table-oval-coffee_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-table-runner-linen",
+    "name": "Linje Table Runner",
+    "price": 55.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Dining/Tableware",
+    "image": "/t/a/table-runner-linen_hero.jpg",
+    "images": [
+      "/t/a/table-runner-linen_hero.jpg",
+      "/t/a/table-runner-linen_inhabited.jpg",
+      "/t/a/table-runner-linen_lifestyle.jpg",
+      "/t/a/table-runner-linen_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-table-side-terrazzo",
+    "name": "Terrazzo Side Table",
+    "price": 380.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Tables",
+    "image": "/t/a/table-side-terrazzo_hero.jpg",
+    "images": [
+      "/t/a/table-side-terrazzo_hero.jpg",
+      "/t/a/table-side-terrazzo_inhabited.jpg",
+      "/t/a/table-side-terrazzo_lifestyle.jpg",
+      "/t/a/table-side-terrazzo_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-tambour-credenza",
+    "name": "Tambour Credenza",
+    "price": 1800.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Storage",
+    "image": "/t/a/tambour-credenza_hero.jpg",
+    "images": [
+      "/t/a/tambour-credenza_hero.jpg",
+      "/t/a/tambour-credenza_inhabited.jpg",
+      "/t/a/tambour-credenza_lifestyle.jpg",
+      "/t/a/tambour-credenza_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-throw-chunky-knit",
+    "name": "Norrland Throw",
+    "price": 145.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Living Room/Textiles",
+    "image": "/t/h/throw-chunky-knit_hero.jpg",
+    "images": [
+      "/t/h/throw-chunky-knit_hero.jpg",
+      "/t/h/throw-chunky-knit_inhabited.jpg",
+      "/t/h/throw-chunky-knit_lifestyle.jpg",
+      "/t/h/throw-chunky-knit_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-throw-mohair",
+    "name": "Mjuk Mohair Throw",
+    "price": 245.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Accessories/Textiles",
+    "image": "/t/h/throw-mohair_hero.jpg",
+    "images": [
+      "/t/h/throw-mohair_hero.jpg",
+      "/t/h/throw-mohair_inhabited.jpg",
+      "/t/h/throw-mohair_lifestyle.jpg",
+      "/t/h/throw-mohair_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-tray-brass",
+    "name": "Luna Brass Tray",
+    "price": 75.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Accessories/Objects",
+    "image": "/t/r/tray-brass_hero.jpg",
+    "images": [
+      "/t/r/tray-brass_hero.jpg",
+      "/t/r/tray-brass_inhabited.jpg",
+      "/t/r/tray-brass_lifestyle.jpg",
+      "/t/r/tray-brass_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-vase-ceramic-set",
+    "name": "Trio Ceramic Vases",
+    "price": 145.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Accessories/Vases & Vessels",
+    "image": "/v/a/vase-ceramic-set_hero.jpg",
+    "images": [
+      "/v/a/vase-ceramic-set_hero.jpg",
+      "/v/a/vase-ceramic-set_inhabited.jpg",
+      "/v/a/vase-ceramic-set_lifestyle.jpg",
+      "/v/a/vase-ceramic-set_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-vase-smoked-glass",
+    "name": "Röka Glass Vase",
+    "price": 65.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Accessories/Vases & Vessels",
+    "image": "/v/a/vase-smoked-glass_hero.jpg",
+    "images": [
+      "/v/a/vase-smoked-glass_hero.jpg",
+      "/v/a/vase-smoked-glass_inhabited.jpg",
+      "/v/a/vase-smoked-glass_lifestyle.jpg",
+      "/v/a/vase-smoked-glass_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-wall-hanging-textile",
+    "name": "Väv Wall Hanging",
+    "price": 195.0,
+    "type": "simple",
+    "department": "Furniture",
+    "category": "Accessories/Wall Decor",
+    "image": "/w/a/wall-hanging-textile_hero.jpg",
+    "images": [
+      "/w/a/wall-hanging-textile_hero.jpg",
+      "/w/a/wall-hanging-textile_inhabited.jpg",
+      "/w/a/wall-hanging-textile_lifestyle.jpg",
+      "/w/a/wall-hanging-textile_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-chair-vila",
+    "name": "Vila Lounge Chair",
+    "price": 980.0,
+    "type": "configurable",
+    "department": "Furniture",
+    "category": "Living Room/Seating",
+    "image": "/c/h/chair-vila_hero.jpg",
+    "images": [
+      "/c/h/chair-vila_hero.jpg"
+    ]
+  },
+  {
+    "sku": "fn-bedding-linen",
+    "name": "Linen Duvet Set",
+    "price": 195.0,
+    "type": "configurable",
+    "department": "Furniture",
+    "category": "Bedroom/Textiles",
+    "image": "/b/e/bedding-linen_hero.jpg",
+    "images": [
+      "/b/e/bedding-linen_hero.jpg"
+    ]
+  },
+  {
+    "sku": "fn-bed-haven",
+    "name": "Haven Platform Bed",
+    "price": 2400.0,
+    "type": "configurable",
+    "department": "Furniture",
+    "category": "Bedroom/Beds",
+    "image": "/b/e/bed-haven_hero.jpg",
+    "images": [
+      "/b/e/bed-haven_hero.jpg"
+    ]
+  },
+  {
+    "sku": "fn-cushion-boucle",
+    "name": "Bouclé Cushion Cover",
+    "price": 55.0,
+    "type": "configurable",
+    "department": "Furniture",
+    "category": "Accessories/Textiles",
+    "image": "/c/u/cushion-boucle_hero.jpg",
+    "images": [
+      "/c/u/cushion-boucle_hero.jpg",
+      "/c/u/cushion-boucle_detail.jpg"
+    ]
+  },
+  {
+    "sku": "fn-chair-mjuk",
+    "name": "Mjuk Dining Chair",
+    "price": 520.0,
+    "type": "configurable",
+    "department": "Furniture",
+    "category": "Dining/Seating",
+    "image": "/c/h/chair-mjuk_hero.jpg",
+    "images": [
+      "/c/h/chair-mjuk_hero.jpg",
+      "/c/h/chair-mjuk_lifestyle.jpg",
+      "/c/h/chair-mjuk_detail.jpg",
+      "/c/h/chair-mjuk_inhabited.jpg"
+    ]
+  },
+  {
+    "sku": "fn-table-ovale",
+    "name": "Ovale Dining Table",
+    "price": 1400.0,
+    "type": "configurable",
+    "department": "Furniture",
+    "category": "Dining/Tables",
+    "image": "/t/a/table-ovale_hero.jpg",
+    "images": [
+      "/t/a/table-ovale_hero.jpg"
+    ]
+  },
+  {
+    "sku": "fn-giftcard-koti",
+    "name": "Koti Digital Gift Card",
+    "price": 50.0,
+    "type": "configurable",
+    "department": "Furniture",
+    "category": "More/Gift Cards",
+    "image": "/g/i/giftcard-koti_hero.jpg",
+    "images": [
+      "/g/i/giftcard-koti_hero.jpg"
+    ]
+  },
+  {
+    "sku": "fn-table-side-nook",
+    "name": "Nook Side Table",
+    "price": 420.0,
+    "type": "configurable",
+    "department": "Furniture",
+    "category": "Living Room/Tables",
+    "image": "/t/a/table-side-nook_hero.jpg",
+    "images": [
+      "/t/a/table-side-nook_hero.jpg"
+    ]
+  },
+  {
+    "sku": "fn-sofa-meridian",
+    "name": "Meridian Modular Sofa",
+    "price": 2200.0,
+    "type": "configurable",
+    "department": "Furniture",
+    "category": "Living Room/Seating",
+    "image": "/s/o/sofa-meridian_hero.jpg",
+    "images": [
+      "/s/o/sofa-meridian_hero.jpg"
+    ]
+  },
+  {
+    "sku": "fn-bundle-living-room",
+    "name": "Build Your Own Living Room Set",
+    "type": "bundle",
+    "department": "Furniture",
+    "category": "Living Room",
+    "image": "/a/t/atlas-pouf_hero.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fn-set-living-room",
+    "name": "Living Room Essentials Collection",
+    "type": "grouped",
+    "department": "Furniture",
+    "category": "Living Room",
+    "image": "/a/t/atlas-pouf_hero.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fn-bundle-bedroom",
+    "name": "Build Your Own Bedroom Set",
+    "type": "bundle",
+    "department": "Furniture",
+    "category": "Bedroom",
+    "image": "/b/e/bench-bedroom-bolster_hero.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fn-set-bedroom",
+    "name": "Bedroom Essentials Collection",
+    "type": "grouped",
+    "department": "Furniture",
+    "category": "Bedroom",
+    "image": "/b/e/bed-walnut-cane_hero.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fn-bundle-dining",
+    "name": "Build Your Own Dining Set",
+    "type": "bundle",
+    "department": "Furniture",
+    "category": "Dining",
+    "image": "/b/e/bench-dining_hero.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fn-set-dining",
+    "name": "Dining Essentials Collection",
+    "type": "grouped",
+    "department": "Furniture",
+    "category": "Dining",
+    "image": "/b/e/bench-dining_hero.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fn-bundle-accessories",
+    "name": "Build Your Own Accessories Set",
+    "type": "bundle",
+    "department": "Furniture",
+    "category": "Accessories",
+    "image": "/b/o/bookends-travertine_hero.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fn-set-accessories",
+    "name": "Accessories Essentials Collection",
+    "type": "grouped",
+    "department": "Furniture",
+    "category": "Accessories",
+    "image": "/b/o/bookends-travertine_hero.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fn-bundle-office",
+    "name": "Build Your Own Office Set",
+    "type": "bundle",
+    "department": "Furniture",
+    "category": "Office",
+    "image": "/b/o/bookshelf-asymmetric_hero.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fn-set-office",
+    "name": "Office Essentials Collection",
+    "type": "grouped",
+    "department": "Furniture",
+    "category": "Office",
+    "image": "/b/o/bookshelf-asymmetric_hero.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fn-bundle-more",
+    "name": "Build Your Own More Set",
+    "type": "bundle",
+    "department": "Furniture",
+    "category": "More",
+    "image": "/c/h/chair-hanging-egg_hero.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "fn-set-more",
+    "name": "More Essentials Collection",
+    "type": "grouped",
+    "department": "Furniture",
+    "category": "More",
+    "image": "/c/h/chair-hanging-egg_hero.jpg",
+    "price": 0.0
+  }
+]

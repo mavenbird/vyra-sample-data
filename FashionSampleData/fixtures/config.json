@@ -1,0 +1,14 @@
+{
+    "root": "Fashion",
+    "store_code": "fashion",
+    "attribute_set": "Fashion",
+    "attribute": {
+        "code": "fashion_size",
+        "label": "Size",
+        "options": [
+            "S",
+            "M",
+            "L"
+        ]
+    }
+}

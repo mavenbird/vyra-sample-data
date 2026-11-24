@@ -1,0 +1,15 @@
+{
+    "root": "Healthcare",
+    "store_code": "healthcare",
+    "attribute_set": "Healthcare",
+    "attribute": {
+        "code": "healthcare_size",
+        "label": "Size",
+        "options": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ]
+    }
+}

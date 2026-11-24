@@ -1,0 +1,14 @@
+{
+    "root": "Medicare",
+    "store_code": "medicare",
+    "attribute_set": "Medicare",
+    "attribute": {
+        "code": "medicare_pack",
+        "label": "Pack Size",
+        "options": [
+            "10 Count",
+            "30 Count",
+            "60 Count"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "root": "Footwear",
+    "store_code": "footwear",
+    "attribute_set": "Footwear",
+    "attribute": {
+        "code": "footwear_size",
+        "label": "Shoe Size (UK)",
+        "options": ["11K", "12K", "13K", "1", "2", "4", "5", "6", "7", "8", "9", "10", "11"]
+    }
+}

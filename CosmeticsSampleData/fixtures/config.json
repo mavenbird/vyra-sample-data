@@ -1,0 +1,17 @@
+{
+    "root": "Cosmetics",
+    "store_code": "cosmetics",
+    "attribute_set": "Cosmetics",
+    "attribute": {
+        "code": "cosmetics_shade",
+        "label": "Shade",
+        "options": [
+            "Light",
+            "Medium",
+            "Deep",
+            "Nude",
+            "Rose",
+            "Red"
+        ]
+    }
+}

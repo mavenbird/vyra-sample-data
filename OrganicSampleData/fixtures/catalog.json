@@ -1,0 +1,1074 @@
+[
+  {
+    "sku": "og-organic-gala-apples",
+    "name": "Organic Gala Apples",
+    "spec": "gala apples in a kraft paper bag",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Fruit & Veg",
+    "image": "/o/g/og-organic-gala-apples_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-avocados",
+    "name": "Organic Avocados",
+    "spec": "ripe avocados, one halved",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Fruit & Veg",
+    "image": "/o/g/og-organic-avocados_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-lemons",
+    "name": "Organic Lemons",
+    "spec": "lemons with leaves",
+    "price": 3.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Fruit & Veg",
+    "image": "/o/g/og-organic-lemons_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-kale",
+    "name": "Organic Kale",
+    "spec": "bunch of curly kale",
+    "price": 3.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Fruit & Veg",
+    "image": "/o/g/og-organic-kale_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-sweet-potatoes",
+    "name": "Organic Sweet Potatoes",
+    "spec": "sweet potatoes",
+    "price": 3.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Fruit & Veg",
+    "image": "/o/g/og-organic-sweet-potatoes_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-cherry-tomatoes",
+    "name": "Organic Cherry Tomatoes",
+    "spec": "punnet of cherry tomatoes",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Fruit & Veg",
+    "image": "/o/g/og-organic-cherry-tomatoes_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-whole-milk",
+    "name": "Organic Whole Milk",
+    "spec": "glass milk bottle, plain label",
+    "price": 3.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Dairy & Eggs",
+    "image": "/o/g/og-organic-whole-milk_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-natural-yogurt",
+    "name": "Organic Natural Yogurt",
+    "spec": "glass jar of yogurt",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Dairy & Eggs",
+    "image": "/o/g/og-organic-natural-yogurt_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-free-range-eggs",
+    "name": "Organic Free-Range Eggs",
+    "spec": "carton of eggs",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Dairy & Eggs",
+    "image": "/o/g/og-organic-free-range-eggs_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-ghee",
+    "name": "Organic Ghee",
+    "spec": "glass jar of golden ghee",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Dairy & Eggs",
+    "image": "/o/g/og-organic-ghee_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-oat-milk",
+    "name": "Organic Oat Milk",
+    "spec": "plain carton of oat milk",
+    "price": 3.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Dairy & Eggs",
+    "image": "/o/g/og-organic-oat-milk_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-butter",
+    "name": "Organic Butter",
+    "spec": "butter in paper wrap",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Dairy & Eggs",
+    "image": "/o/g/og-organic-butter_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-brown-rice",
+    "name": "Organic Brown Rice",
+    "spec": "kraft bag of brown rice",
+    "price": 5.0,
+    "type": "configurable",
+    "department": "Organic",
+    "category": "Organic Pantry/Grains & Pulses",
+    "image": "/o/g/og-organic-brown-rice_hero-photo.jpg",
+    "variants": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ]
+  },
+  {
+    "sku": "og-organic-quinoa",
+    "name": "Organic Quinoa",
+    "spec": "kraft bag of quinoa",
+    "price": 8.0,
+    "type": "configurable",
+    "department": "Organic",
+    "category": "Organic Pantry/Grains & Pulses",
+    "image": "/o/g/og-organic-quinoa_hero-photo.jpg",
+    "variants": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ]
+  },
+  {
+    "sku": "og-organic-steel-cut-oats",
+    "name": "Organic Steel-Cut Oats",
+    "spec": "kraft bag of oats",
+    "price": 5.0,
+    "type": "configurable",
+    "department": "Organic",
+    "category": "Organic Pantry/Grains & Pulses",
+    "image": "/o/g/og-organic-steel-cut-oats_hero-photo.jpg",
+    "variants": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ]
+  },
+  {
+    "sku": "og-organic-moong-dal",
+    "name": "Organic Moong Dal",
+    "spec": "jar of yellow moong dal",
+    "price": 5.0,
+    "type": "configurable",
+    "department": "Organic",
+    "category": "Organic Pantry/Grains & Pulses",
+    "image": "/o/g/og-organic-moong-dal_hero-photo.jpg",
+    "variants": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ]
+  },
+  {
+    "sku": "og-organic-millet-flour",
+    "name": "Organic Millet Flour",
+    "spec": "kraft bag of millet flour",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Grains & Pulses",
+    "image": "/o/g/og-organic-millet-flour_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-black-beans",
+    "name": "Organic Black Beans",
+    "spec": "jar of black beans",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Grains & Pulses",
+    "image": "/o/g/og-organic-black-beans_hero-photo.jpg"
+  },
+  {
+    "sku": "og-cold-pressed-coconut-oil",
+    "name": "Cold-Pressed Coconut Oil",
+    "spec": "glass jar of coconut oil",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Oils & Sweeteners",
+    "image": "/o/g/og-cold-pressed-coconut-oil_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-mustard-oil",
+    "name": "Organic Mustard Oil",
+    "spec": "glass bottle of mustard oil",
+    "price": 7.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Oils & Sweeteners",
+    "image": "/o/g/og-organic-mustard-oil_hero-photo.jpg"
+  },
+  {
+    "sku": "og-raw-wildflower-honey",
+    "name": "Raw Wildflower Honey",
+    "spec": "glass jar of honey with dipper",
+    "price": 10.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Oils & Sweeteners",
+    "image": "/o/g/og-raw-wildflower-honey_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-jaggery",
+    "name": "Organic Jaggery",
+    "spec": "blocks of jaggery",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Oils & Sweeteners",
+    "image": "/o/g/og-organic-jaggery_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-maple-syrup",
+    "name": "Organic Maple Syrup",
+    "spec": "glass bottle of maple syrup",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Oils & Sweeteners",
+    "image": "/o/g/og-organic-maple-syrup_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-coconut-sugar",
+    "name": "Organic Coconut Sugar",
+    "spec": "jar of coconut sugar",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Oils & Sweeteners",
+    "image": "/o/g/og-organic-coconut-sugar_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-turmeric",
+    "name": "Organic Turmeric",
+    "spec": "jar of turmeric powder",
+    "price": 4.0,
+    "type": "configurable",
+    "department": "Organic",
+    "category": "Organic Pantry/Spices & Herbs",
+    "image": "/o/g/og-organic-turmeric_hero-photo.jpg",
+    "variants": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ]
+  },
+  {
+    "sku": "og-organic-cumin-seeds",
+    "name": "Organic Cumin Seeds",
+    "spec": "jar of cumin seeds",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Spices & Herbs",
+    "image": "/o/g/og-organic-cumin-seeds_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-cinnamon-sticks",
+    "name": "Organic Cinnamon Sticks",
+    "spec": "bundle of cinnamon sticks",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Spices & Herbs",
+    "image": "/o/g/og-organic-cinnamon-sticks_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-black-pepper",
+    "name": "Organic Black Pepper",
+    "spec": "jar of peppercorns",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Spices & Herbs",
+    "image": "/o/g/og-organic-black-pepper_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-dried-basil",
+    "name": "Organic Dried Basil",
+    "spec": "jar of dried basil",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Spices & Herbs",
+    "image": "/o/g/og-organic-dried-basil_hero-photo.jpg"
+  },
+  {
+    "sku": "og-himalayan-pink-salt",
+    "name": "Himalayan Pink Salt",
+    "spec": "jar of pink salt",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Spices & Herbs",
+    "image": "/o/g/og-himalayan-pink-salt_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-almonds",
+    "name": "Organic Almonds",
+    "spec": "bowl of almonds",
+    "price": 9.0,
+    "type": "configurable",
+    "department": "Organic",
+    "category": "Snacks & Drinks/Snacks",
+    "image": "/o/g/og-organic-almonds_hero-photo.jpg",
+    "variants": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ]
+  },
+  {
+    "sku": "og-organic-trail-mix",
+    "name": "Organic Trail Mix",
+    "spec": "jar of trail mix",
+    "price": 7.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Snacks & Drinks/Snacks",
+    "image": "/o/g/og-organic-trail-mix_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-dates",
+    "name": "Organic Dates",
+    "spec": "bowl of medjool dates",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Snacks & Drinks/Snacks",
+    "image": "/o/g/og-organic-dates_hero-photo.jpg"
+  },
+  {
+    "sku": "og-roasted-makhana",
+    "name": "Roasted Makhana",
+    "spec": "bowl of roasted fox nuts",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Snacks & Drinks/Snacks",
+    "image": "/o/g/og-roasted-makhana_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-rice-cakes",
+    "name": "Organic Rice Cakes",
+    "spec": "stack of rice cakes",
+    "price": 3.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Snacks & Drinks/Snacks",
+    "image": "/o/g/og-organic-rice-cakes_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-dark-chocolate",
+    "name": "Organic Dark Chocolate",
+    "spec": "chocolate bar in kraft wrap",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Snacks & Drinks/Snacks",
+    "image": "/o/g/og-organic-dark-chocolate_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-green-tea",
+    "name": "Organic Green Tea",
+    "spec": "tin of loose green tea",
+    "price": 7.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Snacks & Drinks/Drinks",
+    "image": "/o/g/og-organic-green-tea_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-chamomile-tea",
+    "name": "Organic Chamomile Tea",
+    "spec": "kraft box of chamomile tea bags",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Snacks & Drinks/Drinks",
+    "image": "/o/g/og-organic-chamomile-tea_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-arabica-coffee",
+    "name": "Organic Arabica Coffee",
+    "spec": "kraft bag of coffee beans",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Snacks & Drinks/Drinks",
+    "image": "/o/g/og-organic-arabica-coffee_hero-photo.jpg"
+  },
+  {
+    "sku": "og-cold-pressed-apple-juice",
+    "name": "Cold-Pressed Apple Juice",
+    "spec": "glass bottle of apple juice",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Snacks & Drinks/Drinks",
+    "image": "/o/g/og-cold-pressed-apple-juice_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-kombucha",
+    "name": "Organic Kombucha",
+    "spec": "glass bottle of kombucha",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Snacks & Drinks/Drinks",
+    "image": "/o/g/og-organic-kombucha_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-coconut-water",
+    "name": "Organic Coconut Water",
+    "spec": "plain carton of coconut water",
+    "price": 3.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Snacks & Drinks/Drinks",
+    "image": "/o/g/og-organic-coconut-water_hero-photo.jpg"
+  },
+  {
+    "sku": "og-neem-tulsi-soap",
+    "name": "Neem & Tulsi Soap",
+    "spec": "handmade green soap bar",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Natural Home & Body/Natural Care",
+    "image": "/o/g/og-neem-tulsi-soap_hero-photo.jpg"
+  },
+  {
+    "sku": "og-herbal-shampoo-bar",
+    "name": "Herbal Shampoo Bar",
+    "spec": "round shampoo bar",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Natural Home & Body/Natural Care",
+    "image": "/o/g/og-herbal-shampoo-bar_hero-photo.jpg"
+  },
+  {
+    "sku": "og-bamboo-toothbrush-set",
+    "name": "Bamboo Toothbrush Set",
+    "spec": "four bamboo toothbrushes",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Natural Home & Body/Natural Care",
+    "image": "/o/g/og-bamboo-toothbrush-set_hero-photo.jpg"
+  },
+  {
+    "sku": "og-aloe-vera-gel",
+    "name": "Aloe Vera Gel",
+    "spec": "glass jar of aloe vera gel",
+    "price": 7.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Natural Home & Body/Natural Care",
+    "image": "/o/g/og-aloe-vera-gel_hero-photo.jpg"
+  },
+  {
+    "sku": "og-plant-based-dish-soap",
+    "name": "Plant-Based Dish Soap",
+    "spec": "glass bottle of dish soap",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Natural Home & Body/Natural Care",
+    "image": "/o/g/og-plant-based-dish-soap_hero-photo.jpg"
+  },
+  {
+    "sku": "og-beeswax-food-wraps",
+    "name": "Beeswax Food Wraps",
+    "spec": "set of patterned beeswax wraps",
+    "price": 14.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Natural Home & Body/Natural Care",
+    "image": "/o/g/og-beeswax-food-wraps_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-coriander",
+    "name": "Organic Coriander",
+    "spec": "bunch of coriander",
+    "price": 1.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Herbs & Greens",
+    "image": "/o/g/og-organic-coriander_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-mint",
+    "name": "Organic Mint",
+    "spec": "bunch of mint",
+    "price": 1.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Herbs & Greens",
+    "image": "/o/g/og-organic-mint_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-mixed-salad-leaves",
+    "name": "Organic Mixed Salad Leaves",
+    "spec": "bowl of salad leaves",
+    "price": 3.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Herbs & Greens",
+    "image": "/o/g/og-organic-mixed-salad-leaves_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-microgreens",
+    "name": "Organic Microgreens",
+    "spec": "punnet of microgreens",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Herbs & Greens",
+    "image": "/o/g/og-organic-microgreens_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-spring-onions",
+    "name": "Organic Spring Onions",
+    "spec": "bunch of spring onions",
+    "price": 1.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Herbs & Greens",
+    "image": "/o/g/og-organic-spring-onions_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-basil-plant",
+    "name": "Organic Basil Plant",
+    "spec": "potted basil plant",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Herbs & Greens",
+    "image": "/o/g/og-organic-basil-plant_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-spelt-bread",
+    "name": "Organic Spelt Bread",
+    "spec": "loaf of spelt bread",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Bakery",
+    "image": "/o/g/og-organic-spelt-bread_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-rye-loaf",
+    "name": "Organic Rye Loaf",
+    "spec": "dark rye loaf",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Bakery",
+    "image": "/o/g/og-organic-rye-loaf_hero-photo.jpg"
+  },
+  {
+    "sku": "og-gluten-free-seed-bread",
+    "name": "Gluten-Free Seed Bread",
+    "spec": "seeded loaf",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Bakery",
+    "image": "/o/g/og-gluten-free-seed-bread_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-wholegrain-wraps",
+    "name": "Organic Wholegrain Wraps",
+    "spec": "stack of wraps",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Bakery",
+    "image": "/o/g/og-organic-wholegrain-wraps_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-oat-cookies",
+    "name": "Organic Oat Cookies",
+    "spec": "stack of oat cookies",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Bakery",
+    "image": "/o/g/og-organic-oat-cookies_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-banana-bread",
+    "name": "Organic Banana Bread",
+    "spec": "sliced banana bread",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Fresh/Bakery",
+    "image": "/o/g/og-organic-banana-bread_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-whole-wheat-flour",
+    "name": "Organic Whole Wheat Flour",
+    "spec": "kraft bag of flour",
+    "price": 4.0,
+    "type": "configurable",
+    "department": "Organic",
+    "category": "Organic Pantry/Flours & Baking",
+    "image": "/o/g/og-organic-whole-wheat-flour_hero-photo.jpg",
+    "variants": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ]
+  },
+  {
+    "sku": "og-organic-almond-flour",
+    "name": "Organic Almond Flour",
+    "spec": "kraft bag of almond flour",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Flours & Baking",
+    "image": "/o/g/og-organic-almond-flour_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-ragi-flour",
+    "name": "Organic Ragi Flour",
+    "spec": "kraft bag of ragi flour",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Flours & Baking",
+    "image": "/o/g/og-organic-ragi-flour_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-cocoa-powder",
+    "name": "Organic Cocoa Powder",
+    "spec": "jar of cocoa powder",
+    "price": 7.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Flours & Baking",
+    "image": "/o/g/og-organic-cocoa-powder_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-baking-soda",
+    "name": "Organic Baking Soda",
+    "spec": "jar of baking soda",
+    "price": 3.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Flours & Baking",
+    "image": "/o/g/og-organic-baking-soda_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-vanilla-extract",
+    "name": "Organic Vanilla Extract",
+    "spec": "small glass bottle",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Flours & Baking",
+    "image": "/o/g/og-organic-vanilla-extract_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-chia-seeds",
+    "name": "Organic Chia Seeds",
+    "spec": "jar of chia seeds",
+    "price": 6.0,
+    "type": "configurable",
+    "department": "Organic",
+    "category": "Organic Pantry/Superfoods",
+    "image": "/o/g/og-organic-chia-seeds_hero-photo.jpg",
+    "variants": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ]
+  },
+  {
+    "sku": "og-organic-flax-seeds",
+    "name": "Organic Flax Seeds",
+    "spec": "jar of flax seeds",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Superfoods",
+    "image": "/o/g/og-organic-flax-seeds_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-pumpkin-seeds",
+    "name": "Organic Pumpkin Seeds",
+    "spec": "jar of pumpkin seeds",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Superfoods",
+    "image": "/o/g/og-organic-pumpkin-seeds_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-spirulina-powder",
+    "name": "Organic Spirulina Powder",
+    "spec": "jar of green powder",
+    "price": 14.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Superfoods",
+    "image": "/o/g/og-organic-spirulina-powder_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-moringa-powder",
+    "name": "Organic Moringa Powder",
+    "spec": "jar of moringa powder",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Superfoods",
+    "image": "/o/g/og-organic-moringa-powder_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-goji-berries",
+    "name": "Organic Goji Berries",
+    "spec": "bowl of goji berries",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Superfoods",
+    "image": "/o/g/og-organic-goji-berries_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-peanut-butter",
+    "name": "Organic Peanut Butter",
+    "spec": "jar of peanut butter",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Spreads & Condiments",
+    "image": "/o/g/og-organic-peanut-butter_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-almond-butter",
+    "name": "Organic Almond Butter",
+    "spec": "jar of almond butter",
+    "price": 11.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Spreads & Condiments",
+    "image": "/o/g/og-organic-almond-butter_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-apple-cider-vinegar",
+    "name": "Organic Apple Cider Vinegar",
+    "spec": "glass bottle of vinegar",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Spreads & Condiments",
+    "image": "/o/g/og-organic-apple-cider-vinegar_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-mango-pickle",
+    "name": "Organic Mango Pickle",
+    "spec": "jar of mango pickle",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Spreads & Condiments",
+    "image": "/o/g/og-organic-mango-pickle_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-tahini",
+    "name": "Organic Tahini",
+    "spec": "jar of tahini",
+    "price": 7.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Spreads & Condiments",
+    "image": "/o/g/og-organic-tahini_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-fruit-jam",
+    "name": "Organic Fruit Jam",
+    "spec": "jar of berry jam",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Organic Pantry/Spreads & Condiments",
+    "image": "/o/g/og-organic-fruit-jam_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-granola",
+    "name": "Organic Granola",
+    "spec": "jar of granola",
+    "price": 7.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Snacks & Drinks/Breakfast",
+    "image": "/o/g/og-organic-granola_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-muesli",
+    "name": "Organic Muesli",
+    "spec": "kraft bag of muesli",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Snacks & Drinks/Breakfast",
+    "image": "/o/g/og-organic-muesli_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-corn-flakes",
+    "name": "Organic Corn Flakes",
+    "spec": "bowl of corn flakes",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Snacks & Drinks/Breakfast",
+    "image": "/o/g/og-organic-corn-flakes_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-poha",
+    "name": "Organic Poha",
+    "spec": "kraft bag of poha",
+    "price": 3.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Snacks & Drinks/Breakfast",
+    "image": "/o/g/og-organic-poha_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-porridge-oats",
+    "name": "Organic Porridge Oats",
+    "spec": "kraft bag of porridge oats",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Snacks & Drinks/Breakfast",
+    "image": "/o/g/og-organic-porridge-oats_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-pancake-mix",
+    "name": "Organic Pancake Mix",
+    "spec": "kraft bag of pancake mix",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Snacks & Drinks/Breakfast",
+    "image": "/o/g/og-organic-pancake-mix_hero-photo.jpg"
+  },
+  {
+    "sku": "og-natural-laundry-liquid",
+    "name": "Natural Laundry Liquid",
+    "spec": "glass bottle of laundry liquid",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Natural Home & Body/Eco Home",
+    "image": "/o/g/og-natural-laundry-liquid_hero-photo.jpg"
+  },
+  {
+    "sku": "og-compostable-bin-bags",
+    "name": "Compostable Bin Bags",
+    "spec": "roll of green compostable bags",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Natural Home & Body/Eco Home",
+    "image": "/o/g/og-compostable-bin-bags_hero-photo.jpg"
+  },
+  {
+    "sku": "og-coconut-coir-scrubbers",
+    "name": "Coconut Coir Scrubbers",
+    "spec": "two coir scrubbers",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Natural Home & Body/Eco Home",
+    "image": "/o/g/og-coconut-coir-scrubbers_hero-photo.jpg"
+  },
+  {
+    "sku": "og-reusable-produce-bags",
+    "name": "Reusable Produce Bags",
+    "spec": "set of mesh bags",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Natural Home & Body/Eco Home",
+    "image": "/o/g/og-reusable-produce-bags_hero-photo.jpg"
+  },
+  {
+    "sku": "og-soy-wax-candle",
+    "name": "Soy Wax Candle",
+    "spec": "candle in glass jar",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Natural Home & Body/Eco Home",
+    "image": "/o/g/og-soy-wax-candle_hero-photo.jpg"
+  },
+  {
+    "sku": "og-glass-spray-bottle",
+    "name": "Glass Spray Bottle",
+    "spec": "amber glass spray bottle",
+    "price": 7.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Natural Home & Body/Eco Home",
+    "image": "/o/g/og-glass-spray-bottle_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-baby-porridge",
+    "name": "Organic Baby Porridge",
+    "spec": "kraft bag of baby porridge",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Natural Home & Body/Baby & Kids Organic",
+    "image": "/o/g/og-organic-baby-porridge_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-fruit-puffs",
+    "name": "Organic Fruit Puffs",
+    "spec": "bowl of fruit puffs",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Natural Home & Body/Baby & Kids Organic",
+    "image": "/o/g/og-organic-fruit-puffs_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-cotton-baby-wipes",
+    "name": "Organic Cotton Baby Wipes",
+    "spec": "pack of baby wipes",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Natural Home & Body/Baby & Kids Organic",
+    "image": "/o/g/og-organic-cotton-baby-wipes_hero-photo.jpg"
+  },
+  {
+    "sku": "og-natural-baby-oil",
+    "name": "Natural Baby Oil",
+    "spec": "glass bottle of baby oil",
+    "price": 7.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Natural Home & Body/Baby & Kids Organic",
+    "image": "/o/g/og-natural-baby-oil_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-baby-balm",
+    "name": "Organic Baby Balm",
+    "spec": "tin of baby balm",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Natural Home & Body/Baby & Kids Organic",
+    "image": "/o/g/og-organic-baby-balm_hero-photo.jpg"
+  },
+  {
+    "sku": "og-organic-teething-rusks",
+    "name": "Organic Teething Rusks",
+    "spec": "stack of rusks",
+    "price": 4.0,
+    "type": "simple",
+    "department": "Organic",
+    "category": "Natural Home & Body/Baby & Kids Organic",
+    "image": "/o/g/og-organic-teething-rusks_hero-photo.jpg"
+  },
+  {
+    "sku": "og-bundle-organic-fresh",
+    "name": "Build Your Own Organic Fresh Set",
+    "type": "bundle",
+    "department": "Organic",
+    "category": "Organic Fresh",
+    "image": "/o/g/og-organic-gala-apples_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "og-set-organic-fresh",
+    "name": "Organic Fresh Essentials Collection",
+    "type": "grouped",
+    "department": "Organic",
+    "category": "Organic Fresh",
+    "image": "/o/g/og-organic-gala-apples_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "og-bundle-organic-pantry",
+    "name": "Build Your Own Organic Pantry Set",
+    "type": "bundle",
+    "department": "Organic",
+    "category": "Organic Pantry",
+    "image": "/o/g/og-organic-millet-flour_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "og-set-organic-pantry",
+    "name": "Organic Pantry Essentials Collection",
+    "type": "grouped",
+    "department": "Organic",
+    "category": "Organic Pantry",
+    "image": "/o/g/og-organic-millet-flour_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "og-bundle-snacks-drinks",
+    "name": "Build Your Own Snacks & Drinks Set",
+    "type": "bundle",
+    "department": "Organic",
+    "category": "Snacks & Drinks",
+    "image": "/o/g/og-organic-trail-mix_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "og-set-snacks-drinks",
+    "name": "Snacks & Drinks Essentials Collection",
+    "type": "grouped",
+    "department": "Organic",
+    "category": "Snacks & Drinks",
+    "image": "/o/g/og-organic-trail-mix_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "og-bundle-natural-home-body",
+    "name": "Build Your Own Natural Home & Body Set",
+    "type": "bundle",
+    "department": "Organic",
+    "category": "Natural Home & Body",
+    "image": "/o/g/og-neem-tulsi-soap_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "og-set-natural-home-body",
+    "name": "Natural Home & Body Essentials Collection",
+    "type": "grouped",
+    "department": "Organic",
+    "category": "Natural Home & Body",
+    "image": "/o/g/og-neem-tulsi-soap_hero-photo.jpg",
+    "price": 0.0
+  }
+]

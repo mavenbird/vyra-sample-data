@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Module/etc/module.xsd">
+    <module name="Mavenbird_RetailSampleData">
+        <!-- Runs after every industry module so their catalogs exist before Retail copies them. -->
+        <sequence>
+            <module name="Mavenbird_HyvaSampleDataCatalog"/>
+            <module name="Mavenbird_HyvaSampleDataBundle"/>
+            <module name="Mavenbird_HyvaSampleDataGroupedProduct"/>
+            <module name="Mavenbird_HyvaSampleDataSwatches"/>
+            <module name="Mavenbird_FashionSampleData"/>
+            <module name="Mavenbird_FootwearSampleData"/>
+            <module name="Mavenbird_HealthcareSampleData"/>
+            <module name="Mavenbird_ElectronicsSampleData"/>
+            <module name="Mavenbird_GroceriesSampleData"/>
+            <module name="Mavenbird_AutoPartsSampleData"/>
+            <module name="Mavenbird_CosmeticsSampleData"/>
+            <module name="Mavenbird_FitnessSampleData"/>
+            <module name="Mavenbird_MedicareSampleData"/>
+            <module name="Mavenbird_OrganicSampleData"/>
+            <module name="Mavenbird_FurnitureSampleData"/>
+            <module name="Mavenbird_WineSampleData"/>
+        </sequence>
+    </module>
+</config>

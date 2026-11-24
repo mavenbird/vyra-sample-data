@@ -1,0 +1,17 @@
+{
+    "root": "Groceries",
+    "store_code": "groceries",
+    "attribute_set": "Groceries",
+    "attribute": {
+        "code": "grocery_pack_size",
+        "label": "Pack Size",
+        "options": [
+            "500 g",
+            "1 kg",
+            "2 kg",
+            "500 ml",
+            "1 L",
+            "2 L"
+        ]
+    }
+}

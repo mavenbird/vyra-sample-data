@@ -1,0 +1,6 @@
+# Photos are deployed separately as an archive
+*/media/catalog/
+HyvaSampleDataMedia/catalog/
+# Has its own repository
+VisualBuilder/
+tools/__pycache__/

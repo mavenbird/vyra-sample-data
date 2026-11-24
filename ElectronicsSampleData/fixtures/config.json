@@ -1,0 +1,14 @@
+{
+    "root": "Electronics",
+    "store_code": "electronics",
+    "attribute_set": "Electronics",
+    "attribute": {
+        "code": "electronics_colour",
+        "label": "Colour",
+        "options": [
+            "Black",
+            "White",
+            "Blue"
+        ]
+    }
+}

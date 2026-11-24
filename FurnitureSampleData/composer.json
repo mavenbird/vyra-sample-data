@@ -1,0 +1,14 @@
+{
+    "name": "mavenbird/furniture-sample-data",
+    "description": "Furniture demo catalog (from Hyva Koti sample data)",
+    "type": "magento2-module",
+    "license": "OSL-3.0",
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Mavenbird\\FurnitureSampleData\\": ""
+        }
+    }
+}

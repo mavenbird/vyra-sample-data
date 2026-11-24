@@ -1,0 +1,17 @@
+{
+    "root": "Wine",
+    "store_code": "wine",
+    "attribute_set": "Wine",
+    "attribute": {
+        "code": "wine_bottle_size",
+        "label": "Bottle Size",
+        "options": [
+            "375 ml",
+            "750 ml",
+            "1.5 L",
+            "Single",
+            "3-Pack",
+            "6-Pack"
+        ]
+    }
+}

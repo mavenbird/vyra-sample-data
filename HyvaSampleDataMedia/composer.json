@@ -1,0 +1,24 @@
+{
+    "name": "mavenbird/hyva-sample-data-media",
+    "description": "Mavenbird Hyvä Sample Data Media Files",
+    "type": "magento2-component",
+    "license": "OSL-3.0",
+    "require": {
+        "magento/magento-composer-installer": "*"
+    },
+    "extra": {
+        "map": [
+            [
+                "catalog",
+                "pub/media/catalog"
+            ]
+        ]
+    },
+    "version": "1.0.0",
+    "authors": [
+        {
+            "name": "Mavenbird Technologies",
+            "homepage": "https://www.mavenbird.com"
+        }
+    ]
+}

@@ -1,0 +1,1069 @@
+[
+  {
+    "sku": "co-liquid-foundation",
+    "name": "Liquid Foundation",
+    "spec": "glass bottle of liquid foundation",
+    "price": 29.0,
+    "type": "configurable",
+    "department": "Cosmetics",
+    "category": "Makeup/Face",
+    "image": "/c/o/co-liquid-foundation_hero-photo.jpg",
+    "variants": [
+      "Light",
+      "Medium",
+      "Deep"
+    ]
+  },
+  {
+    "sku": "co-concealer-wand",
+    "name": "Concealer Wand",
+    "spec": "concealer tube with doe-foot",
+    "price": 18.0,
+    "type": "configurable",
+    "department": "Cosmetics",
+    "category": "Makeup/Face",
+    "image": "/c/o/co-concealer-wand_hero-photo.jpg",
+    "variants": [
+      "Light",
+      "Medium",
+      "Deep"
+    ]
+  },
+  {
+    "sku": "co-pressed-powder-compact",
+    "name": "Pressed Powder Compact",
+    "spec": "open powder compact with puff",
+    "price": 22.0,
+    "type": "configurable",
+    "department": "Cosmetics",
+    "category": "Makeup/Face",
+    "image": "/c/o/co-pressed-powder-compact_hero-photo.jpg",
+    "variants": [
+      "Light",
+      "Medium",
+      "Deep"
+    ]
+  },
+  {
+    "sku": "co-cream-blush-stick",
+    "name": "Cream Blush Stick",
+    "spec": "pink cream blush stick",
+    "price": 16.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Face",
+    "image": "/c/o/co-cream-blush-stick_hero-photo.jpg"
+  },
+  {
+    "sku": "co-highlighter-palette",
+    "name": "Highlighter Palette",
+    "spec": "four-pan highlighter palette",
+    "price": 24.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Face",
+    "image": "/c/o/co-highlighter-palette_hero-photo.jpg"
+  },
+  {
+    "sku": "co-setting-spray",
+    "name": "Setting Spray",
+    "spec": "plain mist bottle",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Face",
+    "image": "/c/o/co-setting-spray_hero-photo.jpg"
+  },
+  {
+    "sku": "co-volumizing-mascara",
+    "name": "Volumizing Mascara",
+    "spec": "black mascara tube with wand",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Eyes",
+    "image": "/c/o/co-volumizing-mascara_hero-photo.jpg"
+  },
+  {
+    "sku": "co-gel-eyeliner-pencil",
+    "name": "Gel Eyeliner Pencil",
+    "spec": "black eyeliner pencil",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Eyes",
+    "image": "/c/o/co-gel-eyeliner-pencil_hero-photo.jpg"
+  },
+  {
+    "sku": "co-neutral-eyeshadow-palette",
+    "name": "Neutral Eyeshadow Palette",
+    "spec": "twelve-pan neutral eyeshadow palette",
+    "price": 32.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Eyes",
+    "image": "/c/o/co-neutral-eyeshadow-palette_hero-photo.jpg"
+  },
+  {
+    "sku": "co-brow-pencil",
+    "name": "Brow Pencil",
+    "spec": "brown brow pencil with spoolie",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Eyes",
+    "image": "/c/o/co-brow-pencil_hero-photo.jpg"
+  },
+  {
+    "sku": "co-liquid-eyeliner-pen",
+    "name": "Liquid Eyeliner Pen",
+    "spec": "black liquid eyeliner pen",
+    "price": 13.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Eyes",
+    "image": "/c/o/co-liquid-eyeliner-pen_hero-photo.jpg"
+  },
+  {
+    "sku": "co-kajal-kohl-stick",
+    "name": "Kajal Kohl Stick",
+    "spec": "black kajal stick",
+    "price": 7.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Eyes",
+    "image": "/c/o/co-kajal-kohl-stick_hero-photo.jpg"
+  },
+  {
+    "sku": "co-matte-lipstick",
+    "name": "Matte Lipstick",
+    "spec": "lipstick bullet in gold case",
+    "price": 18.0,
+    "type": "configurable",
+    "department": "Cosmetics",
+    "category": "Makeup/Lips",
+    "image": "/c/o/co-matte-lipstick_hero-photo.jpg",
+    "variants": [
+      "Nude",
+      "Rose",
+      "Red"
+    ]
+  },
+  {
+    "sku": "co-lip-gloss",
+    "name": "Lip Gloss",
+    "spec": "clear tube of shimmering lip gloss",
+    "price": 14.0,
+    "type": "configurable",
+    "department": "Cosmetics",
+    "category": "Makeup/Lips",
+    "image": "/c/o/co-lip-gloss_hero-photo.jpg",
+    "variants": [
+      "Nude",
+      "Rose",
+      "Red"
+    ]
+  },
+  {
+    "sku": "co-lip-liner-pencil",
+    "name": "Lip Liner Pencil",
+    "spec": "rose lip liner pencil",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Lips",
+    "image": "/c/o/co-lip-liner-pencil_hero-photo.jpg"
+  },
+  {
+    "sku": "co-tinted-lip-balm",
+    "name": "Tinted Lip Balm",
+    "spec": "tinted lip balm stick",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Lips",
+    "image": "/c/o/co-tinted-lip-balm_hero-photo.jpg"
+  },
+  {
+    "sku": "co-liquid-lip-colour",
+    "name": "Liquid Lip Colour",
+    "spec": "liquid lipstick tube",
+    "price": 16.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Lips",
+    "image": "/c/o/co-liquid-lip-colour_hero-photo.jpg"
+  },
+  {
+    "sku": "co-lip-scrub",
+    "name": "Lip Scrub",
+    "spec": "small jar of sugar lip scrub",
+    "price": 10.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Lips",
+    "image": "/c/o/co-lip-scrub_hero-photo.jpg"
+  },
+  {
+    "sku": "co-gentle-foaming-cleanser",
+    "name": "Gentle Foaming Cleanser",
+    "spec": "pump bottle of foaming cleanser",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Cleansers & Toners",
+    "image": "/c/o/co-gentle-foaming-cleanser_hero-photo.jpg"
+  },
+  {
+    "sku": "co-micellar-water",
+    "name": "Micellar Water",
+    "spec": "clear bottle of micellar water",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Cleansers & Toners",
+    "image": "/c/o/co-micellar-water_hero-photo.jpg"
+  },
+  {
+    "sku": "co-hydrating-toner",
+    "name": "Hydrating Toner",
+    "spec": "glass bottle of toner",
+    "price": 18.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Cleansers & Toners",
+    "image": "/c/o/co-hydrating-toner_hero-photo.jpg"
+  },
+  {
+    "sku": "co-clay-face-mask",
+    "name": "Clay Face Mask",
+    "spec": "jar of green clay mask",
+    "price": 20.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Cleansers & Toners",
+    "image": "/c/o/co-clay-face-mask_hero-photo.jpg"
+  },
+  {
+    "sku": "co-exfoliating-face-scrub",
+    "name": "Exfoliating Face Scrub",
+    "spec": "tube of face scrub",
+    "price": 14.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Cleansers & Toners",
+    "image": "/c/o/co-exfoliating-face-scrub_hero-photo.jpg"
+  },
+  {
+    "sku": "co-makeup-remover-pads",
+    "name": "Makeup Remover Pads",
+    "spec": "pack of round cotton pads",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Cleansers & Toners",
+    "image": "/c/o/co-makeup-remover-pads_hero-photo.jpg"
+  },
+  {
+    "sku": "co-vitamin-c-serum",
+    "name": "Vitamin C Serum",
+    "spec": "amber dropper bottle serum",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Serums & Moisturisers",
+    "image": "/c/o/co-vitamin-c-serum_hero-photo.jpg"
+  },
+  {
+    "sku": "co-hyaluronic-acid-serum",
+    "name": "Hyaluronic Acid Serum",
+    "spec": "clear dropper bottle serum",
+    "price": 26.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Serums & Moisturisers",
+    "image": "/c/o/co-hyaluronic-acid-serum_hero-photo.jpg"
+  },
+  {
+    "sku": "co-daily-moisturiser-spf-30",
+    "name": "Daily Moisturiser SPF 30",
+    "spec": "tube of moisturiser",
+    "price": 22.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Serums & Moisturisers",
+    "image": "/c/o/co-daily-moisturiser-spf-30_hero-photo.jpg"
+  },
+  {
+    "sku": "co-night-repair-cream",
+    "name": "Night Repair Cream",
+    "spec": "frosted jar of night cream",
+    "price": 34.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Serums & Moisturisers",
+    "image": "/c/o/co-night-repair-cream_hero-photo.jpg"
+  },
+  {
+    "sku": "co-eye-cream",
+    "name": "Eye Cream",
+    "spec": "small tube of eye cream",
+    "price": 24.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Serums & Moisturisers",
+    "image": "/c/o/co-eye-cream_hero-photo.jpg"
+  },
+  {
+    "sku": "co-sheet-masks-pack",
+    "name": "Sheet Masks Pack",
+    "spec": "five sheet mask sachets",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Serums & Moisturisers",
+    "image": "/c/o/co-sheet-masks-pack_hero-photo.jpg"
+  },
+  {
+    "sku": "co-argan-oil-shampoo",
+    "name": "Argan Oil Shampoo",
+    "spec": "pump bottle of shampoo",
+    "price": 14.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Haircare/Hair",
+    "image": "/c/o/co-argan-oil-shampoo_hero-photo.jpg"
+  },
+  {
+    "sku": "co-repair-conditioner",
+    "name": "Repair Conditioner",
+    "spec": "bottle of conditioner",
+    "price": 14.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Haircare/Hair",
+    "image": "/c/o/co-repair-conditioner_hero-photo.jpg"
+  },
+  {
+    "sku": "co-hair-serum",
+    "name": "Hair Serum",
+    "spec": "small bottle of hair serum",
+    "price": 18.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Haircare/Hair",
+    "image": "/c/o/co-hair-serum_hero-photo.jpg"
+  },
+  {
+    "sku": "co-deep-hair-mask",
+    "name": "Deep Hair Mask",
+    "spec": "jar of hair mask",
+    "price": 20.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Haircare/Hair",
+    "image": "/c/o/co-deep-hair-mask_hero-photo.jpg"
+  },
+  {
+    "sku": "co-dry-shampoo",
+    "name": "Dry Shampoo",
+    "spec": "plain aerosol of dry shampoo",
+    "price": 10.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Haircare/Hair",
+    "image": "/c/o/co-dry-shampoo_hero-photo.jpg"
+  },
+  {
+    "sku": "co-wooden-paddle-brush",
+    "name": "Wooden Paddle Brush",
+    "spec": "wooden paddle hairbrush",
+    "price": 16.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Haircare/Hair",
+    "image": "/c/o/co-wooden-paddle-brush_hero-photo.jpg"
+  },
+  {
+    "sku": "co-floral-eau-de-parfum",
+    "name": "Floral Eau de Parfum",
+    "spec": "faceted glass perfume bottle",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Fragrance",
+    "image": "/c/o/co-floral-eau-de-parfum_hero-photo.jpg"
+  },
+  {
+    "sku": "co-woody-eau-de-toilette",
+    "name": "Woody Eau de Toilette",
+    "spec": "square dark glass cologne bottle",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Fragrance",
+    "image": "/c/o/co-woody-eau-de-toilette_hero-photo.jpg"
+  },
+  {
+    "sku": "co-citrus-body-mist",
+    "name": "Citrus Body Mist",
+    "spec": "spray bottle body mist",
+    "price": 18.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Fragrance",
+    "image": "/c/o/co-citrus-body-mist_hero-photo.jpg"
+  },
+  {
+    "sku": "co-rollerball-perfume-oil",
+    "name": "Rollerball Perfume Oil",
+    "spec": "small rollerball bottle",
+    "price": 22.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Fragrance",
+    "image": "/c/o/co-rollerball-perfume-oil_hero-photo.jpg"
+  },
+  {
+    "sku": "co-fragrance-discovery-set",
+    "name": "Fragrance Discovery Set",
+    "spec": "five mini perfume vials in box",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Fragrance",
+    "image": "/c/o/co-fragrance-discovery-set_hero-photo.jpg"
+  },
+  {
+    "sku": "co-solid-perfume-tin",
+    "name": "Solid Perfume Tin",
+    "spec": "small round tin of solid perfume",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Fragrance",
+    "image": "/c/o/co-solid-perfume-tin_hero-photo.jpg"
+  },
+  {
+    "sku": "co-shea-body-butter",
+    "name": "Shea Body Butter",
+    "spec": "jar of body butter",
+    "price": 16.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Bath & Body",
+    "image": "/c/o/co-shea-body-butter_hero-photo.jpg"
+  },
+  {
+    "sku": "co-coffee-body-scrub",
+    "name": "Coffee Body Scrub",
+    "spec": "jar of coffee body scrub",
+    "price": 14.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Bath & Body",
+    "image": "/c/o/co-coffee-body-scrub_hero-photo.jpg"
+  },
+  {
+    "sku": "co-lavender-bath-salts",
+    "name": "Lavender Bath Salts",
+    "spec": "jar of purple bath salts",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Bath & Body",
+    "image": "/c/o/co-lavender-bath-salts_hero-photo.jpg"
+  },
+  {
+    "sku": "co-moisturising-body-wash",
+    "name": "Moisturising Body Wash",
+    "spec": "pump bottle of body wash",
+    "price": 10.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Bath & Body",
+    "image": "/c/o/co-moisturising-body-wash_hero-photo.jpg"
+  },
+  {
+    "sku": "co-hand-cream-trio",
+    "name": "Hand Cream Trio",
+    "spec": "three small hand cream tubes",
+    "price": 18.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Bath & Body",
+    "image": "/c/o/co-hand-cream-trio_hero-photo.jpg"
+  },
+  {
+    "sku": "co-makeup-brush-set",
+    "name": "Makeup Brush Set",
+    "spec": "eight makeup brushes in a pouch",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Bath & Body",
+    "image": "/c/o/co-makeup-brush-set_hero-photo.jpg"
+  },
+  {
+    "sku": "co-gel-effect-nail-polish",
+    "name": "Gel-Effect Nail Polish",
+    "spec": "nail polish bottle",
+    "price": 9.0,
+    "type": "configurable",
+    "department": "Cosmetics",
+    "category": "Makeup/Nails",
+    "image": "/c/o/co-gel-effect-nail-polish_hero-photo.jpg",
+    "variants": [
+      "Nude",
+      "Rose",
+      "Red"
+    ]
+  },
+  {
+    "sku": "co-base-top-coat-duo",
+    "name": "Base & Top Coat Duo",
+    "spec": "two clear polish bottles",
+    "price": 14.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Nails",
+    "image": "/c/o/co-base-top-coat-duo_hero-photo.jpg"
+  },
+  {
+    "sku": "co-cuticle-oil-pen",
+    "name": "Cuticle Oil Pen",
+    "spec": "cuticle oil pen",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Nails",
+    "image": "/c/o/co-cuticle-oil-pen_hero-photo.jpg"
+  },
+  {
+    "sku": "co-nail-file-set",
+    "name": "Nail File Set",
+    "spec": "set of nail files",
+    "price": 6.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Nails",
+    "image": "/c/o/co-nail-file-set_hero-photo.jpg"
+  },
+  {
+    "sku": "co-press-on-nails-kit",
+    "name": "Press-On Nails Kit",
+    "spec": "press-on nails in tray",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Nails",
+    "image": "/c/o/co-press-on-nails-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "co-nail-polish-remover",
+    "name": "Nail Polish Remover",
+    "spec": "plain bottle of remover",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Nails",
+    "image": "/c/o/co-nail-polish-remover_hero-photo.jpg"
+  },
+  {
+    "sku": "co-blending-sponges-set",
+    "name": "Blending Sponges Set",
+    "spec": "three makeup sponges",
+    "price": 10.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Tools",
+    "image": "/c/o/co-blending-sponges-set_hero-photo.jpg"
+  },
+  {
+    "sku": "co-eyelash-curler",
+    "name": "Eyelash Curler",
+    "spec": "metal eyelash curler",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Tools",
+    "image": "/c/o/co-eyelash-curler_hero-photo.jpg"
+  },
+  {
+    "sku": "co-vanity-led-mirror",
+    "name": "Vanity LED Mirror",
+    "spec": "round lighted mirror, light off",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Tools",
+    "image": "/c/o/co-vanity-led-mirror_hero-photo.jpg"
+  },
+  {
+    "sku": "co-makeup-bag",
+    "name": "Makeup Bag",
+    "spec": "quilted makeup bag",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Tools",
+    "image": "/c/o/co-makeup-bag_hero-photo.jpg"
+  },
+  {
+    "sku": "co-brush-cleaning-mat",
+    "name": "Brush Cleaning Mat",
+    "spec": "silicone brush mat",
+    "price": 7.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Tools",
+    "image": "/c/o/co-brush-cleaning-mat_hero-photo.jpg"
+  },
+  {
+    "sku": "co-travel-bottle-set",
+    "name": "Travel Bottle Set",
+    "spec": "clear travel bottles",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Makeup/Tools",
+    "image": "/c/o/co-travel-bottle-set_hero-photo.jpg"
+  },
+  {
+    "sku": "co-sunscreen-spf-50",
+    "name": "Sunscreen SPF 50",
+    "spec": "tube of sunscreen",
+    "price": 16.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Sun Care",
+    "image": "/c/o/co-sunscreen-spf-50_hero-photo.jpg"
+  },
+  {
+    "sku": "co-tinted-sunscreen",
+    "name": "Tinted Sunscreen",
+    "spec": "tube of tinted sunscreen",
+    "price": 19.0,
+    "type": "configurable",
+    "department": "Cosmetics",
+    "category": "Skincare/Sun Care",
+    "image": "/c/o/co-tinted-sunscreen_hero-photo.jpg",
+    "variants": [
+      "Light",
+      "Medium",
+      "Deep"
+    ]
+  },
+  {
+    "sku": "co-after-sun-aloe-gel",
+    "name": "After-Sun Aloe Gel",
+    "spec": "bottle of aloe gel",
+    "price": 10.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Sun Care",
+    "image": "/c/o/co-after-sun-aloe-gel_hero-photo.jpg"
+  },
+  {
+    "sku": "co-sunscreen-stick",
+    "name": "Sunscreen Stick",
+    "spec": "sunscreen stick",
+    "price": 14.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Sun Care",
+    "image": "/c/o/co-sunscreen-stick_hero-photo.jpg"
+  },
+  {
+    "sku": "co-self-tan-mousse",
+    "name": "Self-Tan Mousse",
+    "spec": "self-tan mousse with mitt",
+    "price": 22.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Sun Care",
+    "image": "/c/o/co-self-tan-mousse_hero-photo.jpg"
+  },
+  {
+    "sku": "co-lip-balm-spf-15",
+    "name": "Lip Balm SPF 15",
+    "spec": "lip balm",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Sun Care",
+    "image": "/c/o/co-lip-balm-spf-15_hero-photo.jpg"
+  },
+  {
+    "sku": "co-beard-oil",
+    "name": "Beard Oil",
+    "spec": "amber dropper bottle",
+    "price": 16.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Men's Grooming",
+    "image": "/c/o/co-beard-oil_hero-photo.jpg"
+  },
+  {
+    "sku": "co-shaving-cream",
+    "name": "Shaving Cream",
+    "spec": "tube of shaving cream",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Men's Grooming",
+    "image": "/c/o/co-shaving-cream_hero-photo.jpg"
+  },
+  {
+    "sku": "co-aftershave-balm",
+    "name": "Aftershave Balm",
+    "spec": "bottle of balm",
+    "price": 14.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Men's Grooming",
+    "image": "/c/o/co-aftershave-balm_hero-photo.jpg"
+  },
+  {
+    "sku": "co-charcoal-face-wash",
+    "name": "Charcoal Face Wash",
+    "spec": "black tube of face wash",
+    "price": 10.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Men's Grooming",
+    "image": "/c/o/co-charcoal-face-wash_hero-photo.jpg"
+  },
+  {
+    "sku": "co-safety-razor",
+    "name": "Safety Razor",
+    "spec": "chrome safety razor",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Men's Grooming",
+    "image": "/c/o/co-safety-razor_hero-photo.jpg"
+  },
+  {
+    "sku": "co-beard-comb",
+    "name": "Beard Comb",
+    "spec": "wooden comb",
+    "price": 8.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Skincare/Men's Grooming",
+    "image": "/c/o/co-beard-comb_hero-photo.jpg"
+  },
+  {
+    "sku": "co-styling-hair-wax",
+    "name": "Styling Hair Wax",
+    "spec": "tin of hair wax",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Haircare/Styling",
+    "image": "/c/o/co-styling-hair-wax_hero-photo.jpg"
+  },
+  {
+    "sku": "co-heat-protect-spray",
+    "name": "Heat Protect Spray",
+    "spec": "plain spray bottle",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Haircare/Styling",
+    "image": "/c/o/co-heat-protect-spray_hero-photo.jpg"
+  },
+  {
+    "sku": "co-curl-defining-cream",
+    "name": "Curl Defining Cream",
+    "spec": "tub of curl cream",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Haircare/Styling",
+    "image": "/c/o/co-curl-defining-cream_hero-photo.jpg"
+  },
+  {
+    "sku": "co-volume-mousse",
+    "name": "Volume Mousse",
+    "spec": "plain mousse can",
+    "price": 11.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Haircare/Styling",
+    "image": "/c/o/co-volume-mousse_hero-photo.jpg"
+  },
+  {
+    "sku": "co-flexible-hairspray",
+    "name": "Flexible Hairspray",
+    "spec": "plain hairspray can",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Haircare/Styling",
+    "image": "/c/o/co-flexible-hairspray_hero-photo.jpg"
+  },
+  {
+    "sku": "co-silk-scrunchies-set",
+    "name": "Silk Scrunchies Set",
+    "spec": "three silk scrunchies",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Haircare/Styling",
+    "image": "/c/o/co-silk-scrunchies-set_hero-photo.jpg"
+  },
+  {
+    "sku": "co-ionic-hair-dryer",
+    "name": "Ionic Hair Dryer",
+    "spec": "hair dryer with diffuser",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Haircare/Hair Tools",
+    "image": "/c/o/co-ionic-hair-dryer_hero-photo.jpg"
+  },
+  {
+    "sku": "co-ceramic-hair-straightener",
+    "name": "Ceramic Hair Straightener",
+    "spec": "hair straightener",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Haircare/Hair Tools",
+    "image": "/c/o/co-ceramic-hair-straightener_hero-photo.jpg"
+  },
+  {
+    "sku": "co-curling-wand",
+    "name": "Curling Wand",
+    "spec": "curling wand",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Haircare/Hair Tools",
+    "image": "/c/o/co-curling-wand_hero-photo.jpg"
+  },
+  {
+    "sku": "co-hot-air-brush",
+    "name": "Hot Air Brush",
+    "spec": "hot air brush",
+    "price": 55.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Haircare/Hair Tools",
+    "image": "/c/o/co-hot-air-brush_hero-photo.jpg"
+  },
+  {
+    "sku": "co-heated-rollers-set",
+    "name": "Heated Rollers Set",
+    "spec": "heated rollers set",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Haircare/Hair Tools",
+    "image": "/c/o/co-heated-rollers-set_hero-photo.jpg"
+  },
+  {
+    "sku": "co-wide-tooth-comb",
+    "name": "Wide-Tooth Comb",
+    "spec": "wide-tooth comb",
+    "price": 5.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Haircare/Hair Tools",
+    "image": "/c/o/co-wide-tooth-comb_hero-photo.jpg"
+  },
+  {
+    "sku": "co-skincare-gift-set",
+    "name": "Skincare Gift Set",
+    "spec": "gift box of skincare minis",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Gift Sets",
+    "image": "/c/o/co-skincare-gift-set_hero-photo.jpg"
+  },
+  {
+    "sku": "co-lipstick-trio-gift-set",
+    "name": "Lipstick Trio Gift Set",
+    "spec": "three lipsticks in gift box",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Gift Sets",
+    "image": "/c/o/co-lipstick-trio-gift-set_hero-photo.jpg"
+  },
+  {
+    "sku": "co-bath-bombs-gift-box",
+    "name": "Bath Bombs Gift Box",
+    "spec": "six bath bombs in box",
+    "price": 22.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Gift Sets",
+    "image": "/c/o/co-bath-bombs-gift-box_hero-photo.jpg"
+  },
+  {
+    "sku": "co-men-s-grooming-kit",
+    "name": "Men's Grooming Kit",
+    "spec": "grooming kit in gift box",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Gift Sets",
+    "image": "/c/o/co-men-s-grooming-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "co-spa-hamper",
+    "name": "Spa Hamper",
+    "spec": "spa items in a basket",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Gift Sets",
+    "image": "/c/o/co-spa-hamper_hero-photo.jpg"
+  },
+  {
+    "sku": "co-mini-fragrance-gift-set",
+    "name": "Mini Fragrance Gift Set",
+    "spec": "four mini perfumes in box",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Gift Sets",
+    "image": "/c/o/co-mini-fragrance-gift-set_hero-photo.jpg"
+  },
+  {
+    "sku": "co-lavender-essential-oil",
+    "name": "Lavender Essential Oil",
+    "spec": "amber dropper bottle",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Wellness",
+    "image": "/c/o/co-lavender-essential-oil_hero-photo.jpg"
+  },
+  {
+    "sku": "co-aroma-diffuser",
+    "name": "Aroma Diffuser",
+    "spec": "white ultrasonic diffuser",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Wellness",
+    "image": "/c/o/co-aroma-diffuser_hero-photo.jpg"
+  },
+  {
+    "sku": "co-jade-face-roller",
+    "name": "Jade Face Roller",
+    "spec": "green jade roller",
+    "price": 18.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Wellness",
+    "image": "/c/o/co-jade-face-roller_hero-photo.jpg"
+  },
+  {
+    "sku": "co-gua-sha-stone",
+    "name": "Gua Sha Stone",
+    "spec": "rose quartz gua sha",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Wellness",
+    "image": "/c/o/co-gua-sha-stone_hero-photo.jpg"
+  },
+  {
+    "sku": "co-scented-soy-candle",
+    "name": "Scented Soy Candle",
+    "spec": "candle in amber jar",
+    "price": 22.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Wellness",
+    "image": "/c/o/co-scented-soy-candle_hero-photo.jpg"
+  },
+  {
+    "sku": "co-dry-body-brush",
+    "name": "Dry Body Brush",
+    "spec": "wooden dry brush",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath/Wellness",
+    "image": "/c/o/co-dry-body-brush_hero-photo.jpg"
+  },
+  {
+    "sku": "co-bundle-makeup",
+    "name": "Build Your Own Makeup Set",
+    "type": "bundle",
+    "department": "Cosmetics",
+    "category": "Makeup",
+    "image": "/c/o/co-cream-blush-stick_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "co-set-makeup",
+    "name": "Makeup Essentials Collection",
+    "type": "grouped",
+    "department": "Cosmetics",
+    "category": "Makeup",
+    "image": "/c/o/co-cream-blush-stick_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "co-bundle-skincare",
+    "name": "Build Your Own Skincare Set",
+    "type": "bundle",
+    "department": "Cosmetics",
+    "category": "Skincare",
+    "image": "/c/o/co-gentle-foaming-cleanser_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "co-set-skincare",
+    "name": "Skincare Essentials Collection",
+    "type": "grouped",
+    "department": "Cosmetics",
+    "category": "Skincare",
+    "image": "/c/o/co-gentle-foaming-cleanser_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "co-bundle-haircare",
+    "name": "Build Your Own Haircare Set",
+    "type": "bundle",
+    "department": "Cosmetics",
+    "category": "Haircare",
+    "image": "/c/o/co-argan-oil-shampoo_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "co-set-haircare",
+    "name": "Haircare Essentials Collection",
+    "type": "grouped",
+    "department": "Cosmetics",
+    "category": "Haircare",
+    "image": "/c/o/co-argan-oil-shampoo_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "co-bundle-fragrance-bath",
+    "name": "Build Your Own Fragrance & Bath Set",
+    "type": "bundle",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath",
+    "image": "/c/o/co-floral-eau-de-parfum_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "co-set-fragrance-bath",
+    "name": "Fragrance & Bath Essentials Collection",
+    "type": "grouped",
+    "department": "Cosmetics",
+    "category": "Fragrance & Bath",
+    "image": "/c/o/co-floral-eau-de-parfum_hero-photo.jpg",
+    "price": 0.0
+  }
+]

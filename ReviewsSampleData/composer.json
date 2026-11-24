@@ -1,0 +1,10 @@
+{
+    "name": "mavenbird/reviews-sample-data",
+    "description": "Dummy product reviews for every Mavenbird industry store",
+    "type": "magento2-module",
+    "license": "OSL-3.0",
+    "autoload": {
+        "files": ["registration.php"],
+        "psr-4": {"Mavenbird\\ReviewsSampleData\\": ""}
+    }
+}

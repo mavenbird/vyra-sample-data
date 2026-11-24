@@ -1,0 +1,14 @@
+{
+    "root": "Auto Parts",
+    "store_code": "auto_parts",
+    "attribute_set": "Auto Parts",
+    "attribute": {
+        "code": "auto_fitment",
+        "label": "Fitment",
+        "options": [
+            "Hatchback",
+            "Sedan",
+            "SUV"
+        ]
+    }
+}

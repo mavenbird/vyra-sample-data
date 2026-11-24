@@ -1,0 +1,14 @@
+{
+    "root": "Organic",
+    "store_code": "organic",
+    "attribute_set": "Organic",
+    "attribute": {
+        "code": "organic_pack_size",
+        "label": "Pack Size",
+        "options": [
+            "250 g",
+            "500 g",
+            "1 kg"
+        ]
+    }
+}

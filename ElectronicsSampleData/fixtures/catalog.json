@@ -1,0 +1,1115 @@
+[
+  {
+    "sku": "el-wireless-over-ear-headphones",
+    "name": "Wireless Over-Ear Headphones",
+    "spec": "matte over-ear wireless headphones with cushioned earcups",
+    "price": 129.0,
+    "type": "configurable",
+    "department": "Electronics",
+    "category": "Audio/Headphones",
+    "image": "/e/l/el-wireless-over-ear-headphones_hero-photo.jpg",
+    "variants": [
+      "Black",
+      "White",
+      "Blue"
+    ]
+  },
+  {
+    "sku": "el-noise-cancelling-headphones",
+    "name": "Noise Cancelling Headphones",
+    "spec": "premium noise cancelling headphones folded",
+    "price": 199.0,
+    "type": "configurable",
+    "department": "Electronics",
+    "category": "Audio/Headphones",
+    "image": "/e/l/el-noise-cancelling-headphones_hero-photo.jpg",
+    "variants": [
+      "Black",
+      "White",
+      "Blue"
+    ]
+  },
+  {
+    "sku": "el-true-wireless-earbuds",
+    "name": "True Wireless Earbuds",
+    "spec": "true wireless earbuds with open charging case",
+    "price": 79.0,
+    "type": "configurable",
+    "department": "Electronics",
+    "category": "Audio/Headphones",
+    "image": "/e/l/el-true-wireless-earbuds_hero-photo.jpg",
+    "variants": [
+      "Black",
+      "White",
+      "Blue"
+    ]
+  },
+  {
+    "sku": "el-sport-neckband-earphones",
+    "name": "Sport Neckband Earphones",
+    "spec": "black neckband wireless earphones",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Audio/Headphones",
+    "image": "/e/l/el-sport-neckband-earphones_hero-photo.jpg"
+  },
+  {
+    "sku": "el-wired-studio-headphones",
+    "name": "Wired Studio Headphones",
+    "spec": "black wired studio monitor headphones with coiled cable",
+    "price": 89.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Audio/Headphones",
+    "image": "/e/l/el-wired-studio-headphones_hero-photo.jpg"
+  },
+  {
+    "sku": "el-kids-volume-limited-headphones",
+    "name": "Kids Volume-Limited Headphones",
+    "spec": "small colourful kids headphones",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Audio/Headphones",
+    "image": "/e/l/el-kids-volume-limited-headphones_hero-photo.jpg"
+  },
+  {
+    "sku": "el-portable-bluetooth-speaker",
+    "name": "Portable Bluetooth Speaker",
+    "spec": "cylindrical fabric portable bluetooth speaker",
+    "price": 59.0,
+    "type": "configurable",
+    "department": "Electronics",
+    "category": "Audio/Speakers",
+    "image": "/e/l/el-portable-bluetooth-speaker_hero-photo.jpg",
+    "variants": [
+      "Black",
+      "White",
+      "Blue"
+    ]
+  },
+  {
+    "sku": "el-smart-home-speaker",
+    "name": "Smart Home Speaker",
+    "spec": "round fabric smart home speaker",
+    "price": 99.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Audio/Speakers",
+    "image": "/e/l/el-smart-home-speaker_hero-photo.jpg"
+  },
+  {
+    "sku": "el-bookshelf-speakers-pair",
+    "name": "Bookshelf Speakers Pair",
+    "spec": "pair of walnut wood bookshelf speakers",
+    "price": 149.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Audio/Speakers",
+    "image": "/e/l/el-bookshelf-speakers-pair_hero-photo.jpg"
+  },
+  {
+    "sku": "el-soundbar-with-subwoofer",
+    "name": "Soundbar with Subwoofer",
+    "spec": "black soundbar with compact subwoofer",
+    "price": 229.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Audio/Speakers",
+    "image": "/e/l/el-soundbar-with-subwoofer_hero-photo.jpg"
+  },
+  {
+    "sku": "el-waterproof-shower-speaker",
+    "name": "Waterproof Shower Speaker",
+    "spec": "small round waterproof speaker with strap",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Audio/Speakers",
+    "image": "/e/l/el-waterproof-shower-speaker_hero-photo.jpg"
+  },
+  {
+    "sku": "el-party-speaker-with-lights",
+    "name": "Party Speaker with Lights",
+    "spec": "tall black party speaker with LED ring lights",
+    "price": 179.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Audio/Speakers",
+    "image": "/e/l/el-party-speaker-with-lights_hero-photo.jpg"
+  },
+  {
+    "sku": "el-14-inch-ultrabook-laptop",
+    "name": "14-inch Ultrabook Laptop",
+    "spec": "slim silver 14-inch laptop open, screen off",
+    "price": 899.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Laptops & Tablets",
+    "image": "/e/l/el-14-inch-ultrabook-laptop_hero-photo.jpg"
+  },
+  {
+    "sku": "el-15-inch-everyday-laptop",
+    "name": "15-inch Everyday Laptop",
+    "spec": "grey 15-inch laptop open, screen off",
+    "price": 649.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Laptops & Tablets",
+    "image": "/e/l/el-15-inch-everyday-laptop_hero-photo.jpg"
+  },
+  {
+    "sku": "el-gaming-laptop-16-inch",
+    "name": "Gaming Laptop 16-inch",
+    "spec": "black gaming laptop with RGB keyboard, screen off",
+    "price": 1399.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Laptops & Tablets",
+    "image": "/e/l/el-gaming-laptop-16-inch_hero-photo.jpg"
+  },
+  {
+    "sku": "el-10-inch-android-tablet",
+    "name": "10-inch Android Tablet",
+    "spec": "grey 10-inch tablet, screen off",
+    "price": 249.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Laptops & Tablets",
+    "image": "/e/l/el-10-inch-android-tablet_hero-photo.jpg"
+  },
+  {
+    "sku": "el-kids-tablet-with-bumper-case",
+    "name": "Kids Tablet with Bumper Case",
+    "spec": "tablet in bright blue foam bumper case, screen off",
+    "price": 129.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Laptops & Tablets",
+    "image": "/e/l/el-kids-tablet-with-bumper-case_hero-photo.jpg"
+  },
+  {
+    "sku": "el-2-in-1-convertible-laptop",
+    "name": "2-in-1 Convertible Laptop",
+    "spec": "silver convertible laptop folded in tent mode, screen off",
+    "price": 799.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Laptops & Tablets",
+    "image": "/e/l/el-2-in-1-convertible-laptop_hero-photo.jpg"
+  },
+  {
+    "sku": "el-wireless-ergonomic-mouse",
+    "name": "Wireless Ergonomic Mouse",
+    "spec": "grey ergonomic wireless mouse",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Accessories",
+    "image": "/e/l/el-wireless-ergonomic-mouse_hero-photo.jpg"
+  },
+  {
+    "sku": "el-mechanical-keyboard",
+    "name": "Mechanical Keyboard",
+    "spec": "black tenkeyless mechanical keyboard",
+    "price": 79.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Accessories",
+    "image": "/e/l/el-mechanical-keyboard_hero-photo.jpg"
+  },
+  {
+    "sku": "el-usb-c-docking-hub",
+    "name": "USB-C Docking Hub",
+    "spec": "aluminium USB-C hub with multiple ports",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Accessories",
+    "image": "/e/l/el-usb-c-docking-hub_hero-photo.jpg"
+  },
+  {
+    "sku": "el-laptop-stand-aluminium",
+    "name": "Laptop Stand Aluminium",
+    "spec": "aluminium adjustable laptop stand",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Accessories",
+    "image": "/e/l/el-laptop-stand-aluminium_hero-photo.jpg"
+  },
+  {
+    "sku": "el-1080p-webcam",
+    "name": "1080p Webcam",
+    "spec": "black HD webcam with clip",
+    "price": 49.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Accessories",
+    "image": "/e/l/el-1080p-webcam_hero-photo.jpg"
+  },
+  {
+    "sku": "el-portable-ssd-1tb",
+    "name": "Portable SSD 1TB",
+    "spec": "small grey portable SSD drive with cable",
+    "price": 99.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Accessories",
+    "image": "/e/l/el-portable-ssd-1tb_hero-photo.jpg"
+  },
+  {
+    "sku": "el-6-5-inch-smartphone",
+    "name": "6.5-inch Smartphone",
+    "spec": "modern smartphone front and back view, screen off",
+    "price": 499.0,
+    "type": "configurable",
+    "department": "Electronics",
+    "category": "Phones & Wearables/Smartphones",
+    "image": "/e/l/el-6-5-inch-smartphone_hero-photo.jpg",
+    "variants": [
+      "Black",
+      "White",
+      "Blue"
+    ]
+  },
+  {
+    "sku": "el-compact-5g-smartphone",
+    "name": "Compact 5G Smartphone",
+    "spec": "compact smartphone, screen off",
+    "price": 399.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Phones & Wearables/Smartphones",
+    "image": "/e/l/el-compact-5g-smartphone_hero-photo.jpg"
+  },
+  {
+    "sku": "el-rugged-outdoor-phone",
+    "name": "Rugged Outdoor Phone",
+    "spec": "rugged black and orange smartphone, screen off",
+    "price": 349.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Phones & Wearables/Smartphones",
+    "image": "/e/l/el-rugged-outdoor-phone_hero-photo.jpg"
+  },
+  {
+    "sku": "el-senior-big-button-phone",
+    "name": "Senior Big-Button Phone",
+    "spec": "simple big-button mobile phone",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Phones & Wearables/Smartphones",
+    "image": "/e/l/el-senior-big-button-phone_hero-photo.jpg"
+  },
+  {
+    "sku": "el-foldable-smartphone",
+    "name": "Foldable Smartphone",
+    "spec": "foldable smartphone half-open, screen off",
+    "price": 1199.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Phones & Wearables/Smartphones",
+    "image": "/e/l/el-foldable-smartphone_hero-photo.jpg"
+  },
+  {
+    "sku": "el-refurbished-starter-phone",
+    "name": "Refurbished Starter Phone",
+    "spec": "basic black smartphone, screen off",
+    "price": 149.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Phones & Wearables/Smartphones",
+    "image": "/e/l/el-refurbished-starter-phone_hero-photo.jpg"
+  },
+  {
+    "sku": "el-fitness-tracker-band",
+    "name": "Fitness Tracker Band",
+    "spec": "black fitness tracker band, screen off",
+    "price": 49.0,
+    "type": "configurable",
+    "department": "Electronics",
+    "category": "Phones & Wearables/Wearables",
+    "image": "/e/l/el-fitness-tracker-band_hero-photo.jpg",
+    "variants": [
+      "Black",
+      "White",
+      "Blue"
+    ]
+  },
+  {
+    "sku": "el-smartwatch-44mm",
+    "name": "Smartwatch 44mm",
+    "spec": "square smartwatch with silicone strap, screen off",
+    "price": 249.0,
+    "type": "configurable",
+    "department": "Electronics",
+    "category": "Phones & Wearables/Wearables",
+    "image": "/e/l/el-smartwatch-44mm_hero-photo.jpg",
+    "variants": [
+      "Black",
+      "White",
+      "Blue"
+    ]
+  },
+  {
+    "sku": "el-kids-gps-watch",
+    "name": "Kids GPS Watch",
+    "spec": "colourful kids smartwatch, screen off",
+    "price": 79.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Phones & Wearables/Wearables",
+    "image": "/e/l/el-kids-gps-watch_hero-photo.jpg"
+  },
+  {
+    "sku": "el-smart-ring",
+    "name": "Smart Ring",
+    "spec": "matte titanium smart ring",
+    "price": 199.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Phones & Wearables/Wearables",
+    "image": "/e/l/el-smart-ring_hero-photo.jpg"
+  },
+  {
+    "sku": "el-sport-gps-watch",
+    "name": "Sport GPS Watch",
+    "spec": "round black sports GPS watch, screen off",
+    "price": 299.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Phones & Wearables/Wearables",
+    "image": "/e/l/el-sport-gps-watch_hero-photo.jpg"
+  },
+  {
+    "sku": "el-sleep-headband",
+    "name": "Sleep Headband",
+    "spec": "soft grey sleep tracking headband",
+    "price": 89.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Phones & Wearables/Wearables",
+    "image": "/e/l/el-sleep-headband_hero-photo.jpg"
+  },
+  {
+    "sku": "el-43-inch-4k-smart-tv",
+    "name": "43-inch 4K Smart TV",
+    "spec": "slim 43-inch television on stand, screen off",
+    "price": 399.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Home & Entertainment/TV & Video",
+    "image": "/e/l/el-43-inch-4k-smart-tv_hero-photo.jpg"
+  },
+  {
+    "sku": "el-55-inch-qled-tv",
+    "name": "55-inch QLED TV",
+    "spec": "thin-bezel 55-inch television on stand, screen off",
+    "price": 699.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Home & Entertainment/TV & Video",
+    "image": "/e/l/el-55-inch-qled-tv_hero-photo.jpg"
+  },
+  {
+    "sku": "el-streaming-media-stick",
+    "name": "Streaming Media Stick",
+    "spec": "small black streaming stick with remote",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Home & Entertainment/TV & Video",
+    "image": "/e/l/el-streaming-media-stick_hero-photo.jpg"
+  },
+  {
+    "sku": "el-mini-projector",
+    "name": "Mini Projector",
+    "spec": "compact white mini projector",
+    "price": 149.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Home & Entertainment/TV & Video",
+    "image": "/e/l/el-mini-projector_hero-photo.jpg"
+  },
+  {
+    "sku": "el-tv-wall-mount",
+    "name": "TV Wall Mount",
+    "spec": "black tilting TV wall mount bracket",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Home & Entertainment/TV & Video",
+    "image": "/e/l/el-tv-wall-mount_hero-photo.jpg"
+  },
+  {
+    "sku": "el-universal-remote",
+    "name": "Universal Remote",
+    "spec": "black universal remote control",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Home & Entertainment/TV & Video",
+    "image": "/e/l/el-universal-remote_hero-photo.jpg"
+  },
+  {
+    "sku": "el-20000mah-power-bank",
+    "name": "20000mAh Power Bank",
+    "spec": "slim grey power bank with cable",
+    "price": 39.0,
+    "type": "configurable",
+    "department": "Electronics",
+    "category": "Home & Entertainment/Power & Cables",
+    "image": "/e/l/el-20000mah-power-bank_hero-photo.jpg",
+    "variants": [
+      "Black",
+      "White",
+      "Blue"
+    ]
+  },
+  {
+    "sku": "el-65w-usb-c-charger",
+    "name": "65W USB-C Charger",
+    "spec": "white compact 65W USB-C charger",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Home & Entertainment/Power & Cables",
+    "image": "/e/l/el-65w-usb-c-charger_hero-photo.jpg"
+  },
+  {
+    "sku": "el-wireless-charging-pad",
+    "name": "Wireless Charging Pad",
+    "spec": "round black wireless charging pad",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Home & Entertainment/Power & Cables",
+    "image": "/e/l/el-wireless-charging-pad_hero-photo.jpg"
+  },
+  {
+    "sku": "el-braided-usb-c-cable-2m",
+    "name": "Braided USB-C Cable 2m",
+    "spec": "coiled braided USB-C cable",
+    "price": 12.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Home & Entertainment/Power & Cables",
+    "image": "/e/l/el-braided-usb-c-cable-2m_hero-photo.jpg"
+  },
+  {
+    "sku": "el-surge-protector-strip",
+    "name": "Surge Protector Strip",
+    "spec": "white six-outlet surge protector strip",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Home & Entertainment/Power & Cables",
+    "image": "/e/l/el-surge-protector-strip_hero-photo.jpg"
+  },
+  {
+    "sku": "el-smart-plug-twin-pack",
+    "name": "Smart Plug Twin Pack",
+    "spec": "two white smart plugs",
+    "price": 25.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Home & Entertainment/Power & Cables",
+    "image": "/e/l/el-smart-plug-twin-pack_hero-photo.jpg"
+  },
+  {
+    "sku": "el-belt-drive-turntable",
+    "name": "Belt-Drive Turntable",
+    "spec": "walnut belt-drive turntable",
+    "price": 249.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Audio/Turntables & Radio",
+    "image": "/e/l/el-belt-drive-turntable_hero-photo.jpg"
+  },
+  {
+    "sku": "el-retro-dab-radio",
+    "name": "Retro DAB Radio",
+    "spec": "cream retro digital radio",
+    "price": 69.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Audio/Turntables & Radio",
+    "image": "/e/l/el-retro-dab-radio_hero-photo.jpg"
+  },
+  {
+    "sku": "el-portable-cassette-player",
+    "name": "Portable Cassette Player",
+    "spec": "black cassette player",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Audio/Turntables & Radio",
+    "image": "/e/l/el-portable-cassette-player_hero-photo.jpg"
+  },
+  {
+    "sku": "el-bluetooth-audio-receiver",
+    "name": "Bluetooth Audio Receiver",
+    "spec": "small audio receiver",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Audio/Turntables & Radio",
+    "image": "/e/l/el-bluetooth-audio-receiver_hero-photo.jpg"
+  },
+  {
+    "sku": "el-clock-radio",
+    "name": "Clock Radio",
+    "spec": "white alarm clock radio, display off",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Audio/Turntables & Radio",
+    "image": "/e/l/el-clock-radio_hero-photo.jpg"
+  },
+  {
+    "sku": "el-karaoke-microphone",
+    "name": "Karaoke Microphone",
+    "spec": "wireless karaoke microphone",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Audio/Turntables & Radio",
+    "image": "/e/l/el-karaoke-microphone_hero-photo.jpg"
+  },
+  {
+    "sku": "el-27-inch-qhd-monitor",
+    "name": "27-inch QHD Monitor",
+    "spec": "thin-bezel 27-inch monitor, screen off",
+    "price": 299.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Monitors & Printers",
+    "image": "/e/l/el-27-inch-qhd-monitor_hero-photo.jpg"
+  },
+  {
+    "sku": "el-24-inch-ips-monitor",
+    "name": "24-inch IPS Monitor",
+    "spec": "24-inch monitor, screen off",
+    "price": 169.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Monitors & Printers",
+    "image": "/e/l/el-24-inch-ips-monitor_hero-photo.jpg"
+  },
+  {
+    "sku": "el-portable-usb-c-monitor",
+    "name": "Portable USB-C Monitor",
+    "spec": "portable monitor with cover, screen off",
+    "price": 199.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Monitors & Printers",
+    "image": "/e/l/el-portable-usb-c-monitor_hero-photo.jpg"
+  },
+  {
+    "sku": "el-inkjet-all-in-one-printer",
+    "name": "Inkjet All-in-One Printer",
+    "spec": "white inkjet printer",
+    "price": 99.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Monitors & Printers",
+    "image": "/e/l/el-inkjet-all-in-one-printer_hero-photo.jpg"
+  },
+  {
+    "sku": "el-mono-laser-printer",
+    "name": "Mono Laser Printer",
+    "spec": "compact laser printer",
+    "price": 149.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Monitors & Printers",
+    "image": "/e/l/el-mono-laser-printer_hero-photo.jpg"
+  },
+  {
+    "sku": "el-monitor-arm",
+    "name": "Monitor Arm",
+    "spec": "single monitor arm",
+    "price": 59.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Monitors & Printers",
+    "image": "/e/l/el-monitor-arm_hero-photo.jpg"
+  },
+  {
+    "sku": "el-wi-fi-6-router",
+    "name": "Wi-Fi 6 Router",
+    "spec": "black router with antennas",
+    "price": 119.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Networking & Storage",
+    "image": "/e/l/el-wi-fi-6-router_hero-photo.jpg"
+  },
+  {
+    "sku": "el-mesh-wi-fi-kit",
+    "name": "Mesh Wi-Fi Kit",
+    "spec": "three white mesh units",
+    "price": 249.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Networking & Storage",
+    "image": "/e/l/el-mesh-wi-fi-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "el-usb-flash-drive-128gb",
+    "name": "USB Flash Drive 128GB",
+    "spec": "metal flash drive",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Networking & Storage",
+    "image": "/e/l/el-usb-flash-drive-128gb_hero-photo.jpg"
+  },
+  {
+    "sku": "el-external-hard-drive-2tb",
+    "name": "External Hard Drive 2TB",
+    "spec": "black external hard drive",
+    "price": 79.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Networking & Storage",
+    "image": "/e/l/el-external-hard-drive-2tb_hero-photo.jpg"
+  },
+  {
+    "sku": "el-nas-2-bay-enclosure",
+    "name": "NAS 2-Bay Enclosure",
+    "spec": "two-bay NAS box",
+    "price": 229.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Networking & Storage",
+    "image": "/e/l/el-nas-2-bay-enclosure_hero-photo.jpg"
+  },
+  {
+    "sku": "el-ethernet-switch-8-port",
+    "name": "Ethernet Switch 8-Port",
+    "spec": "small network switch",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Computers/Networking & Storage",
+    "image": "/e/l/el-ethernet-switch-8-port_hero-photo.jpg"
+  },
+  {
+    "sku": "el-clear-phone-case",
+    "name": "Clear Phone Case",
+    "spec": "clear phone case",
+    "price": 15.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Phones & Wearables/Phone Accessories",
+    "image": "/e/l/el-clear-phone-case_hero-photo.jpg"
+  },
+  {
+    "sku": "el-tempered-glass-screen-protector",
+    "name": "Tempered Glass Screen Protector",
+    "spec": "screen protector pack",
+    "price": 9.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Phones & Wearables/Phone Accessories",
+    "image": "/e/l/el-tempered-glass-screen-protector_hero-photo.jpg"
+  },
+  {
+    "sku": "el-magnetic-car-charger",
+    "name": "Magnetic Car Charger",
+    "spec": "car vent charger mount",
+    "price": 35.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Phones & Wearables/Phone Accessories",
+    "image": "/e/l/el-magnetic-car-charger_hero-photo.jpg"
+  },
+  {
+    "sku": "el-selfie-stick-tripod",
+    "name": "Selfie Stick Tripod",
+    "spec": "selfie stick tripod",
+    "price": 22.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Phones & Wearables/Phone Accessories",
+    "image": "/e/l/el-selfie-stick-tripod_hero-photo.jpg"
+  },
+  {
+    "sku": "el-phone-gimbal",
+    "name": "Phone Gimbal",
+    "spec": "handheld phone gimbal",
+    "price": 89.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Phones & Wearables/Phone Accessories",
+    "image": "/e/l/el-phone-gimbal_hero-photo.jpg"
+  },
+  {
+    "sku": "el-ring-light-with-stand",
+    "name": "Ring Light with Stand",
+    "spec": "LED ring light with stand",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Phones & Wearables/Phone Accessories",
+    "image": "/e/l/el-ring-light-with-stand_hero-photo.jpg"
+  },
+  {
+    "sku": "el-mirrorless-camera-kit",
+    "name": "Mirrorless Camera Kit",
+    "spec": "black mirrorless camera with kit lens",
+    "price": 799.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Cameras & Drones/Cameras",
+    "image": "/e/l/el-mirrorless-camera-kit_hero-photo.jpg"
+  },
+  {
+    "sku": "el-action-camera",
+    "name": "Action Camera",
+    "spec": "action camera with case",
+    "price": 249.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Cameras & Drones/Cameras",
+    "image": "/e/l/el-action-camera_hero-photo.jpg"
+  },
+  {
+    "sku": "el-instant-film-camera",
+    "name": "Instant Film Camera",
+    "spec": "pastel instant camera",
+    "price": 79.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Cameras & Drones/Cameras",
+    "image": "/e/l/el-instant-film-camera_hero-photo.jpg"
+  },
+  {
+    "sku": "el-compact-vlogging-camera",
+    "name": "Compact Vlogging Camera",
+    "spec": "compact camera",
+    "price": 549.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Cameras & Drones/Cameras",
+    "image": "/e/l/el-compact-vlogging-camera_hero-photo.jpg"
+  },
+  {
+    "sku": "el-camera-backpack",
+    "name": "Camera Backpack",
+    "spec": "grey camera backpack",
+    "price": 69.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Cameras & Drones/Cameras",
+    "image": "/e/l/el-camera-backpack_hero-photo.jpg"
+  },
+  {
+    "sku": "el-carbon-fibre-tripod",
+    "name": "Carbon Fibre Tripod",
+    "spec": "travel tripod",
+    "price": 129.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Cameras & Drones/Cameras",
+    "image": "/e/l/el-carbon-fibre-tripod_hero-photo.jpg"
+  },
+  {
+    "sku": "el-mini-folding-drone",
+    "name": "Mini Folding Drone",
+    "spec": "grey folding drone",
+    "price": 399.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Cameras & Drones/Drones & Security",
+    "image": "/e/l/el-mini-folding-drone_hero-photo.jpg"
+  },
+  {
+    "sku": "el-kids-camera-drone",
+    "name": "Kids Camera Drone",
+    "spec": "small drone with guards",
+    "price": 79.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Cameras & Drones/Drones & Security",
+    "image": "/e/l/el-kids-camera-drone_hero-photo.jpg"
+  },
+  {
+    "sku": "el-wi-fi-security-camera",
+    "name": "Wi-Fi Security Camera",
+    "spec": "white indoor security camera",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Cameras & Drones/Drones & Security",
+    "image": "/e/l/el-wi-fi-security-camera_hero-photo.jpg"
+  },
+  {
+    "sku": "el-video-doorbell",
+    "name": "Video Doorbell",
+    "spec": "black video doorbell",
+    "price": 99.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Cameras & Drones/Drones & Security",
+    "image": "/e/l/el-video-doorbell_hero-photo.jpg"
+  },
+  {
+    "sku": "el-outdoor-spotlight-camera",
+    "name": "Outdoor Spotlight Camera",
+    "spec": "outdoor camera with light",
+    "price": 129.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Cameras & Drones/Drones & Security",
+    "image": "/e/l/el-outdoor-spotlight-camera_hero-photo.jpg"
+  },
+  {
+    "sku": "el-smart-door-lock",
+    "name": "Smart Door Lock",
+    "spec": "black keypad door lock",
+    "price": 149.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Cameras & Drones/Drones & Security",
+    "image": "/e/l/el-smart-door-lock_hero-photo.jpg"
+  },
+  {
+    "sku": "el-wireless-game-controller",
+    "name": "Wireless Game Controller",
+    "spec": "black wireless game controller",
+    "price": 59.0,
+    "type": "configurable",
+    "department": "Electronics",
+    "category": "Gaming/Gaming Gear",
+    "image": "/e/l/el-wireless-game-controller_hero-photo.jpg",
+    "variants": [
+      "Black",
+      "White",
+      "Blue"
+    ]
+  },
+  {
+    "sku": "el-gaming-headset",
+    "name": "Gaming Headset",
+    "spec": "gaming headset with mic",
+    "price": 69.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Gaming/Gaming Gear",
+    "image": "/e/l/el-gaming-headset_hero-photo.jpg"
+  },
+  {
+    "sku": "el-rgb-gaming-mouse",
+    "name": "RGB Gaming Mouse",
+    "spec": "gaming mouse",
+    "price": 45.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Gaming/Gaming Gear",
+    "image": "/e/l/el-rgb-gaming-mouse_hero-photo.jpg"
+  },
+  {
+    "sku": "el-large-desk-mat",
+    "name": "Large Desk Mat",
+    "spec": "black desk mat",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Gaming/Gaming Gear",
+    "image": "/e/l/el-large-desk-mat_hero-photo.jpg"
+  },
+  {
+    "sku": "el-racing-wheel-set",
+    "name": "Racing Wheel Set",
+    "spec": "racing wheel with pedals",
+    "price": 249.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Gaming/Gaming Gear",
+    "image": "/e/l/el-racing-wheel-set_hero-photo.jpg"
+  },
+  {
+    "sku": "el-handheld-retro-console",
+    "name": "Handheld Retro Console",
+    "spec": "handheld retro console, screen off",
+    "price": 79.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Gaming/Gaming Gear",
+    "image": "/e/l/el-handheld-retro-console_hero-photo.jpg"
+  },
+  {
+    "sku": "el-smart-led-bulb-4-pack",
+    "name": "Smart LED Bulb 4-Pack",
+    "spec": "four smart bulbs",
+    "price": 39.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Home & Entertainment/Smart Home",
+    "image": "/e/l/el-smart-led-bulb-4-pack_hero-photo.jpg"
+  },
+  {
+    "sku": "el-smart-thermostat",
+    "name": "Smart Thermostat",
+    "spec": "round smart thermostat, display off",
+    "price": 179.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Home & Entertainment/Smart Home",
+    "image": "/e/l/el-smart-thermostat_hero-photo.jpg"
+  },
+  {
+    "sku": "el-robot-vacuum-cleaner",
+    "name": "Robot Vacuum Cleaner",
+    "spec": "round robot vacuum",
+    "price": 299.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Home & Entertainment/Smart Home",
+    "image": "/e/l/el-robot-vacuum-cleaner_hero-photo.jpg"
+  },
+  {
+    "sku": "el-smart-display-8-inch",
+    "name": "Smart Display 8-inch",
+    "spec": "smart display, screen off",
+    "price": 99.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Home & Entertainment/Smart Home",
+    "image": "/e/l/el-smart-display-8-inch_hero-photo.jpg"
+  },
+  {
+    "sku": "el-smart-led-strip",
+    "name": "Smart LED Strip",
+    "spec": "coiled LED strip",
+    "price": 29.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Home & Entertainment/Smart Home",
+    "image": "/e/l/el-smart-led-strip_hero-photo.jpg"
+  },
+  {
+    "sku": "el-motion-sensor",
+    "name": "Motion Sensor",
+    "spec": "small white motion sensor",
+    "price": 19.0,
+    "type": "simple",
+    "department": "Electronics",
+    "category": "Home & Entertainment/Smart Home",
+    "image": "/e/l/el-motion-sensor_hero-photo.jpg"
+  },
+  {
+    "sku": "el-bundle-audio",
+    "name": "Build Your Own Audio Set",
+    "type": "bundle",
+    "department": "Electronics",
+    "category": "Audio",
+    "image": "/e/l/el-sport-neckband-earphones_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "el-set-audio",
+    "name": "Audio Essentials Collection",
+    "type": "grouped",
+    "department": "Electronics",
+    "category": "Audio",
+    "image": "/e/l/el-sport-neckband-earphones_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "el-bundle-computers",
+    "name": "Build Your Own Computers Set",
+    "type": "bundle",
+    "department": "Electronics",
+    "category": "Computers",
+    "image": "/e/l/el-14-inch-ultrabook-laptop_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "el-set-computers",
+    "name": "Computers Essentials Collection",
+    "type": "grouped",
+    "department": "Electronics",
+    "category": "Computers",
+    "image": "/e/l/el-14-inch-ultrabook-laptop_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "el-bundle-phones-wearables",
+    "name": "Build Your Own Phones & Wearables Set",
+    "type": "bundle",
+    "department": "Electronics",
+    "category": "Phones & Wearables",
+    "image": "/e/l/el-compact-5g-smartphone_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "el-set-phones-wearables",
+    "name": "Phones & Wearables Essentials Collection",
+    "type": "grouped",
+    "department": "Electronics",
+    "category": "Phones & Wearables",
+    "image": "/e/l/el-compact-5g-smartphone_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "el-bundle-home-entertainment",
+    "name": "Build Your Own Home & Entertainment Set",
+    "type": "bundle",
+    "department": "Electronics",
+    "category": "Home & Entertainment",
+    "image": "/e/l/el-43-inch-4k-smart-tv_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "el-set-home-entertainment",
+    "name": "Home & Entertainment Essentials Collection",
+    "type": "grouped",
+    "department": "Electronics",
+    "category": "Home & Entertainment",
+    "image": "/e/l/el-43-inch-4k-smart-tv_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "el-bundle-cameras-drones",
+    "name": "Build Your Own Cameras & Drones Set",
+    "type": "bundle",
+    "department": "Electronics",
+    "category": "Cameras & Drones",
+    "image": "/e/l/el-mirrorless-camera-kit_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "el-set-cameras-drones",
+    "name": "Cameras & Drones Essentials Collection",
+    "type": "grouped",
+    "department": "Electronics",
+    "category": "Cameras & Drones",
+    "image": "/e/l/el-mirrorless-camera-kit_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "el-bundle-gaming",
+    "name": "Build Your Own Gaming Set",
+    "type": "bundle",
+    "department": "Electronics",
+    "category": "Gaming",
+    "image": "/e/l/el-gaming-headset_hero-photo.jpg",
+    "price": 0.0
+  },
+  {
+    "sku": "el-set-gaming",
+    "name": "Gaming Essentials Collection",
+    "type": "grouped",
+    "department": "Electronics",
+    "category": "Gaming",
+    "image": "/e/l/el-gaming-headset_hero-photo.jpg",
+    "price": 0.0
+  }
+]

@@ -1,0 +1,17 @@
+{
+    "root": "Fitness",
+    "store_code": "fitness",
+    "attribute_set": "Fitness",
+    "attribute": {
+        "code": "fitness_size",
+        "label": "Size / Weight",
+        "options": [
+            "S",
+            "M",
+            "L",
+            "5 kg",
+            "10 kg",
+            "15 kg"
+        ]
+    }
+}

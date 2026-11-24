@@ -1,0 +1,91 @@
+frontend_label,frontend_input,is_required,option,default,attribute_code,is_global,is_filterable,is_filterable_in_search,is_searchable,is_comparable,is_visible_in_advanced_search,is_visible_on_front,used_in_product_listing,attribute_set
+Material,multiselect,0,"Brass
+Gold Plated Brass
+Sterling Silver
+Stainless Steel
+Titanium
+Freshwater Pearl
+Glass
+Leather
+Cotton
+Velvet
+Microfibre
+Wood",,material,1,1,1,1,1,1,1,1,"Jewelry
+Accessories"
+Color,select,0,"Gold
+Rose Gold
+Silver
+Antique Gold
+Oxidised Silver
+Gunmetal
+Black
+White
+Blush Pink
+Emerald Green
+Multicolour",,color,1,1,1,1,1,1,1,1,"Jewelry
+Accessories"
+Stone,multiselect,0,"Cubic Zirconia
+Freshwater Pearl
+Crystal
+Kundan
+Meenakari Enamel
+Turquoise
+Black Onyx
+Moonstone
+Amethyst
+Opal
+Emerald Glass",,stone,1,1,1,1,1,1,1,1,Jewelry
+Ring Size,select,0,"US 5
+US 6
+US 7
+US 8
+US 9
+US 10
+US 11
+Adjustable",,ring_size,1,1,1,0,0,0,1,0,Jewelry
+Chain Length,select,0,"14 in
+16 in
+18 in
+20 in
+24 in
+30 in",,chain_length,1,1,1,0,0,0,1,0,Jewelry
+Bangle Size,select,0,"2.2
+2.4
+2.6
+2.8
+Adjustable",,bangle_size,1,1,1,0,0,0,1,0,Jewelry
+Style,select,0,"Minimal
+Classic
+Contemporary
+Traditional
+Boho
+Vintage
+Statement",,jewelry_style,1,1,1,1,1,1,1,1,"Jewelry
+Accessories"
+Occasion,multiselect,0,"Everyday
+Office
+Party
+Festive
+Wedding
+Gifting",,occasion,1,1,1,1,0,1,1,1,Jewelry
+Gender,select,0,"Women
+Men
+Unisex",,gender,1,1,1,1,0,1,1,1,Jewelry
+Dimensions,text,0,,,dimensions,1,0,0,0,0,0,1,0,Accessories
+Gift Card Amount,select,0,"25
+50
+100
+150
+250",,gift_card_amount,1,1,1,0,0,0,1,1,Services
+Service Type,select,0,"Engraving
+Resizing
+Cleaning
+Styling
+Protection
+Gift Wrap",,service_type,1,1,1,0,0,0,1,1,Services
+Delivery Method,select,0,"Email
+Post
+Video Call
+Included with order",,delivery_method,1,1,1,0,0,0,1,1,Services
+Service Duration,text,0,,,service_duration,1,0,0,0,0,0,1,1,Services
+File Format,select,0,PDF,,file_format,1,1,1,0,0,0,1,1,Downloadable
