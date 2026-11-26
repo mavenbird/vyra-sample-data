@@ -7,6 +7,10 @@
             <module name="Magento_BundleImportExport"/>
             <module name="Magento_GroupedImportExport"/>
             <module name="Magento_DownloadableImportExport"/>
+            <!-- assortment.json places Jewelry products (np-*, es-*, gc-*, dg-*) in Fashion categories -->
+            <module name="Mavenbird_HyvaSampleDataCatalog"/>
+            <module name="Mavenbird_HyvaSampleDataConfigurable"/>
+            <module name="Mavenbird_HyvaSampleDataDownloadable"/>
         </sequence>
     </module>
 </config>

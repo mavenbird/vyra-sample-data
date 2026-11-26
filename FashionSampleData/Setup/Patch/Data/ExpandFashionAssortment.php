@@ -30,7 +30,12 @@ class ExpandFashionAssortment implements DataPatchInterface, NonTransactionableI
             true, 512, JSON_THROW_ON_ERROR);
         $paths = [];
         foreach ($assortment as $sku => $path) {
-            $product = $this->products->get($sku, false, 0, true);
+            // Products from other sample data (Luma MH01…, Jewelry np-…) are optional: skip if not installed.
+            try {
+                $product = $this->products->get($sku, false, 0, true);
+            } catch (\Magento\Framework\Exception\NoSuchEntityException $e) {
+                continue;
+            }
             $parentId = $rootId;
             $key = '';
             foreach (explode('/', $path) as $name) {
