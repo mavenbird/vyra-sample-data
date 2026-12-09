@@ -1,8 +1,7 @@
 {
-    "name": "mavenbird/hyva-sample-data",
-    "version": "1.0.0",
-    "description": "Mavenbird fashion jewelry sample data for Magento 2 / Hyv\u00e4 Themes (all product types)",
-    "type": "metapackage",
+    "name": "mavenbird/vyra-sample-data",
+    "description": "Mavenbird Vyra sample data for Magento 2 / Hyvä: 13 industry store views, catalog, images and reviews (optional install)",
+    "type": "magento2-component",
     "license": "OSL-3.0",
     "authors": [
         {
@@ -11,12 +10,123 @@
         }
     ],
     "require": {
-        "mavenbird/hyva-sample-data-media": "*",
-        "mavenbird/hyva-sample-data-catalog": "*",
-        "mavenbird/hyva-sample-data-configurable": "*",
-        "mavenbird/hyva-sample-data-swatches": "*",
-        "mavenbird/hyva-sample-data-grouped-product": "*",
-        "mavenbird/hyva-sample-data-downloadable": "*",
-        "mavenbird/hyva-sample-data-bundle": "*"
-    }
+        "php": ">=8.1",
+        "magento/framework": "*",
+        "magento/magento-composer-installer": "*",
+        "magento/module-bundle": "*",
+        "magento/module-bundle-import-export": "*",
+        "magento/module-bundle-sample-data": "100.4.*",
+        "magento/module-catalog": "*",
+        "magento/module-catalog-import-export": "*",
+        "magento/module-catalog-rule-sample-data": "100.4.*",
+        "magento/module-catalog-sample-data": "100.4.*",
+        "magento/module-cms-sample-data": "100.4.*",
+        "magento/module-configurable-import-export": "*",
+        "magento/module-configurable-product": "*",
+        "magento/module-configurable-sample-data": "100.4.*",
+        "magento/module-customer-sample-data": "100.4.*",
+        "magento/module-downloadable": "*",
+        "magento/module-downloadable-sample-data": "100.4.*",
+        "magento/module-grouped-import-export": "*",
+        "magento/module-grouped-product": "*",
+        "magento/module-grouped-product-sample-data": "100.4.*",
+        "magento/module-indexer": "*",
+        "magento/module-msrp-sample-data": "100.4.*",
+        "magento/module-offline-shipping-sample-data": "100.4.*",
+        "magento/module-product-links-sample-data": "100.4.*",
+        "magento/module-review-sample-data": "100.4.*",
+        "magento/module-sales-rule-sample-data": "100.4.*",
+        "magento/module-sales-sample-data": "100.4.*",
+        "magento/module-sample-data": "*",
+        "magento/module-swatches": "*",
+        "magento/module-swatches-sample-data": "100.4.*",
+        "magento/module-tax-sample-data": "100.4.*",
+        "magento/module-theme-sample-data": "100.4.*",
+        "magento/module-widget-sample-data": "100.4.*",
+        "magento/module-wishlist-sample-data": "100.4.*",
+        "magento/sample-data-media": "100.4.*"
+    },
+    "replace": {
+        "mavenbird/autoparts-sample-data": "self.version",
+        "mavenbird/cosmetics-sample-data": "self.version",
+        "mavenbird/electronics-sample-data": "self.version",
+        "mavenbird/fashion-sample-data": "self.version",
+        "mavenbird/fitness-sample-data": "self.version",
+        "mavenbird/footwear-sample-data": "self.version",
+        "mavenbird/furniture-sample-data": "self.version",
+        "mavenbird/groceries-sample-data": "self.version",
+        "mavenbird/healthcare-sample-data": "self.version",
+        "mavenbird/hyva-sample-data-bundle": "self.version",
+        "mavenbird/hyva-sample-data-catalog": "self.version",
+        "mavenbird/hyva-sample-data-configurable": "self.version",
+        "mavenbird/hyva-sample-data-downloadable": "self.version",
+        "mavenbird/hyva-sample-data-grouped-product": "self.version",
+        "mavenbird/hyva-sample-data-media": "self.version",
+        "mavenbird/hyva-sample-data-swatches": "self.version",
+        "mavenbird/medicare-sample-data": "self.version",
+        "mavenbird/organic-sample-data": "self.version",
+        "mavenbird/retail-sample-data": "self.version",
+        "mavenbird/reviews-sample-data": "self.version",
+        "mavenbird/wine-sample-data": "self.version"
+    },
+    "autoload": {
+        "files": [
+            "modules/AutoPartsSampleData/registration.php",
+            "modules/CosmeticsSampleData/registration.php",
+            "modules/ElectronicsSampleData/registration.php",
+            "modules/FashionSampleData/registration.php",
+            "modules/FitnessSampleData/registration.php",
+            "modules/FootwearSampleData/registration.php",
+            "modules/FurnitureSampleData/registration.php",
+            "modules/GroceriesSampleData/registration.php",
+            "modules/HealthcareSampleData/registration.php",
+            "modules/HyvaSampleDataBundle/registration.php",
+            "modules/HyvaSampleDataCatalog/registration.php",
+            "modules/HyvaSampleDataConfigurable/registration.php",
+            "modules/HyvaSampleDataDownloadable/registration.php",
+            "modules/HyvaSampleDataGroupedProduct/registration.php",
+            "modules/HyvaSampleDataSwatches/registration.php",
+            "modules/MedicareSampleData/registration.php",
+            "modules/OrganicSampleData/registration.php",
+            "modules/RetailSampleData/registration.php",
+            "modules/ReviewsSampleData/registration.php",
+            "modules/WineSampleData/registration.php"
+        ],
+        "psr-4": {
+            "Mavenbird\\AutoPartsSampleData\\": "modules/AutoPartsSampleData/",
+            "Mavenbird\\CosmeticsSampleData\\": "modules/CosmeticsSampleData/",
+            "Mavenbird\\ElectronicsSampleData\\": "modules/ElectronicsSampleData/",
+            "Mavenbird\\FashionSampleData\\": "modules/FashionSampleData/",
+            "Mavenbird\\FitnessSampleData\\": "modules/FitnessSampleData/",
+            "Mavenbird\\FootwearSampleData\\": "modules/FootwearSampleData/",
+            "Mavenbird\\FurnitureSampleData\\": "modules/FurnitureSampleData/",
+            "Mavenbird\\GroceriesSampleData\\": "modules/GroceriesSampleData/",
+            "Mavenbird\\HealthcareSampleData\\": "modules/HealthcareSampleData/",
+            "Mavenbird\\HyvaSampleDataBundle\\": "modules/HyvaSampleDataBundle/",
+            "Mavenbird\\HyvaSampleDataCatalog\\": "modules/HyvaSampleDataCatalog/",
+            "Mavenbird\\HyvaSampleDataConfigurable\\": "modules/HyvaSampleDataConfigurable/",
+            "Mavenbird\\HyvaSampleDataDownloadable\\": "modules/HyvaSampleDataDownloadable/",
+            "Mavenbird\\HyvaSampleDataGroupedProduct\\": "modules/HyvaSampleDataGroupedProduct/",
+            "Mavenbird\\HyvaSampleDataSwatches\\": "modules/HyvaSampleDataSwatches/",
+            "Mavenbird\\MedicareSampleData\\": "modules/MedicareSampleData/",
+            "Mavenbird\\OrganicSampleData\\": "modules/OrganicSampleData/",
+            "Mavenbird\\RetailSampleData\\": "modules/RetailSampleData/",
+            "Mavenbird\\ReviewsSampleData\\": "modules/ReviewsSampleData/",
+            "Mavenbird\\WineSampleData\\": "modules/WineSampleData/"
+        }
+    },
+    "extra": {
+        "map": [
+            [
+                "media/hyva/catalog",
+                "pub/media/catalog"
+            ]
+        ]
+    },
+    "suggest": {
+        "hyva-themes/magento2-theme-module": "Provides bin/magento hyva:sampledata:deploy, used by bin/install-sample-data.sh to add the Hyvä Koti sample data (package names are private to Hyvä, so they are resolved by that command)"
+    },
+    "bin": [
+        "bin/install-sample-data.sh"
+    ]
 }

@@ -1,6 +1,4 @@
-# Photos are deployed separately as an archive
-*/media/catalog/
-HyvaSampleDataMedia/catalog/
-# Has its own repository
-VisualBuilder/
-tools/__pycache__/
+.DS_Store
+Thumbs.db
+*.pyc
+__pycache__/

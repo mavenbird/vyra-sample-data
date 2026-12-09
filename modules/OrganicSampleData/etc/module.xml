@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Module/etc/module.xsd">
+    <module name="Mavenbird_OrganicSampleData">
+        <sequence>
+            <!-- Luma sample data first (installed by composer requirement of this package) -->
+            <module name="Magento_CatalogSampleData"/>
+            <module name="Magento_CatalogImportExport"/>
+            <module name="Magento_ConfigurableImportExport"/>
+            <module name="Magento_BundleImportExport"/>
+            <module name="Magento_GroupedImportExport"/>
+        </sequence>
+    </module>
+</config>
