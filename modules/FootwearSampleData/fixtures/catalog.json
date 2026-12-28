@@ -7,7 +7,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Men/Sneakers",
-    "image": "/f/w/fw-white-leather-court-sneakers_hero-photo.jpg",
+    "image": "/f/w/fw-white-leather-court-sneakers_hero-photo.png",
     "sizes": [
       "7",
       "8",
@@ -24,7 +24,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Men/Sneakers",
-    "image": "/f/w/fw-navy-canvas-low-tops_hero-photo.jpg",
+    "image": "/f/w/fw-navy-canvas-low-tops_hero-photo.png",
     "sizes": [
       "7",
       "8",
@@ -41,7 +41,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Men/Sneakers",
-    "image": "/f/w/fw-grey-knit-slip-on-sneakers_hero-photo.jpg"
+    "image": "/f/w/fw-grey-knit-slip-on-sneakers_hero-photo.png"
   },
   {
     "sku": "fw-black-suede-high-tops",
@@ -51,7 +51,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Men/Sneakers",
-    "image": "/f/w/fw-black-suede-high-tops_hero-photo.jpg"
+    "image": "/f/w/fw-black-suede-high-tops_hero-photo.png"
   },
   {
     "sku": "fw-retro-tan-runner-sneakers",
@@ -61,7 +61,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Men/Sneakers",
-    "image": "/f/w/fw-retro-tan-runner-sneakers_hero-photo.jpg"
+    "image": "/f/w/fw-retro-tan-runner-sneakers_hero-photo.png"
   },
   {
     "sku": "fw-olive-canvas-hi-tops",
@@ -71,7 +71,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Men/Sneakers",
-    "image": "/f/w/fw-olive-canvas-hi-tops_hero-photo.jpg"
+    "image": "/f/w/fw-olive-canvas-hi-tops_hero-photo.png"
   },
   {
     "sku": "fw-black-cap-toe-oxfords",
@@ -81,7 +81,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Men/Formal Shoes",
-    "image": "/f/w/fw-black-cap-toe-oxfords_hero-photo.jpg",
+    "image": "/f/w/fw-black-cap-toe-oxfords_hero-photo.png",
     "sizes": [
       "7",
       "8",
@@ -98,7 +98,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Men/Formal Shoes",
-    "image": "/f/w/fw-brown-brogue-derby-shoes_hero-photo.jpg",
+    "image": "/f/w/fw-brown-brogue-derby-shoes_hero-photo.png",
     "sizes": [
       "7",
       "8",
@@ -115,7 +115,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Men/Formal Shoes",
-    "image": "/f/w/fw-cognac-penny-loafers_hero-photo.jpg"
+    "image": "/f/w/fw-cognac-penny-loafers_hero-photo.png"
   },
   {
     "sku": "fw-burgundy-leather-monk-straps",
@@ -125,7 +125,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Men/Formal Shoes",
-    "image": "/f/w/fw-burgundy-leather-monk-straps_hero-photo.jpg"
+    "image": "/f/w/fw-burgundy-leather-monk-straps_hero-photo.png"
   },
   {
     "sku": "fw-dark-brown-suede-tassel-loafers",
@@ -135,7 +135,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Men/Formal Shoes",
-    "image": "/f/w/fw-dark-brown-suede-tassel-loafers_hero-photo.jpg"
+    "image": "/f/w/fw-dark-brown-suede-tassel-loafers_hero-photo.png"
   },
   {
     "sku": "fw-black-patent-evening-shoes",
@@ -145,7 +145,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Men/Formal Shoes",
-    "image": "/f/w/fw-black-patent-evening-shoes_hero-photo.jpg"
+    "image": "/f/w/fw-black-patent-evening-shoes_hero-photo.png"
   },
   {
     "sku": "fw-tan-suede-chukka-boots",
@@ -155,7 +155,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Men/Boots",
-    "image": "/f/w/fw-tan-suede-chukka-boots_hero-photo.jpg",
+    "image": "/f/w/fw-tan-suede-chukka-boots_hero-photo.png",
     "sizes": [
       "7",
       "8",
@@ -172,7 +172,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Men/Boots",
-    "image": "/f/w/fw-brown-leather-chelsea-boots_hero-photo.jpg",
+    "image": "/f/w/fw-brown-leather-chelsea-boots_hero-photo.png",
     "sizes": [
       "7",
       "8",
@@ -189,7 +189,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Men/Boots",
-    "image": "/f/w/fw-wheat-nubuck-work-boots_hero-photo.jpg"
+    "image": "/f/w/fw-wheat-nubuck-work-boots_hero-photo.png"
   },
   {
     "sku": "fw-black-leather-combat-boots",
@@ -199,7 +199,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Men/Boots",
-    "image": "/f/w/fw-black-leather-combat-boots_hero-photo.jpg"
+    "image": "/f/w/fw-black-leather-combat-boots_hero-photo.png"
   },
   {
     "sku": "fw-waxed-leather-moc-toe-boots",
@@ -209,7 +209,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Men/Boots",
-    "image": "/f/w/fw-waxed-leather-moc-toe-boots_hero-photo.jpg"
+    "image": "/f/w/fw-waxed-leather-moc-toe-boots_hero-photo.png"
   },
   {
     "sku": "fw-grey-insulated-snow-boots",
@@ -219,7 +219,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Men/Boots",
-    "image": "/f/w/fw-grey-insulated-snow-boots_hero-photo.jpg"
+    "image": "/f/w/fw-grey-insulated-snow-boots_hero-photo.png"
   },
   {
     "sku": "fw-black-rubber-pool-slides",
@@ -229,7 +229,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Men/Sandals & Slides",
-    "image": "/f/w/fw-black-rubber-pool-slides_hero-photo.jpg",
+    "image": "/f/w/fw-black-rubber-pool-slides_hero-photo.png",
     "sizes": [
       "7",
       "8",
@@ -246,7 +246,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Men/Sandals & Slides",
-    "image": "/f/w/fw-brown-leather-fisherman-sandals_hero-photo.jpg"
+    "image": "/f/w/fw-brown-leather-fisherman-sandals_hero-photo.png"
   },
   {
     "sku": "fw-two-strap-cork-sandals",
@@ -256,7 +256,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Men/Sandals & Slides",
-    "image": "/f/w/fw-two-strap-cork-sandals_hero-photo.jpg"
+    "image": "/f/w/fw-two-strap-cork-sandals_hero-photo.png"
   },
   {
     "sku": "fw-navy-sport-sandals",
@@ -266,7 +266,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Men/Sandals & Slides",
-    "image": "/f/w/fw-navy-sport-sandals_hero-photo.jpg"
+    "image": "/f/w/fw-navy-sport-sandals_hero-photo.png"
   },
   {
     "sku": "fw-tan-leather-flip-flops",
@@ -276,7 +276,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Men/Sandals & Slides",
-    "image": "/f/w/fw-tan-leather-flip-flops_hero-photo.jpg"
+    "image": "/f/w/fw-tan-leather-flip-flops_hero-photo.png"
   },
   {
     "sku": "fw-nude-pointed-stiletto-pumps",
@@ -286,7 +286,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Women/Heels",
-    "image": "/f/w/fw-nude-pointed-stiletto-pumps_hero-photo.jpg",
+    "image": "/f/w/fw-nude-pointed-stiletto-pumps_hero-photo.png",
     "sizes": [
       "4",
       "5",
@@ -303,7 +303,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Women/Heels",
-    "image": "/f/w/fw-black-suede-block-heel-pumps_hero-photo.jpg",
+    "image": "/f/w/fw-black-suede-block-heel-pumps_hero-photo.png",
     "sizes": [
       "4",
       "5",
@@ -320,7 +320,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Heels",
-    "image": "/f/w/fw-red-satin-slingback-heels_hero-photo.jpg"
+    "image": "/f/w/fw-red-satin-slingback-heels_hero-photo.png"
   },
   {
     "sku": "fw-gold-strappy-evening-sandals",
@@ -330,7 +330,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Heels",
-    "image": "/f/w/fw-gold-strappy-evening-sandals_hero-photo.jpg"
+    "image": "/f/w/fw-gold-strappy-evening-sandals_hero-photo.png"
   },
   {
     "sku": "fw-tan-cork-wedge-sandals",
@@ -340,7 +340,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Heels",
-    "image": "/f/w/fw-tan-cork-wedge-sandals_hero-photo.jpg"
+    "image": "/f/w/fw-tan-cork-wedge-sandals_hero-photo.png"
   },
   {
     "sku": "fw-black-leather-mules",
@@ -350,7 +350,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Heels",
-    "image": "/f/w/fw-black-leather-mules_hero-photo.jpg"
+    "image": "/f/w/fw-black-leather-mules_hero-photo.png"
   },
   {
     "sku": "fw-black-ballet-flats",
@@ -360,7 +360,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Women/Flats",
-    "image": "/f/w/fw-black-ballet-flats_hero-photo.jpg",
+    "image": "/f/w/fw-black-ballet-flats_hero-photo.png",
     "sizes": [
       "4",
       "5",
@@ -377,7 +377,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Flats",
-    "image": "/f/w/fw-blush-pointed-flats_hero-photo.jpg"
+    "image": "/f/w/fw-blush-pointed-flats_hero-photo.png"
   },
   {
     "sku": "fw-tan-woven-loafers",
@@ -387,7 +387,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Flats",
-    "image": "/f/w/fw-tan-woven-loafers_hero-photo.jpg"
+    "image": "/f/w/fw-tan-woven-loafers_hero-photo.png"
   },
   {
     "sku": "fw-natural-jute-espadrilles",
@@ -397,7 +397,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Flats",
-    "image": "/f/w/fw-natural-jute-espadrilles_hero-photo.jpg"
+    "image": "/f/w/fw-natural-jute-espadrilles_hero-photo.png"
   },
   {
     "sku": "fw-silver-embellished-juttis",
@@ -407,7 +407,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Flats",
-    "image": "/f/w/fw-silver-embellished-juttis_hero-photo.jpg"
+    "image": "/f/w/fw-silver-embellished-juttis_hero-photo.png"
   },
   {
     "sku": "fw-navy-striped-boat-shoes",
@@ -417,7 +417,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Flats",
-    "image": "/f/w/fw-navy-striped-boat-shoes_hero-photo.jpg"
+    "image": "/f/w/fw-navy-striped-boat-shoes_hero-photo.png"
   },
   {
     "sku": "fw-white-platform-sneakers",
@@ -427,7 +427,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Women/Sneakers",
-    "image": "/f/w/fw-white-platform-sneakers_hero-photo.jpg",
+    "image": "/f/w/fw-white-platform-sneakers_hero-photo.png",
     "sizes": [
       "4",
       "5",
@@ -444,7 +444,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Women/Sneakers",
-    "image": "/f/w/fw-blush-knit-trainers_hero-photo.jpg",
+    "image": "/f/w/fw-blush-knit-trainers_hero-photo.png",
     "sizes": [
       "4",
       "5",
@@ -461,7 +461,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Sneakers",
-    "image": "/f/w/fw-cream-canvas-slip-ons_hero-photo.jpg"
+    "image": "/f/w/fw-cream-canvas-slip-ons_hero-photo.png"
   },
   {
     "sku": "fw-lilac-retro-runners",
@@ -471,7 +471,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Sneakers",
-    "image": "/f/w/fw-lilac-retro-runners_hero-photo.jpg"
+    "image": "/f/w/fw-lilac-retro-runners_hero-photo.png"
   },
   {
     "sku": "fw-black-sock-knit-sneakers",
@@ -481,7 +481,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Sneakers",
-    "image": "/f/w/fw-black-sock-knit-sneakers_hero-photo.jpg"
+    "image": "/f/w/fw-black-sock-knit-sneakers_hero-photo.png"
   },
   {
     "sku": "fw-metallic-silver-low-tops",
@@ -491,7 +491,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Sneakers",
-    "image": "/f/w/fw-metallic-silver-low-tops_hero-photo.jpg"
+    "image": "/f/w/fw-metallic-silver-low-tops_hero-photo.png"
   },
   {
     "sku": "fw-black-leather-ankle-boots",
@@ -501,7 +501,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Women/Boots",
-    "image": "/f/w/fw-black-leather-ankle-boots_hero-photo.jpg",
+    "image": "/f/w/fw-black-leather-ankle-boots_hero-photo.png",
     "sizes": [
       "4",
       "5",
@@ -518,7 +518,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Women/Boots",
-    "image": "/f/w/fw-cognac-knee-high-riding-boots_hero-photo.jpg",
+    "image": "/f/w/fw-cognac-knee-high-riding-boots_hero-photo.png",
     "sizes": [
       "4",
       "5",
@@ -535,7 +535,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Boots",
-    "image": "/f/w/fw-taupe-suede-heeled-booties_hero-photo.jpg"
+    "image": "/f/w/fw-taupe-suede-heeled-booties_hero-photo.png"
   },
   {
     "sku": "fw-black-lug-sole-chelsea-boots",
@@ -545,7 +545,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Boots",
-    "image": "/f/w/fw-black-lug-sole-chelsea-boots_hero-photo.jpg"
+    "image": "/f/w/fw-black-lug-sole-chelsea-boots_hero-photo.png"
   },
   {
     "sku": "fw-cream-shearling-lined-boots",
@@ -555,7 +555,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Boots",
-    "image": "/f/w/fw-cream-shearling-lined-boots_hero-photo.jpg"
+    "image": "/f/w/fw-cream-shearling-lined-boots_hero-photo.png"
   },
   {
     "sku": "fw-white-western-ankle-boots",
@@ -565,7 +565,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Boots",
-    "image": "/f/w/fw-white-western-ankle-boots_hero-photo.jpg"
+    "image": "/f/w/fw-white-western-ankle-boots_hero-photo.png"
   },
   {
     "sku": "fw-tan-leather-slide-sandals",
@@ -575,7 +575,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Women/Sandals",
-    "image": "/f/w/fw-tan-leather-slide-sandals_hero-photo.jpg",
+    "image": "/f/w/fw-tan-leather-slide-sandals_hero-photo.png",
     "sizes": [
       "4",
       "5",
@@ -592,7 +592,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Sandals",
-    "image": "/f/w/fw-gold-toe-ring-sandals_hero-photo.jpg"
+    "image": "/f/w/fw-gold-toe-ring-sandals_hero-photo.png"
   },
   {
     "sku": "fw-black-gladiator-sandals",
@@ -602,7 +602,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Sandals",
-    "image": "/f/w/fw-black-gladiator-sandals_hero-photo.jpg"
+    "image": "/f/w/fw-black-gladiator-sandals_hero-photo.png"
   },
   {
     "sku": "fw-white-chunky-sport-sandals",
@@ -612,7 +612,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Sandals",
-    "image": "/f/w/fw-white-chunky-sport-sandals_hero-photo.jpg"
+    "image": "/f/w/fw-white-chunky-sport-sandals_hero-photo.png"
   },
   {
     "sku": "fw-woven-raffia-slides",
@@ -622,7 +622,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Sandals",
-    "image": "/f/w/fw-woven-raffia-slides_hero-photo.jpg"
+    "image": "/f/w/fw-woven-raffia-slides_hero-photo.png"
   },
   {
     "sku": "fw-rose-kolhapuri-chappals",
@@ -632,7 +632,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Women/Sandals",
-    "image": "/f/w/fw-rose-kolhapuri-chappals_hero-photo.jpg"
+    "image": "/f/w/fw-rose-kolhapuri-chappals_hero-photo.png"
   },
   {
     "sku": "fw-kids-light-up-sneakers",
@@ -642,7 +642,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Kids/Sneakers",
-    "image": "/f/w/fw-kids-light-up-sneakers_hero-photo.jpg",
+    "image": "/f/w/fw-kids-light-up-sneakers_hero-photo.png",
     "sizes": [
       "11K",
       "12K",
@@ -659,7 +659,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Kids/Sneakers",
-    "image": "/f/w/fw-kids-rainbow-canvas-high-tops_hero-photo.jpg",
+    "image": "/f/w/fw-kids-rainbow-canvas-high-tops_hero-photo.png",
     "sizes": [
       "11K",
       "12K",
@@ -676,7 +676,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Kids/Sneakers",
-    "image": "/f/w/fw-kids-navy-velcro-trainers_hero-photo.jpg"
+    "image": "/f/w/fw-kids-navy-velcro-trainers_hero-photo.png"
   },
   {
     "sku": "fw-kids-pink-glitter-sneakers",
@@ -686,7 +686,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Kids/Sneakers",
-    "image": "/f/w/fw-kids-pink-glitter-sneakers_hero-photo.jpg"
+    "image": "/f/w/fw-kids-pink-glitter-sneakers_hero-photo.png"
   },
   {
     "sku": "fw-kids-dino-slip-on-sneakers",
@@ -696,7 +696,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Kids/Sneakers",
-    "image": "/f/w/fw-kids-dino-slip-on-sneakers_hero-photo.jpg"
+    "image": "/f/w/fw-kids-dino-slip-on-sneakers_hero-photo.png"
   },
   {
     "sku": "fw-kids-black-school-shoes",
@@ -706,7 +706,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Kids/School Shoes",
-    "image": "/f/w/fw-kids-black-school-shoes_hero-photo.jpg",
+    "image": "/f/w/fw-kids-black-school-shoes_hero-photo.png",
     "sizes": [
       "11K",
       "12K",
@@ -723,7 +723,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Kids/School Shoes",
-    "image": "/f/w/fw-kids-mary-jane-school-shoes_hero-photo.jpg"
+    "image": "/f/w/fw-kids-mary-jane-school-shoes_hero-photo.png"
   },
   {
     "sku": "fw-kids-lace-up-brogues",
@@ -733,7 +733,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Kids/School Shoes",
-    "image": "/f/w/fw-kids-lace-up-brogues_hero-photo.jpg"
+    "image": "/f/w/fw-kids-lace-up-brogues_hero-photo.png"
   },
   {
     "sku": "fw-kids-white-pt-shoes",
@@ -743,7 +743,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Kids/School Shoes",
-    "image": "/f/w/fw-kids-white-pt-shoes_hero-photo.jpg"
+    "image": "/f/w/fw-kids-white-pt-shoes_hero-photo.png"
   },
   {
     "sku": "fw-kids-brown-t-bar-shoes",
@@ -753,7 +753,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Kids/School Shoes",
-    "image": "/f/w/fw-kids-brown-t-bar-shoes_hero-photo.jpg"
+    "image": "/f/w/fw-kids-brown-t-bar-shoes_hero-photo.png"
   },
   {
     "sku": "fw-kids-yellow-rain-boots",
@@ -763,7 +763,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Kids/Sandals & Boots",
-    "image": "/f/w/fw-kids-yellow-rain-boots_hero-photo.jpg",
+    "image": "/f/w/fw-kids-yellow-rain-boots_hero-photo.png",
     "sizes": [
       "11K",
       "12K",
@@ -780,7 +780,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Kids/Sandals & Boots",
-    "image": "/f/w/fw-kids-blue-sport-sandals_hero-photo.jpg"
+    "image": "/f/w/fw-kids-blue-sport-sandals_hero-photo.png"
   },
   {
     "sku": "fw-kids-pink-jelly-sandals",
@@ -790,7 +790,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Kids/Sandals & Boots",
-    "image": "/f/w/fw-kids-pink-jelly-sandals_hero-photo.jpg"
+    "image": "/f/w/fw-kids-pink-jelly-sandals_hero-photo.png"
   },
   {
     "sku": "fw-kids-fleece-lined-snow-boots",
@@ -800,7 +800,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Kids/Sandals & Boots",
-    "image": "/f/w/fw-kids-fleece-lined-snow-boots_hero-photo.jpg"
+    "image": "/f/w/fw-kids-fleece-lined-snow-boots_hero-photo.png"
   },
   {
     "sku": "fw-baby-soft-leather-booties",
@@ -810,7 +810,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Kids/Sandals & Boots",
-    "image": "/f/w/fw-baby-soft-leather-booties_hero-photo.jpg"
+    "image": "/f/w/fw-baby-soft-leather-booties_hero-photo.png"
   },
   {
     "sku": "fw-cloudstride-road-running-shoes",
@@ -820,7 +820,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Sports/Running",
-    "image": "/f/w/fw-cloudstride-road-running-shoes_hero-photo.jpg",
+    "image": "/f/w/fw-cloudstride-road-running-shoes_hero-photo.png",
     "sizes": [
       "6",
       "7",
@@ -837,7 +837,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Sports/Running",
-    "image": "/f/w/fw-tempo-lightweight-racers_hero-photo.jpg",
+    "image": "/f/w/fw-tempo-lightweight-racers_hero-photo.png",
     "sizes": [
       "6",
       "7",
@@ -854,7 +854,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Sports/Running",
-    "image": "/f/w/fw-daily-cushion-trainers_hero-photo.jpg"
+    "image": "/f/w/fw-daily-cushion-trainers_hero-photo.png"
   },
   {
     "sku": "fw-trail-grip-running-shoes",
@@ -864,7 +864,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Sports/Running",
-    "image": "/f/w/fw-trail-grip-running-shoes_hero-photo.jpg"
+    "image": "/f/w/fw-trail-grip-running-shoes_hero-photo.png"
   },
   {
     "sku": "fw-reflective-night-runners",
@@ -874,7 +874,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Sports/Running",
-    "image": "/f/w/fw-reflective-night-runners_hero-photo.jpg"
+    "image": "/f/w/fw-reflective-night-runners_hero-photo.png"
   },
   {
     "sku": "fw-cross-training-shoes",
@@ -884,7 +884,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Sports/Training & Court",
-    "image": "/f/w/fw-cross-training-shoes_hero-photo.jpg",
+    "image": "/f/w/fw-cross-training-shoes_hero-photo.png",
     "sizes": [
       "6",
       "7",
@@ -901,7 +901,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Sports/Training & Court",
-    "image": "/f/w/fw-white-tennis-court-shoes_hero-photo.jpg"
+    "image": "/f/w/fw-white-tennis-court-shoes_hero-photo.png"
   },
   {
     "sku": "fw-indoor-court-badminton-shoes",
@@ -911,7 +911,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Sports/Training & Court",
-    "image": "/f/w/fw-indoor-court-badminton-shoes_hero-photo.jpg"
+    "image": "/f/w/fw-indoor-court-badminton-shoes_hero-photo.png"
   },
   {
     "sku": "fw-mid-top-basketball-shoes",
@@ -921,7 +921,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Sports/Training & Court",
-    "image": "/f/w/fw-mid-top-basketball-shoes_hero-photo.jpg"
+    "image": "/f/w/fw-mid-top-basketball-shoes_hero-photo.png"
   },
   {
     "sku": "fw-studded-football-boots",
@@ -931,7 +931,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Sports/Training & Court",
-    "image": "/f/w/fw-studded-football-boots_hero-photo.jpg"
+    "image": "/f/w/fw-studded-football-boots_hero-photo.png"
   },
   {
     "sku": "fw-waterproof-hiking-boots",
@@ -941,7 +941,7 @@
     "type": "configurable",
     "department": "Footwear",
     "category": "Sports/Hiking & Outdoor",
-    "image": "/f/w/fw-waterproof-hiking-boots_hero-photo.jpg",
+    "image": "/f/w/fw-waterproof-hiking-boots_hero-photo.png",
     "sizes": [
       "6",
       "7",
@@ -958,7 +958,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Sports/Hiking & Outdoor",
-    "image": "/f/w/fw-low-hiking-shoes_hero-photo.jpg"
+    "image": "/f/w/fw-low-hiking-shoes_hero-photo.png"
   },
   {
     "sku": "fw-water-shoes",
@@ -968,7 +968,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Sports/Hiking & Outdoor",
-    "image": "/f/w/fw-water-shoes_hero-photo.jpg"
+    "image": "/f/w/fw-water-shoes_hero-photo.png"
   },
   {
     "sku": "fw-insulated-winter-hikers",
@@ -978,7 +978,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Sports/Hiking & Outdoor",
-    "image": "/f/w/fw-insulated-winter-hikers_hero-photo.jpg"
+    "image": "/f/w/fw-insulated-winter-hikers_hero-photo.png"
   },
   {
     "sku": "fw-outdoor-recovery-clogs",
@@ -988,7 +988,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Sports/Hiking & Outdoor",
-    "image": "/f/w/fw-outdoor-recovery-clogs_hero-photo.jpg"
+    "image": "/f/w/fw-outdoor-recovery-clogs_hero-photo.png"
   },
   {
     "sku": "fw-cushioned-running-socks-pack",
@@ -998,7 +998,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Accessories/Socks",
-    "image": "/f/w/fw-cushioned-running-socks-pack_hero-photo.jpg"
+    "image": "/f/w/fw-cushioned-running-socks-pack_hero-photo.png"
   },
   {
     "sku": "fw-merino-hiking-socks",
@@ -1008,7 +1008,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Accessories/Socks",
-    "image": "/f/w/fw-merino-hiking-socks_hero-photo.jpg"
+    "image": "/f/w/fw-merino-hiking-socks_hero-photo.png"
   },
   {
     "sku": "fw-no-show-liner-socks-pack",
@@ -1018,7 +1018,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Accessories/Socks",
-    "image": "/f/w/fw-no-show-liner-socks-pack_hero-photo.jpg"
+    "image": "/f/w/fw-no-show-liner-socks-pack_hero-photo.png"
   },
   {
     "sku": "fw-ribbed-dress-socks-pack",
@@ -1028,7 +1028,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Accessories/Socks",
-    "image": "/f/w/fw-ribbed-dress-socks-pack_hero-photo.jpg"
+    "image": "/f/w/fw-ribbed-dress-socks-pack_hero-photo.png"
   },
   {
     "sku": "fw-kids-animal-socks-pack",
@@ -1038,7 +1038,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Accessories/Socks",
-    "image": "/f/w/fw-kids-animal-socks-pack_hero-photo.jpg"
+    "image": "/f/w/fw-kids-animal-socks-pack_hero-photo.png"
   },
   {
     "sku": "fw-leather-shoe-care-kit",
@@ -1048,7 +1048,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Accessories/Shoe Care",
-    "image": "/f/w/fw-leather-shoe-care-kit_hero-photo.jpg"
+    "image": "/f/w/fw-leather-shoe-care-kit_hero-photo.png"
   },
   {
     "sku": "fw-suede-cleaning-brush-set",
@@ -1058,7 +1058,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Accessories/Shoe Care",
-    "image": "/f/w/fw-suede-cleaning-brush-set_hero-photo.jpg"
+    "image": "/f/w/fw-suede-cleaning-brush-set_hero-photo.png"
   },
   {
     "sku": "fw-sneaker-cleaning-kit",
@@ -1068,7 +1068,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Accessories/Shoe Care",
-    "image": "/f/w/fw-sneaker-cleaning-kit_hero-photo.jpg"
+    "image": "/f/w/fw-sneaker-cleaning-kit_hero-photo.png"
   },
   {
     "sku": "fw-cedar-shoe-trees",
@@ -1078,7 +1078,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Accessories/Shoe Care",
-    "image": "/f/w/fw-cedar-shoe-trees_hero-photo.jpg"
+    "image": "/f/w/fw-cedar-shoe-trees_hero-photo.png"
   },
   {
     "sku": "fw-waterproofing-protector-spray",
@@ -1088,7 +1088,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Accessories/Shoe Care",
-    "image": "/f/w/fw-waterproofing-protector-spray_hero-photo.jpg"
+    "image": "/f/w/fw-waterproofing-protector-spray_hero-photo.png"
   },
   {
     "sku": "fw-memory-foam-insoles",
@@ -1098,7 +1098,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Accessories/Insoles & Laces",
-    "image": "/f/w/fw-memory-foam-insoles_hero-photo.jpg"
+    "image": "/f/w/fw-memory-foam-insoles_hero-photo.png"
   },
   {
     "sku": "fw-arch-support-insoles",
@@ -1108,7 +1108,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Accessories/Insoles & Laces",
-    "image": "/f/w/fw-arch-support-insoles_hero-photo.jpg"
+    "image": "/f/w/fw-arch-support-insoles_hero-photo.png"
   },
   {
     "sku": "fw-waxed-cotton-laces-set",
@@ -1118,7 +1118,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Accessories/Insoles & Laces",
-    "image": "/f/w/fw-waxed-cotton-laces-set_hero-photo.jpg"
+    "image": "/f/w/fw-waxed-cotton-laces-set_hero-photo.png"
   },
   {
     "sku": "fw-flat-sneaker-laces-pack",
@@ -1128,7 +1128,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Accessories/Insoles & Laces",
-    "image": "/f/w/fw-flat-sneaker-laces-pack_hero-photo.jpg"
+    "image": "/f/w/fw-flat-sneaker-laces-pack_hero-photo.png"
   },
   {
     "sku": "fw-leather-shoe-horn",
@@ -1138,7 +1138,7 @@
     "type": "simple",
     "department": "Footwear",
     "category": "Accessories/Insoles & Laces",
-    "image": "/f/w/fw-leather-shoe-horn_hero-photo.jpg"
+    "image": "/f/w/fw-leather-shoe-horn_hero-photo.png"
   },
   {
     "sku": "fw-bundle-men",
@@ -1146,7 +1146,7 @@
     "type": "bundle",
     "department": "Footwear",
     "category": "Men",
-    "image": "/f/w/fw-grey-knit-slip-on-sneakers_hero-photo.jpg",
+    "image": "/f/w/fw-grey-knit-slip-on-sneakers_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1155,7 +1155,7 @@
     "type": "grouped",
     "department": "Footwear",
     "category": "Men",
-    "image": "/f/w/fw-grey-knit-slip-on-sneakers_hero-photo.jpg",
+    "image": "/f/w/fw-grey-knit-slip-on-sneakers_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1164,7 +1164,7 @@
     "type": "bundle",
     "department": "Footwear",
     "category": "Women",
-    "image": "/f/w/fw-red-satin-slingback-heels_hero-photo.jpg",
+    "image": "/f/w/fw-red-satin-slingback-heels_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1173,7 +1173,7 @@
     "type": "grouped",
     "department": "Footwear",
     "category": "Women",
-    "image": "/f/w/fw-red-satin-slingback-heels_hero-photo.jpg",
+    "image": "/f/w/fw-red-satin-slingback-heels_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1182,7 +1182,7 @@
     "type": "bundle",
     "department": "Footwear",
     "category": "Kids",
-    "image": "/f/w/fw-kids-navy-velcro-trainers_hero-photo.jpg",
+    "image": "/f/w/fw-kids-navy-velcro-trainers_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1191,7 +1191,7 @@
     "type": "grouped",
     "department": "Footwear",
     "category": "Kids",
-    "image": "/f/w/fw-kids-navy-velcro-trainers_hero-photo.jpg",
+    "image": "/f/w/fw-kids-navy-velcro-trainers_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1200,7 +1200,7 @@
     "type": "bundle",
     "department": "Footwear",
     "category": "Sports",
-    "image": "/f/w/fw-daily-cushion-trainers_hero-photo.jpg",
+    "image": "/f/w/fw-daily-cushion-trainers_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1209,7 +1209,7 @@
     "type": "grouped",
     "department": "Footwear",
     "category": "Sports",
-    "image": "/f/w/fw-daily-cushion-trainers_hero-photo.jpg",
+    "image": "/f/w/fw-daily-cushion-trainers_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1218,7 +1218,7 @@
     "type": "bundle",
     "department": "Footwear",
     "category": "Accessories",
-    "image": "/f/w/fw-cushioned-running-socks-pack_hero-photo.jpg",
+    "image": "/f/w/fw-cushioned-running-socks-pack_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1227,7 +1227,7 @@
     "type": "grouped",
     "department": "Footwear",
     "category": "Accessories",
-    "image": "/f/w/fw-cushioned-running-socks-pack_hero-photo.jpg",
+    "image": "/f/w/fw-cushioned-running-socks-pack_hero-photo.png",
     "price": 0.0
   }
 ]

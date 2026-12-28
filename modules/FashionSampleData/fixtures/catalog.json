@@ -7,7 +7,7 @@
     "type": "configurable",
     "department": "Fashion",
     "category": "Men/Tops",
-    "image": "/f/s/fs-oxford-button-down-shirt_hero.jpg",
+    "image": "/f/s/fs-oxford-button-down-shirt_hero.png",
     "sizes": [
       "S",
       "M",
@@ -22,7 +22,7 @@
     "type": "configurable",
     "department": "Fashion",
     "category": "Men/Tops",
-    "image": "/f/s/fs-everyday-crewneck-t-shirt_hero.jpg",
+    "image": "/f/s/fs-everyday-crewneck-t-shirt_hero.png",
     "sizes": [
       "S",
       "M",
@@ -37,7 +37,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Men/Bottoms",
-    "image": "/f/s/fs-indigo-straight-jeans_hero.jpg"
+    "image": "/f/s/fs-indigo-straight-jeans_hero.png"
   },
   {
     "sku": "fs-sand-chino-trousers",
@@ -47,7 +47,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Men/Bottoms",
-    "image": "/f/s/fs-sand-chino-trousers_hero.jpg"
+    "image": "/f/s/fs-sand-chino-trousers_hero.png"
   },
   {
     "sku": "fs-olive-utility-overshirt",
@@ -57,7 +57,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Men/Hoodies & Jackets",
-    "image": "/f/s/fs-olive-utility-overshirt_hero.jpg"
+    "image": "/f/s/fs-olive-utility-overshirt_hero.png"
   },
   {
     "sku": "fs-navy-zip-hoodie",
@@ -67,7 +67,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Men/Hoodies & Jackets",
-    "image": "/f/s/fs-navy-zip-hoodie_hero.jpg"
+    "image": "/f/s/fs-navy-zip-hoodie_hero.png"
   },
   {
     "sku": "fs-charcoal-knit-sweater",
@@ -77,7 +77,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Men/Tops",
-    "image": "/f/s/fs-charcoal-knit-sweater_hero.jpg"
+    "image": "/f/s/fs-charcoal-knit-sweater_hero.png"
   },
   {
     "sku": "fs-black-track-joggers",
@@ -87,7 +87,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Men/Bottoms",
-    "image": "/f/s/fs-black-track-joggers_hero.jpg"
+    "image": "/f/s/fs-black-track-joggers_hero.png"
   },
   {
     "sku": "fs-tan-canvas-belt",
@@ -97,7 +97,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Men/Accessories",
-    "image": "/f/s/fs-tan-canvas-belt_hero.jpg"
+    "image": "/f/s/fs-tan-canvas-belt_hero.png"
   },
   {
     "sku": "fs-striped-cotton-socks-pack",
@@ -107,7 +107,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Men/Accessories",
-    "image": "/f/s/fs-striped-cotton-socks-pack_hero.jpg"
+    "image": "/f/s/fs-striped-cotton-socks-pack_hero.png"
   },
   {
     "sku": "fs-relaxed-linen-shirt",
@@ -117,7 +117,7 @@
     "type": "configurable",
     "department": "Fashion",
     "category": "Women/Tops",
-    "image": "/f/s/fs-relaxed-linen-shirt_hero.jpg",
+    "image": "/f/s/fs-relaxed-linen-shirt_hero.png",
     "sizes": [
       "S",
       "M",
@@ -132,7 +132,7 @@
     "type": "configurable",
     "department": "Fashion",
     "category": "Women/Tops",
-    "image": "/f/s/fs-ribbed-cotton-top_hero.jpg",
+    "image": "/f/s/fs-ribbed-cotton-top_hero.png",
     "sizes": [
       "S",
       "M",
@@ -147,7 +147,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Women/Bottoms",
-    "image": "/f/s/fs-midnight-wide-leg-trousers_hero.jpg"
+    "image": "/f/s/fs-midnight-wide-leg-trousers_hero.png"
   },
   {
     "sku": "fs-blue-denim-midi-skirt",
@@ -157,7 +157,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Women/Dresses & Skirts",
-    "image": "/f/s/fs-blue-denim-midi-skirt_hero.jpg"
+    "image": "/f/s/fs-blue-denim-midi-skirt_hero.png"
   },
   {
     "sku": "fs-terracotta-wrap-dress",
@@ -167,7 +167,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Women/Dresses & Skirts",
-    "image": "/f/s/fs-terracotta-wrap-dress_hero.jpg"
+    "image": "/f/s/fs-terracotta-wrap-dress_hero.png"
   },
   {
     "sku": "fs-oatmeal-knit-cardigan",
@@ -177,7 +177,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Women/Hoodies & Jackets",
-    "image": "/f/s/fs-oatmeal-knit-cardigan_hero.jpg"
+    "image": "/f/s/fs-oatmeal-knit-cardigan_hero.png"
   },
   {
     "sku": "fs-stone-tailored-blazer",
@@ -187,7 +187,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Women/Hoodies & Jackets",
-    "image": "/f/s/fs-stone-tailored-blazer_hero.jpg"
+    "image": "/f/s/fs-stone-tailored-blazer_hero.png"
   },
   {
     "sku": "fs-black-everyday-leggings",
@@ -197,7 +197,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Women/Bottoms",
-    "image": "/f/s/fs-black-everyday-leggings_hero.jpg"
+    "image": "/f/s/fs-black-everyday-leggings_hero.png"
   },
   {
     "sku": "fs-floral-lightweight-scarf",
@@ -207,7 +207,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Women/Accessories",
-    "image": "/f/s/fs-floral-lightweight-scarf_hero.jpg"
+    "image": "/f/s/fs-floral-lightweight-scarf_hero.png"
   },
   {
     "sku": "fs-soft-cotton-ankle-socks",
@@ -217,7 +217,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Women/Accessories",
-    "image": "/f/s/fs-soft-cotton-ankle-socks_hero.jpg"
+    "image": "/f/s/fs-soft-cotton-ankle-socks_hero.png"
   },
   {
     "sku": "fs-kids-rainbow-stripe-tee",
@@ -227,7 +227,7 @@
     "type": "configurable",
     "department": "Fashion",
     "category": "Kids/Tops & Outerwear",
-    "image": "/f/s/fs-kids-rainbow-stripe-tee_hero.jpg",
+    "image": "/f/s/fs-kids-rainbow-stripe-tee_hero.png",
     "sizes": [
       "S",
       "M",
@@ -242,7 +242,7 @@
     "type": "configurable",
     "department": "Fashion",
     "category": "Kids/Tops & Outerwear",
-    "image": "/f/s/fs-kids-navy-zip-hoodie_hero.jpg",
+    "image": "/f/s/fs-kids-navy-zip-hoodie_hero.png",
     "sizes": [
       "S",
       "M",
@@ -257,7 +257,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Kids/Bottoms",
-    "image": "/f/s/fs-kids-olive-cargo-shorts_hero.jpg"
+    "image": "/f/s/fs-kids-olive-cargo-shorts_hero.png"
   },
   {
     "sku": "fs-kids-blue-denim-overalls",
@@ -267,7 +267,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Kids/Bottoms",
-    "image": "/f/s/fs-kids-blue-denim-overalls_hero.jpg"
+    "image": "/f/s/fs-kids-blue-denim-overalls_hero.png"
   },
   {
     "sku": "fs-kids-yellow-rain-jacket",
@@ -277,7 +277,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Kids/Tops & Outerwear",
-    "image": "/f/s/fs-kids-yellow-rain-jacket_hero.jpg"
+    "image": "/f/s/fs-kids-yellow-rain-jacket_hero.png"
   },
   {
     "sku": "fs-kids-sage-cotton-pajamas",
@@ -287,7 +287,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Kids/Dresses & Sleepwear",
-    "image": "/f/s/fs-kids-sage-cotton-pajamas_hero.jpg"
+    "image": "/f/s/fs-kids-sage-cotton-pajamas_hero.png"
   },
   {
     "sku": "fs-kids-coral-summer-dress",
@@ -297,7 +297,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Kids/Dresses & Sleepwear",
-    "image": "/f/s/fs-kids-coral-summer-dress_hero.jpg"
+    "image": "/f/s/fs-kids-coral-summer-dress_hero.png"
   },
   {
     "sku": "fs-kids-grey-sweatpants",
@@ -307,7 +307,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Kids/Bottoms",
-    "image": "/f/s/fs-kids-grey-sweatpants_hero.jpg"
+    "image": "/f/s/fs-kids-grey-sweatpants_hero.png"
   },
   {
     "sku": "fs-kids-colourblock-beanie",
@@ -317,7 +317,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Kids/Accessories",
-    "image": "/f/s/fs-kids-colourblock-beanie_hero.jpg"
+    "image": "/f/s/fs-kids-colourblock-beanie_hero.png"
   },
   {
     "sku": "fs-kids-crew-socks-pack",
@@ -327,7 +327,7 @@
     "type": "simple",
     "department": "Fashion",
     "category": "Kids/Accessories",
-    "image": "/f/s/fs-kids-crew-socks-pack_hero.jpg"
+    "image": "/f/s/fs-kids-crew-socks-pack_hero.png"
   },
   {
     "sku": "fs-bundle-men",
@@ -335,7 +335,7 @@
     "type": "bundle",
     "department": "Fashion",
     "category": "Men",
-    "image": "/f/s/fs-indigo-straight-jeans_hero.jpg",
+    "image": "/f/s/fs-indigo-straight-jeans_hero.png",
     "price": 0.0
   },
   {
@@ -344,7 +344,7 @@
     "type": "grouped",
     "department": "Fashion",
     "category": "Men",
-    "image": "/f/s/fs-indigo-straight-jeans_hero.jpg",
+    "image": "/f/s/fs-indigo-straight-jeans_hero.png",
     "price": 0.0
   },
   {
@@ -353,7 +353,7 @@
     "type": "bundle",
     "department": "Fashion",
     "category": "Women",
-    "image": "/f/s/fs-midnight-wide-leg-trousers_hero.jpg",
+    "image": "/f/s/fs-midnight-wide-leg-trousers_hero.png",
     "price": 0.0
   },
   {
@@ -362,7 +362,7 @@
     "type": "grouped",
     "department": "Fashion",
     "category": "Women",
-    "image": "/f/s/fs-midnight-wide-leg-trousers_hero.jpg",
+    "image": "/f/s/fs-midnight-wide-leg-trousers_hero.png",
     "price": 0.0
   },
   {
@@ -371,7 +371,7 @@
     "type": "bundle",
     "department": "Fashion",
     "category": "Kids",
-    "image": "/f/s/fs-kids-olive-cargo-shorts_hero.jpg",
+    "image": "/f/s/fs-kids-olive-cargo-shorts_hero.png",
     "price": 0.0
   },
   {
@@ -380,7 +380,7 @@
     "type": "grouped",
     "department": "Fashion",
     "category": "Kids",
-    "image": "/f/s/fs-kids-olive-cargo-shorts_hero.jpg",
+    "image": "/f/s/fs-kids-olive-cargo-shorts_hero.png",
     "price": 0.0
   }
 ]

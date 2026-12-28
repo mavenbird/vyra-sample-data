@@ -7,7 +7,7 @@
     "type": "configurable",
     "department": "Groceries",
     "category": "Fresh/Fruits",
-    "image": "/g/r/gr-red-apples_hero-photo.jpg",
+    "image": "/g/r/gr-red-apples_hero-photo.png",
     "variants": [
       "500 g",
       "1 kg",
@@ -22,7 +22,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Fresh/Fruits",
-    "image": "/g/r/gr-bananas-bunch_hero-photo.jpg"
+    "image": "/g/r/gr-bananas-bunch_hero-photo.png"
   },
   {
     "sku": "gr-navel-oranges",
@@ -32,7 +32,7 @@
     "type": "configurable",
     "department": "Groceries",
     "category": "Fresh/Fruits",
-    "image": "/g/r/gr-navel-oranges_hero-photo.jpg",
+    "image": "/g/r/gr-navel-oranges_hero-photo.png",
     "variants": [
       "500 g",
       "1 kg",
@@ -47,7 +47,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Fresh/Fruits",
-    "image": "/g/r/gr-seedless-green-grapes_hero-photo.jpg"
+    "image": "/g/r/gr-seedless-green-grapes_hero-photo.png"
   },
   {
     "sku": "gr-alphonso-mangoes",
@@ -57,7 +57,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Fresh/Fruits",
-    "image": "/g/r/gr-alphonso-mangoes_hero-photo.jpg"
+    "image": "/g/r/gr-alphonso-mangoes_hero-photo.png"
   },
   {
     "sku": "gr-fresh-strawberries-punnet",
@@ -67,7 +67,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Fresh/Fruits",
-    "image": "/g/r/gr-fresh-strawberries-punnet_hero-photo.jpg"
+    "image": "/g/r/gr-fresh-strawberries-punnet_hero-photo.png"
   },
   {
     "sku": "gr-vine-tomatoes",
@@ -77,7 +77,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Fresh/Vegetables",
-    "image": "/g/r/gr-vine-tomatoes_hero-photo.jpg"
+    "image": "/g/r/gr-vine-tomatoes_hero-photo.png"
   },
   {
     "sku": "gr-red-onions",
@@ -87,7 +87,7 @@
     "type": "configurable",
     "department": "Groceries",
     "category": "Fresh/Vegetables",
-    "image": "/g/r/gr-red-onions_hero-photo.jpg",
+    "image": "/g/r/gr-red-onions_hero-photo.png",
     "variants": [
       "500 g",
       "1 kg",
@@ -102,7 +102,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Fresh/Vegetables",
-    "image": "/g/r/gr-baby-spinach_hero-photo.jpg"
+    "image": "/g/r/gr-baby-spinach_hero-photo.png"
   },
   {
     "sku": "gr-carrots-bunch",
@@ -112,7 +112,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Fresh/Vegetables",
-    "image": "/g/r/gr-carrots-bunch_hero-photo.jpg"
+    "image": "/g/r/gr-carrots-bunch_hero-photo.png"
   },
   {
     "sku": "gr-broccoli-crown",
@@ -122,7 +122,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Fresh/Vegetables",
-    "image": "/g/r/gr-broccoli-crown_hero-photo.jpg"
+    "image": "/g/r/gr-broccoli-crown_hero-photo.png"
   },
   {
     "sku": "gr-potatoes",
@@ -132,7 +132,7 @@
     "type": "configurable",
     "department": "Groceries",
     "category": "Fresh/Vegetables",
-    "image": "/g/r/gr-potatoes_hero-photo.jpg",
+    "image": "/g/r/gr-potatoes_hero-photo.png",
     "variants": [
       "500 g",
       "1 kg",
@@ -147,7 +147,7 @@
     "type": "configurable",
     "department": "Groceries",
     "category": "Dairy & Eggs/Milk & Yogurt",
-    "image": "/g/r/gr-whole-milk_hero-photo.jpg",
+    "image": "/g/r/gr-whole-milk_hero-photo.png",
     "variants": [
       "500 ml",
       "1 L",
@@ -162,7 +162,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Dairy & Eggs/Milk & Yogurt",
-    "image": "/g/r/gr-greek-yogurt_hero-photo.jpg"
+    "image": "/g/r/gr-greek-yogurt_hero-photo.png"
   },
   {
     "sku": "gr-salted-butter-block",
@@ -172,7 +172,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Dairy & Eggs/Milk & Yogurt",
-    "image": "/g/r/gr-salted-butter-block_hero-photo.jpg"
+    "image": "/g/r/gr-salted-butter-block_hero-photo.png"
   },
   {
     "sku": "gr-fresh-paneer",
@@ -182,7 +182,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Dairy & Eggs/Milk & Yogurt",
-    "image": "/g/r/gr-fresh-paneer_hero-photo.jpg"
+    "image": "/g/r/gr-fresh-paneer_hero-photo.png"
   },
   {
     "sku": "gr-free-range-eggs-dozen",
@@ -192,7 +192,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Dairy & Eggs/Milk & Yogurt",
-    "image": "/g/r/gr-free-range-eggs-dozen_hero-photo.jpg"
+    "image": "/g/r/gr-free-range-eggs-dozen_hero-photo.png"
   },
   {
     "sku": "gr-cheddar-cheese-block",
@@ -202,7 +202,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Dairy & Eggs/Milk & Yogurt",
-    "image": "/g/r/gr-cheddar-cheese-block_hero-photo.jpg"
+    "image": "/g/r/gr-cheddar-cheese-block_hero-photo.png"
   },
   {
     "sku": "gr-sourdough-loaf",
@@ -212,7 +212,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Bakery/Bread & Bakes",
-    "image": "/g/r/gr-sourdough-loaf_hero-photo.jpg"
+    "image": "/g/r/gr-sourdough-loaf_hero-photo.png"
   },
   {
     "sku": "gr-whole-wheat-sandwich-bread",
@@ -222,7 +222,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Bakery/Bread & Bakes",
-    "image": "/g/r/gr-whole-wheat-sandwich-bread_hero-photo.jpg"
+    "image": "/g/r/gr-whole-wheat-sandwich-bread_hero-photo.png"
   },
   {
     "sku": "gr-butter-croissants-pack",
@@ -232,7 +232,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Bakery/Bread & Bakes",
-    "image": "/g/r/gr-butter-croissants-pack_hero-photo.jpg"
+    "image": "/g/r/gr-butter-croissants-pack_hero-photo.png"
   },
   {
     "sku": "gr-multigrain-bagels",
@@ -242,7 +242,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Bakery/Bread & Bakes",
-    "image": "/g/r/gr-multigrain-bagels_hero-photo.jpg"
+    "image": "/g/r/gr-multigrain-bagels_hero-photo.png"
   },
   {
     "sku": "gr-chocolate-chip-muffins",
@@ -252,7 +252,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Bakery/Bread & Bakes",
-    "image": "/g/r/gr-chocolate-chip-muffins_hero-photo.jpg"
+    "image": "/g/r/gr-chocolate-chip-muffins_hero-photo.png"
   },
   {
     "sku": "gr-pita-bread-pack",
@@ -262,7 +262,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Bakery/Bread & Bakes",
-    "image": "/g/r/gr-pita-bread-pack_hero-photo.jpg"
+    "image": "/g/r/gr-pita-bread-pack_hero-photo.png"
   },
   {
     "sku": "gr-basmati-rice",
@@ -272,7 +272,7 @@
     "type": "configurable",
     "department": "Groceries",
     "category": "Pantry/Rice, Flour & Grains",
-    "image": "/g/r/gr-basmati-rice_hero-photo.jpg",
+    "image": "/g/r/gr-basmati-rice_hero-photo.png",
     "variants": [
       "500 g",
       "1 kg",
@@ -287,7 +287,7 @@
     "type": "configurable",
     "department": "Groceries",
     "category": "Pantry/Rice, Flour & Grains",
-    "image": "/g/r/gr-whole-wheat-atta_hero-photo.jpg",
+    "image": "/g/r/gr-whole-wheat-atta_hero-photo.png",
     "variants": [
       "500 g",
       "1 kg",
@@ -302,7 +302,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Rice, Flour & Grains",
-    "image": "/g/r/gr-rolled-oats_hero-photo.jpg"
+    "image": "/g/r/gr-rolled-oats_hero-photo.png"
   },
   {
     "sku": "gr-red-lentils",
@@ -312,7 +312,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Rice, Flour & Grains",
-    "image": "/g/r/gr-red-lentils_hero-photo.jpg"
+    "image": "/g/r/gr-red-lentils_hero-photo.png"
   },
   {
     "sku": "gr-chickpeas",
@@ -322,7 +322,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Rice, Flour & Grains",
-    "image": "/g/r/gr-chickpeas_hero-photo.jpg"
+    "image": "/g/r/gr-chickpeas_hero-photo.png"
   },
   {
     "sku": "gr-quinoa",
@@ -332,7 +332,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Rice, Flour & Grains",
-    "image": "/g/r/gr-quinoa_hero-photo.jpg"
+    "image": "/g/r/gr-quinoa_hero-photo.png"
   },
   {
     "sku": "gr-extra-virgin-olive-oil",
@@ -342,7 +342,7 @@
     "type": "configurable",
     "department": "Groceries",
     "category": "Pantry/Oils, Spices & Sauces",
-    "image": "/g/r/gr-extra-virgin-olive-oil_hero-photo.jpg",
+    "image": "/g/r/gr-extra-virgin-olive-oil_hero-photo.png",
     "variants": [
       "500 ml",
       "1 L",
@@ -357,7 +357,7 @@
     "type": "configurable",
     "department": "Groceries",
     "category": "Pantry/Oils, Spices & Sauces",
-    "image": "/g/r/gr-sunflower-cooking-oil_hero-photo.jpg",
+    "image": "/g/r/gr-sunflower-cooking-oil_hero-photo.png",
     "variants": [
       "500 ml",
       "1 L",
@@ -372,7 +372,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Oils, Spices & Sauces",
-    "image": "/g/r/gr-turmeric-powder_hero-photo.jpg"
+    "image": "/g/r/gr-turmeric-powder_hero-photo.png"
   },
   {
     "sku": "gr-garam-masala",
@@ -382,7 +382,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Oils, Spices & Sauces",
-    "image": "/g/r/gr-garam-masala_hero-photo.jpg"
+    "image": "/g/r/gr-garam-masala_hero-photo.png"
   },
   {
     "sku": "gr-tomato-ketchup",
@@ -392,7 +392,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Oils, Spices & Sauces",
-    "image": "/g/r/gr-tomato-ketchup_hero-photo.jpg"
+    "image": "/g/r/gr-tomato-ketchup_hero-photo.png"
   },
   {
     "sku": "gr-pasta-sauce",
@@ -402,7 +402,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Oils, Spices & Sauces",
-    "image": "/g/r/gr-pasta-sauce_hero-photo.jpg"
+    "image": "/g/r/gr-pasta-sauce_hero-photo.png"
   },
   {
     "sku": "gr-salted-potato-chips",
@@ -412,7 +412,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Snacks & Beverages/Snacks",
-    "image": "/g/r/gr-salted-potato-chips_hero-photo.jpg"
+    "image": "/g/r/gr-salted-potato-chips_hero-photo.png"
   },
   {
     "sku": "gr-roasted-mixed-nuts",
@@ -422,7 +422,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Snacks & Beverages/Snacks",
-    "image": "/g/r/gr-roasted-mixed-nuts_hero-photo.jpg"
+    "image": "/g/r/gr-roasted-mixed-nuts_hero-photo.png"
   },
   {
     "sku": "gr-digestive-biscuits",
@@ -432,7 +432,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Snacks & Beverages/Snacks",
-    "image": "/g/r/gr-digestive-biscuits_hero-photo.jpg"
+    "image": "/g/r/gr-digestive-biscuits_hero-photo.png"
   },
   {
     "sku": "gr-dark-chocolate-bar",
@@ -442,7 +442,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Snacks & Beverages/Snacks",
-    "image": "/g/r/gr-dark-chocolate-bar_hero-photo.jpg"
+    "image": "/g/r/gr-dark-chocolate-bar_hero-photo.png"
   },
   {
     "sku": "gr-popcorn-kernels",
@@ -452,7 +452,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Snacks & Beverages/Snacks",
-    "image": "/g/r/gr-popcorn-kernels_hero-photo.jpg"
+    "image": "/g/r/gr-popcorn-kernels_hero-photo.png"
   },
   {
     "sku": "gr-granola-bars-pack",
@@ -462,7 +462,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Snacks & Beverages/Snacks",
-    "image": "/g/r/gr-granola-bars-pack_hero-photo.jpg"
+    "image": "/g/r/gr-granola-bars-pack_hero-photo.png"
   },
   {
     "sku": "gr-assam-black-tea",
@@ -472,7 +472,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Snacks & Beverages/Beverages",
-    "image": "/g/r/gr-assam-black-tea_hero-photo.jpg"
+    "image": "/g/r/gr-assam-black-tea_hero-photo.png"
   },
   {
     "sku": "gr-ground-coffee",
@@ -482,7 +482,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Snacks & Beverages/Beverages",
-    "image": "/g/r/gr-ground-coffee_hero-photo.jpg"
+    "image": "/g/r/gr-ground-coffee_hero-photo.png"
   },
   {
     "sku": "gr-orange-juice",
@@ -492,7 +492,7 @@
     "type": "configurable",
     "department": "Groceries",
     "category": "Snacks & Beverages/Beverages",
-    "image": "/g/r/gr-orange-juice_hero-photo.jpg",
+    "image": "/g/r/gr-orange-juice_hero-photo.png",
     "variants": [
       "500 ml",
       "1 L",
@@ -507,7 +507,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Snacks & Beverages/Beverages",
-    "image": "/g/r/gr-sparkling-water_hero-photo.jpg"
+    "image": "/g/r/gr-sparkling-water_hero-photo.png"
   },
   {
     "sku": "gr-green-tea-bags",
@@ -517,7 +517,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Snacks & Beverages/Beverages",
-    "image": "/g/r/gr-green-tea-bags_hero-photo.jpg"
+    "image": "/g/r/gr-green-tea-bags_hero-photo.png"
   },
   {
     "sku": "gr-hot-chocolate-mix",
@@ -527,7 +527,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Snacks & Beverages/Beverages",
-    "image": "/g/r/gr-hot-chocolate-mix_hero-photo.jpg"
+    "image": "/g/r/gr-hot-chocolate-mix_hero-photo.png"
   },
   {
     "sku": "gr-chicken-breast-fillets",
@@ -537,7 +537,7 @@
     "type": "configurable",
     "department": "Groceries",
     "category": "Fresh/Meat & Seafood",
-    "image": "/g/r/gr-chicken-breast-fillets_hero-photo.jpg",
+    "image": "/g/r/gr-chicken-breast-fillets_hero-photo.png",
     "variants": [
       "500 g",
       "1 kg",
@@ -552,7 +552,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Fresh/Meat & Seafood",
-    "image": "/g/r/gr-lean-lamb-mince_hero-photo.jpg"
+    "image": "/g/r/gr-lean-lamb-mince_hero-photo.png"
   },
   {
     "sku": "gr-atlantic-salmon-fillets",
@@ -562,7 +562,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Fresh/Meat & Seafood",
-    "image": "/g/r/gr-atlantic-salmon-fillets_hero-photo.jpg"
+    "image": "/g/r/gr-atlantic-salmon-fillets_hero-photo.png"
   },
   {
     "sku": "gr-king-prawns",
@@ -572,7 +572,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Fresh/Meat & Seafood",
-    "image": "/g/r/gr-king-prawns_hero-photo.jpg"
+    "image": "/g/r/gr-king-prawns_hero-photo.png"
   },
   {
     "sku": "gr-beef-steak",
@@ -582,7 +582,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Fresh/Meat & Seafood",
-    "image": "/g/r/gr-beef-steak_hero-photo.jpg"
+    "image": "/g/r/gr-beef-steak_hero-photo.png"
   },
   {
     "sku": "gr-chicken-drumsticks",
@@ -592,7 +592,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Fresh/Meat & Seafood",
-    "image": "/g/r/gr-chicken-drumsticks_hero-photo.jpg"
+    "image": "/g/r/gr-chicken-drumsticks_hero-photo.png"
   },
   {
     "sku": "gr-frozen-green-peas",
@@ -602,7 +602,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Frozen/Frozen Foods",
-    "image": "/g/r/gr-frozen-green-peas_hero-photo.jpg"
+    "image": "/g/r/gr-frozen-green-peas_hero-photo.png"
   },
   {
     "sku": "gr-frozen-mixed-vegetables",
@@ -612,7 +612,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Frozen/Frozen Foods",
-    "image": "/g/r/gr-frozen-mixed-vegetables_hero-photo.jpg"
+    "image": "/g/r/gr-frozen-mixed-vegetables_hero-photo.png"
   },
   {
     "sku": "gr-margherita-pizza",
@@ -622,7 +622,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Frozen/Frozen Foods",
-    "image": "/g/r/gr-margherita-pizza_hero-photo.jpg"
+    "image": "/g/r/gr-margherita-pizza_hero-photo.png"
   },
   {
     "sku": "gr-french-fries",
@@ -632,7 +632,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Frozen/Frozen Foods",
-    "image": "/g/r/gr-french-fries_hero-photo.jpg"
+    "image": "/g/r/gr-french-fries_hero-photo.png"
   },
   {
     "sku": "gr-vanilla-ice-cream-tub",
@@ -642,7 +642,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Frozen/Frozen Foods",
-    "image": "/g/r/gr-vanilla-ice-cream-tub_hero-photo.jpg"
+    "image": "/g/r/gr-vanilla-ice-cream-tub_hero-photo.png"
   },
   {
     "sku": "gr-vegetable-samosas",
@@ -652,7 +652,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Frozen/Frozen Foods",
-    "image": "/g/r/gr-vegetable-samosas_hero-photo.jpg"
+    "image": "/g/r/gr-vegetable-samosas_hero-photo.png"
   },
   {
     "sku": "gr-corn-flakes",
@@ -662,7 +662,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Breakfast",
-    "image": "/g/r/gr-corn-flakes_hero-photo.jpg"
+    "image": "/g/r/gr-corn-flakes_hero-photo.png"
   },
   {
     "sku": "gr-muesli-fruit-nut",
@@ -672,7 +672,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Breakfast",
-    "image": "/g/r/gr-muesli-fruit-nut_hero-photo.jpg"
+    "image": "/g/r/gr-muesli-fruit-nut_hero-photo.png"
   },
   {
     "sku": "gr-peanut-butter",
@@ -682,7 +682,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Breakfast",
-    "image": "/g/r/gr-peanut-butter_hero-photo.jpg"
+    "image": "/g/r/gr-peanut-butter_hero-photo.png"
   },
   {
     "sku": "gr-strawberry-jam",
@@ -692,7 +692,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Breakfast",
-    "image": "/g/r/gr-strawberry-jam_hero-photo.jpg"
+    "image": "/g/r/gr-strawberry-jam_hero-photo.png"
   },
   {
     "sku": "gr-pancake-mix",
@@ -702,7 +702,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Breakfast",
-    "image": "/g/r/gr-pancake-mix_hero-photo.jpg"
+    "image": "/g/r/gr-pancake-mix_hero-photo.png"
   },
   {
     "sku": "gr-honey-squeeze-bottle",
@@ -712,7 +712,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Breakfast",
-    "image": "/g/r/gr-honey-squeeze-bottle_hero-photo.jpg"
+    "image": "/g/r/gr-honey-squeeze-bottle_hero-photo.png"
   },
   {
     "sku": "gr-penne-pasta",
@@ -722,7 +722,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Pasta & Noodles",
-    "image": "/g/r/gr-penne-pasta_hero-photo.jpg"
+    "image": "/g/r/gr-penne-pasta_hero-photo.png"
   },
   {
     "sku": "gr-spaghetti",
@@ -732,7 +732,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Pasta & Noodles",
-    "image": "/g/r/gr-spaghetti_hero-photo.jpg"
+    "image": "/g/r/gr-spaghetti_hero-photo.png"
   },
   {
     "sku": "gr-egg-noodles",
@@ -742,7 +742,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Pasta & Noodles",
-    "image": "/g/r/gr-egg-noodles_hero-photo.jpg"
+    "image": "/g/r/gr-egg-noodles_hero-photo.png"
   },
   {
     "sku": "gr-instant-noodles-pack",
@@ -752,7 +752,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Pasta & Noodles",
-    "image": "/g/r/gr-instant-noodles-pack_hero-photo.jpg"
+    "image": "/g/r/gr-instant-noodles-pack_hero-photo.png"
   },
   {
     "sku": "gr-rice-vermicelli",
@@ -762,7 +762,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Pasta & Noodles",
-    "image": "/g/r/gr-rice-vermicelli_hero-photo.jpg"
+    "image": "/g/r/gr-rice-vermicelli_hero-photo.png"
   },
   {
     "sku": "gr-lasagne-sheets",
@@ -772,7 +772,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Pasta & Noodles",
-    "image": "/g/r/gr-lasagne-sheets_hero-photo.jpg"
+    "image": "/g/r/gr-lasagne-sheets_hero-photo.png"
   },
   {
     "sku": "gr-chopped-tomatoes-can",
@@ -782,7 +782,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Canned & Jarred",
-    "image": "/g/r/gr-chopped-tomatoes-can_hero-photo.jpg"
+    "image": "/g/r/gr-chopped-tomatoes-can_hero-photo.png"
   },
   {
     "sku": "gr-chickpeas-can",
@@ -792,7 +792,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Canned & Jarred",
-    "image": "/g/r/gr-chickpeas-can_hero-photo.jpg"
+    "image": "/g/r/gr-chickpeas-can_hero-photo.png"
   },
   {
     "sku": "gr-sweetcorn-can",
@@ -802,7 +802,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Canned & Jarred",
-    "image": "/g/r/gr-sweetcorn-can_hero-photo.jpg"
+    "image": "/g/r/gr-sweetcorn-can_hero-photo.png"
   },
   {
     "sku": "gr-tuna-in-olive-oil",
@@ -812,7 +812,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Canned & Jarred",
-    "image": "/g/r/gr-tuna-in-olive-oil_hero-photo.jpg"
+    "image": "/g/r/gr-tuna-in-olive-oil_hero-photo.png"
   },
   {
     "sku": "gr-mixed-pickle-jar",
@@ -822,7 +822,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Canned & Jarred",
-    "image": "/g/r/gr-mixed-pickle-jar_hero-photo.jpg"
+    "image": "/g/r/gr-mixed-pickle-jar_hero-photo.png"
   },
   {
     "sku": "gr-coconut-milk-can",
@@ -832,7 +832,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Pantry/Canned & Jarred",
-    "image": "/g/r/gr-coconut-milk-can_hero-photo.jpg"
+    "image": "/g/r/gr-coconut-milk-can_hero-photo.png"
   },
   {
     "sku": "gr-dishwashing-liquid",
@@ -842,7 +842,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Household/Cleaning",
-    "image": "/g/r/gr-dishwashing-liquid_hero-photo.jpg"
+    "image": "/g/r/gr-dishwashing-liquid_hero-photo.png"
   },
   {
     "sku": "gr-laundry-detergent",
@@ -852,7 +852,7 @@
     "type": "configurable",
     "department": "Groceries",
     "category": "Household/Cleaning",
-    "image": "/g/r/gr-laundry-detergent_hero-photo.jpg",
+    "image": "/g/r/gr-laundry-detergent_hero-photo.png",
     "variants": [
       "500 ml",
       "1 L",
@@ -867,7 +867,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Household/Cleaning",
-    "image": "/g/r/gr-multi-surface-cleaner_hero-photo.jpg"
+    "image": "/g/r/gr-multi-surface-cleaner_hero-photo.png"
   },
   {
     "sku": "gr-kitchen-paper-towels",
@@ -877,7 +877,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Household/Cleaning",
-    "image": "/g/r/gr-kitchen-paper-towels_hero-photo.jpg"
+    "image": "/g/r/gr-kitchen-paper-towels_hero-photo.png"
   },
   {
     "sku": "gr-bin-bags-roll",
@@ -887,7 +887,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Household/Cleaning",
-    "image": "/g/r/gr-bin-bags-roll_hero-photo.jpg"
+    "image": "/g/r/gr-bin-bags-roll_hero-photo.png"
   },
   {
     "sku": "gr-scrub-sponges-pack",
@@ -897,7 +897,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Household/Cleaning",
-    "image": "/g/r/gr-scrub-sponges-pack_hero-photo.jpg"
+    "image": "/g/r/gr-scrub-sponges-pack_hero-photo.png"
   },
   {
     "sku": "gr-toilet-tissue-9-rolls",
@@ -907,7 +907,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Household/Personal Care",
-    "image": "/g/r/gr-toilet-tissue-9-rolls_hero-photo.jpg"
+    "image": "/g/r/gr-toilet-tissue-9-rolls_hero-photo.png"
   },
   {
     "sku": "gr-bar-soap-pack",
@@ -917,7 +917,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Household/Personal Care",
-    "image": "/g/r/gr-bar-soap-pack_hero-photo.jpg"
+    "image": "/g/r/gr-bar-soap-pack_hero-photo.png"
   },
   {
     "sku": "gr-fluoride-toothpaste",
@@ -927,7 +927,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Household/Personal Care",
-    "image": "/g/r/gr-fluoride-toothpaste_hero-photo.jpg"
+    "image": "/g/r/gr-fluoride-toothpaste_hero-photo.png"
   },
   {
     "sku": "gr-shampoo-family-size",
@@ -937,7 +937,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Household/Personal Care",
-    "image": "/g/r/gr-shampoo-family-size_hero-photo.jpg"
+    "image": "/g/r/gr-shampoo-family-size_hero-photo.png"
   },
   {
     "sku": "gr-facial-tissues-box",
@@ -947,7 +947,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Household/Personal Care",
-    "image": "/g/r/gr-facial-tissues-box_hero-photo.jpg"
+    "image": "/g/r/gr-facial-tissues-box_hero-photo.png"
   },
   {
     "sku": "gr-hand-wash-refill",
@@ -957,7 +957,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Household/Personal Care",
-    "image": "/g/r/gr-hand-wash-refill_hero-photo.jpg"
+    "image": "/g/r/gr-hand-wash-refill_hero-photo.png"
   },
   {
     "sku": "gr-baby-rice-cereal",
@@ -967,7 +967,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Snacks & Beverages/Baby & Kids",
-    "image": "/g/r/gr-baby-rice-cereal_hero-photo.jpg"
+    "image": "/g/r/gr-baby-rice-cereal_hero-photo.png"
   },
   {
     "sku": "gr-fruit-puree-pouches",
@@ -977,7 +977,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Snacks & Beverages/Baby & Kids",
-    "image": "/g/r/gr-fruit-puree-pouches_hero-photo.jpg"
+    "image": "/g/r/gr-fruit-puree-pouches_hero-photo.png"
   },
   {
     "sku": "gr-kids-cheese-snacks",
@@ -987,7 +987,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Snacks & Beverages/Baby & Kids",
-    "image": "/g/r/gr-kids-cheese-snacks_hero-photo.jpg"
+    "image": "/g/r/gr-kids-cheese-snacks_hero-photo.png"
   },
   {
     "sku": "gr-baby-wipes-pack",
@@ -997,7 +997,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Snacks & Beverages/Baby & Kids",
-    "image": "/g/r/gr-baby-wipes-pack_hero-photo.jpg"
+    "image": "/g/r/gr-baby-wipes-pack_hero-photo.png"
   },
   {
     "sku": "gr-toddler-milk-biscuits",
@@ -1007,7 +1007,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Snacks & Beverages/Baby & Kids",
-    "image": "/g/r/gr-toddler-milk-biscuits_hero-photo.jpg"
+    "image": "/g/r/gr-toddler-milk-biscuits_hero-photo.png"
   },
   {
     "sku": "gr-kids-juice-boxes",
@@ -1017,7 +1017,7 @@
     "type": "simple",
     "department": "Groceries",
     "category": "Snacks & Beverages/Baby & Kids",
-    "image": "/g/r/gr-kids-juice-boxes_hero-photo.jpg"
+    "image": "/g/r/gr-kids-juice-boxes_hero-photo.png"
   },
   {
     "sku": "gr-bundle-fresh",
@@ -1025,7 +1025,7 @@
     "type": "bundle",
     "department": "Groceries",
     "category": "Fresh",
-    "image": "/g/r/gr-bananas-bunch_hero-photo.jpg",
+    "image": "/g/r/gr-bananas-bunch_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1034,7 +1034,7 @@
     "type": "grouped",
     "department": "Groceries",
     "category": "Fresh",
-    "image": "/g/r/gr-bananas-bunch_hero-photo.jpg",
+    "image": "/g/r/gr-bananas-bunch_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1043,7 +1043,7 @@
     "type": "bundle",
     "department": "Groceries",
     "category": "Dairy & Eggs",
-    "image": "/g/r/gr-greek-yogurt_hero-photo.jpg",
+    "image": "/g/r/gr-greek-yogurt_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1052,7 +1052,7 @@
     "type": "grouped",
     "department": "Groceries",
     "category": "Dairy & Eggs",
-    "image": "/g/r/gr-greek-yogurt_hero-photo.jpg",
+    "image": "/g/r/gr-greek-yogurt_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1061,7 +1061,7 @@
     "type": "bundle",
     "department": "Groceries",
     "category": "Bakery",
-    "image": "/g/r/gr-sourdough-loaf_hero-photo.jpg",
+    "image": "/g/r/gr-sourdough-loaf_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1070,7 +1070,7 @@
     "type": "grouped",
     "department": "Groceries",
     "category": "Bakery",
-    "image": "/g/r/gr-sourdough-loaf_hero-photo.jpg",
+    "image": "/g/r/gr-sourdough-loaf_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1079,7 +1079,7 @@
     "type": "bundle",
     "department": "Groceries",
     "category": "Pantry",
-    "image": "/g/r/gr-rolled-oats_hero-photo.jpg",
+    "image": "/g/r/gr-rolled-oats_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1088,7 +1088,7 @@
     "type": "grouped",
     "department": "Groceries",
     "category": "Pantry",
-    "image": "/g/r/gr-rolled-oats_hero-photo.jpg",
+    "image": "/g/r/gr-rolled-oats_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1097,7 +1097,7 @@
     "type": "bundle",
     "department": "Groceries",
     "category": "Snacks & Beverages",
-    "image": "/g/r/gr-salted-potato-chips_hero-photo.jpg",
+    "image": "/g/r/gr-salted-potato-chips_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1106,7 +1106,7 @@
     "type": "grouped",
     "department": "Groceries",
     "category": "Snacks & Beverages",
-    "image": "/g/r/gr-salted-potato-chips_hero-photo.jpg",
+    "image": "/g/r/gr-salted-potato-chips_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1115,7 +1115,7 @@
     "type": "bundle",
     "department": "Groceries",
     "category": "Frozen",
-    "image": "/g/r/gr-frozen-green-peas_hero-photo.jpg",
+    "image": "/g/r/gr-frozen-green-peas_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1124,7 +1124,7 @@
     "type": "grouped",
     "department": "Groceries",
     "category": "Frozen",
-    "image": "/g/r/gr-frozen-green-peas_hero-photo.jpg",
+    "image": "/g/r/gr-frozen-green-peas_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1133,7 +1133,7 @@
     "type": "bundle",
     "department": "Groceries",
     "category": "Household",
-    "image": "/g/r/gr-dishwashing-liquid_hero-photo.jpg",
+    "image": "/g/r/gr-dishwashing-liquid_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1142,7 +1142,7 @@
     "type": "grouped",
     "department": "Groceries",
     "category": "Household",
-    "image": "/g/r/gr-dishwashing-liquid_hero-photo.jpg",
+    "image": "/g/r/gr-dishwashing-liquid_hero-photo.png",
     "price": 0.0
   }
 ]

@@ -6,166 +6,166 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Seating",
-    "image": "/a/t/atlas-pouf_hero.jpg",
+    "image": "/a/t/atlas-pouf_hero.png",
     "images": [
-      "/a/t/atlas-pouf_hero.jpg",
+      "/a/t/atlas-pouf_hero.png",
       "/a/t/atlas-pouf_inhabited.jpg",
       "/a/t/atlas-pouf_lifestyle.jpg",
       "/a/t/atlas-pouf_detail.jpg",
       "/b/e/bed-haven-king-cream_detail.jpg",
-      "/b/e/bed-haven-king-cream_hero.jpg",
+      "/b/e/bed-haven-king-cream_hero.png",
       "/b/e/bed-haven-king-cream_inhabited.jpg",
       "/b/e/bed-haven-king-cream_lifestyle.jpg",
       "/b/e/bed-haven-king-oatmeal_detail.jpg",
-      "/b/e/bed-haven-king-oatmeal_hero.jpg",
+      "/b/e/bed-haven-king-oatmeal_hero.png",
       "/b/e/bed-haven-king-oatmeal_inhabited.jpg",
       "/b/e/bed-haven-king-oatmeal_lifestyle.jpg",
       "/b/e/bed-haven-king-sage_detail.jpg",
-      "/b/e/bed-haven-king-sage_hero.jpg",
+      "/b/e/bed-haven-king-sage_hero.png",
       "/b/e/bed-haven-king-sage_inhabited.jpg",
       "/b/e/bed-haven-king-sage_lifestyle.jpg",
       "/b/e/bed-haven-queen-cream_detail.jpg",
-      "/b/e/bed-haven-queen-cream_hero.jpg",
+      "/b/e/bed-haven-queen-cream_hero.png",
       "/b/e/bed-haven-queen-cream_inhabited.jpg",
       "/b/e/bed-haven-queen-cream_lifestyle.jpg",
       "/b/e/bed-haven-queen-oatmeal_detail.jpg",
-      "/b/e/bed-haven-queen-oatmeal_hero.jpg",
+      "/b/e/bed-haven-queen-oatmeal_hero.png",
       "/b/e/bed-haven-queen-oatmeal_inhabited.jpg",
       "/b/e/bed-haven-queen-oatmeal_lifestyle.jpg",
       "/b/e/bed-haven-queen-sage_detail.jpg",
-      "/b/e/bed-haven-queen-sage_hero.jpg",
+      "/b/e/bed-haven-queen-sage_hero.png",
       "/b/e/bed-haven-queen-sage_inhabited.jpg",
       "/b/e/bed-haven-queen-sage_lifestyle.jpg",
       "/b/e/bedding-linen-cream_detail.jpg",
-      "/b/e/bedding-linen-cream_hero.jpg",
+      "/b/e/bedding-linen-cream_hero.png",
       "/b/e/bedding-linen-cream_inhabited.jpg",
       "/b/e/bedding-linen-cream_lifestyle.jpg",
       "/b/e/bedding-linen-grey_detail.jpg",
-      "/b/e/bedding-linen-grey_hero.jpg",
+      "/b/e/bedding-linen-grey_hero.png",
       "/b/e/bedding-linen-grey_inhabited.jpg",
       "/b/e/bedding-linen-grey_lifestyle.jpg",
       "/b/e/bedding-linen-sage_detail.jpg",
-      "/b/e/bedding-linen-sage_hero.jpg",
+      "/b/e/bedding-linen-sage_hero.png",
       "/b/e/bedding-linen-sage_inhabited.jpg",
       "/b/e/bedding-linen-sage_lifestyle.jpg",
       "/b/e/bedding-linen-white_detail.jpg",
-      "/b/e/bedding-linen-white_hero.jpg",
+      "/b/e/bedding-linen-white_hero.png",
       "/b/e/bedding-linen-white_inhabited.jpg",
       "/b/e/bedding-linen-white_lifestyle.jpg",
       "/c/h/chair-mjuk-charcoal_detail.jpg",
-      "/c/h/chair-mjuk-charcoal_hero.jpg",
+      "/c/h/chair-mjuk-charcoal_hero.png",
       "/c/h/chair-mjuk-charcoal_inhabited.jpg",
       "/c/h/chair-mjuk-charcoal_lifestyle.jpg",
       "/c/h/chair-mjuk-cream_detail.jpg",
-      "/c/h/chair-mjuk-cream_hero.jpg",
+      "/c/h/chair-mjuk-cream_hero.png",
       "/c/h/chair-mjuk-cream_inhabited.jpg",
       "/c/h/chair-mjuk-cream_lifestyle.jpg",
       "/c/h/chair-mjuk-oatmeal_detail.jpg",
-      "/c/h/chair-mjuk-oatmeal_hero.jpg",
+      "/c/h/chair-mjuk-oatmeal_hero.png",
       "/c/h/chair-mjuk-oatmeal_inhabited.jpg",
       "/c/h/chair-mjuk-oatmeal_lifestyle.jpg",
       "/c/h/chair-mjuk-sage_detail.jpg",
-      "/c/h/chair-mjuk-sage_hero.jpg",
+      "/c/h/chair-mjuk-sage_hero.png",
       "/c/h/chair-mjuk-sage_inhabited.jpg",
       "/c/h/chair-mjuk-sage_lifestyle.jpg",
       "/c/h/chair-vila-boucle_detail.jpg",
-      "/c/h/chair-vila-boucle_hero.jpg",
+      "/c/h/chair-vila-boucle_hero.png",
       "/c/h/chair-vila-boucle_inhabited.jpg",
       "/c/h/chair-vila-boucle_lifestyle.jpg",
       "/c/h/chair-vila-leather_detail.jpg",
-      "/c/h/chair-vila-leather_hero.jpg",
+      "/c/h/chair-vila-leather_hero.png",
       "/c/h/chair-vila-leather_inhabited.jpg",
       "/c/h/chair-vila-leather_lifestyle.jpg",
       "/c/h/chair-vila-linen_detail.jpg",
-      "/c/h/chair-vila-linen_hero.jpg",
+      "/c/h/chair-vila-linen_hero.png",
       "/c/h/chair-vila-linen_inhabited.jpg",
       "/c/h/chair-vila-linen_lifestyle.jpg",
       "/c/h/chair-vila-velvet_detail.jpg",
-      "/c/h/chair-vila-velvet_hero.jpg",
+      "/c/h/chair-vila-velvet_hero.png",
       "/c/h/chair-vila-velvet_inhabited.jpg",
       "/c/h/chair-vila-velvet_lifestyle.jpg",
       "/c/u/cushion-boucle-charcoal_detail.jpg",
-      "/c/u/cushion-boucle-charcoal_hero.jpg",
+      "/c/u/cushion-boucle-charcoal_hero.png",
       "/c/u/cushion-boucle-charcoal_inhabited.jpg",
       "/c/u/cushion-boucle-charcoal_lifestyle.jpg",
       "/c/u/cushion-boucle-cream_detail.jpg",
-      "/c/u/cushion-boucle-cream_hero.jpg",
+      "/c/u/cushion-boucle-cream_hero.png",
       "/c/u/cushion-boucle-cream_inhabited.jpg",
       "/c/u/cushion-boucle-cream_lifestyle.jpg",
       "/c/u/cushion-boucle-oatmeal_detail.jpg",
-      "/c/u/cushion-boucle-oatmeal_hero.jpg",
+      "/c/u/cushion-boucle-oatmeal_hero.png",
       "/c/u/cushion-boucle-oatmeal_inhabited.jpg",
       "/c/u/cushion-boucle-oatmeal_lifestyle.jpg",
       "/c/u/cushion-boucle-sage_detail.jpg",
-      "/c/u/cushion-boucle-sage_hero.jpg",
+      "/c/u/cushion-boucle-sage_hero.png",
       "/c/u/cushion-boucle-sage_inhabited.jpg",
       "/c/u/cushion-boucle-sage_lifestyle.jpg",
       "/s/o/sofa-meridian-2seat-charcoal_detail.jpg",
-      "/s/o/sofa-meridian-2seat-charcoal_hero.jpg",
+      "/s/o/sofa-meridian-2seat-charcoal_hero.png",
       "/s/o/sofa-meridian-2seat-charcoal_inhabited.jpg",
       "/s/o/sofa-meridian-2seat-charcoal_lifestyle.jpg",
       "/s/o/sofa-meridian-2seat-cream_detail.jpg",
-      "/s/o/sofa-meridian-2seat-cream_hero.jpg",
+      "/s/o/sofa-meridian-2seat-cream_hero.png",
       "/s/o/sofa-meridian-2seat-cream_inhabited.jpg",
       "/s/o/sofa-meridian-2seat-cream_lifestyle.jpg",
       "/s/o/sofa-meridian-2seat-sage_detail.jpg",
-      "/s/o/sofa-meridian-2seat-sage_hero.jpg",
+      "/s/o/sofa-meridian-2seat-sage_hero.png",
       "/s/o/sofa-meridian-2seat-sage_inhabited.jpg",
       "/s/o/sofa-meridian-2seat-sage_lifestyle.jpg",
       "/s/o/sofa-meridian-3seat-charcoal_detail.jpg",
-      "/s/o/sofa-meridian-3seat-charcoal_hero.jpg",
+      "/s/o/sofa-meridian-3seat-charcoal_hero.png",
       "/s/o/sofa-meridian-3seat-charcoal_inhabited.jpg",
       "/s/o/sofa-meridian-3seat-charcoal_lifestyle.jpg",
       "/s/o/sofa-meridian-3seat-cream_detail.jpg",
-      "/s/o/sofa-meridian-3seat-cream_hero.jpg",
+      "/s/o/sofa-meridian-3seat-cream_hero.png",
       "/s/o/sofa-meridian-3seat-cream_inhabited.jpg",
       "/s/o/sofa-meridian-3seat-cream_lifestyle.jpg",
       "/s/o/sofa-meridian-3seat-sage_detail.jpg",
-      "/s/o/sofa-meridian-3seat-sage_hero.jpg",
+      "/s/o/sofa-meridian-3seat-sage_hero.png",
       "/s/o/sofa-meridian-3seat-sage_inhabited.jpg",
       "/s/o/sofa-meridian-3seat-sage_lifestyle.jpg",
       "/s/o/sofa-meridian-corner-charcoal_detail.jpg",
-      "/s/o/sofa-meridian-corner-charcoal_hero.jpg",
+      "/s/o/sofa-meridian-corner-charcoal_hero.png",
       "/s/o/sofa-meridian-corner-charcoal_inhabited.jpg",
       "/s/o/sofa-meridian-corner-charcoal_lifestyle.jpg",
       "/s/o/sofa-meridian-corner-cream_detail.jpg",
-      "/s/o/sofa-meridian-corner-cream_hero.jpg",
+      "/s/o/sofa-meridian-corner-cream_hero.png",
       "/s/o/sofa-meridian-corner-cream_inhabited.jpg",
       "/s/o/sofa-meridian-corner-cream_lifestyle.jpg",
       "/s/o/sofa-meridian-corner-sage_detail.jpg",
-      "/s/o/sofa-meridian-corner-sage_hero.jpg",
+      "/s/o/sofa-meridian-corner-sage_hero.png",
       "/s/o/sofa-meridian-corner-sage_inhabited.jpg",
       "/s/o/sofa-meridian-corner-sage_lifestyle.jpg",
       "/s/o/sofa-meridian-ottoman-charcoal_detail.jpg",
-      "/s/o/sofa-meridian-ottoman-charcoal_hero.jpg",
+      "/s/o/sofa-meridian-ottoman-charcoal_hero.png",
       "/s/o/sofa-meridian-ottoman-charcoal_inhabited.jpg",
       "/s/o/sofa-meridian-ottoman-charcoal_lifestyle.jpg",
       "/s/o/sofa-meridian-ottoman-cream_detail.jpg",
-      "/s/o/sofa-meridian-ottoman-cream_hero.jpg",
+      "/s/o/sofa-meridian-ottoman-cream_hero.png",
       "/s/o/sofa-meridian-ottoman-cream_inhabited.jpg",
       "/s/o/sofa-meridian-ottoman-cream_lifestyle.jpg",
       "/s/o/sofa-meridian-ottoman-sage_detail.jpg",
-      "/s/o/sofa-meridian-ottoman-sage_hero.jpg",
+      "/s/o/sofa-meridian-ottoman-sage_hero.png",
       "/s/o/sofa-meridian-ottoman-sage_inhabited.jpg",
       "/s/o/sofa-meridian-ottoman-sage_lifestyle.jpg",
       "/t/a/table-ovale-4seat_detail.jpg",
-      "/t/a/table-ovale-4seat_hero.jpg",
+      "/t/a/table-ovale-4seat_hero.png",
       "/t/a/table-ovale-4seat_inhabited.jpg",
       "/t/a/table-ovale-4seat_lifestyle.jpg",
       "/t/a/table-ovale-8seat_detail.jpg",
-      "/t/a/table-ovale-8seat_hero.jpg",
+      "/t/a/table-ovale-8seat_hero.png",
       "/t/a/table-ovale-8seat_inhabited.jpg",
       "/t/a/table-ovale-8seat_lifestyle.jpg",
       "/t/a/table-side-nook-charcoal_detail.jpg",
-      "/t/a/table-side-nook-charcoal_hero.jpg",
+      "/t/a/table-side-nook-charcoal_hero.png",
       "/t/a/table-side-nook-charcoal_inhabited.jpg",
       "/t/a/table-side-nook-charcoal_lifestyle.jpg",
       "/t/a/table-side-nook-oak_detail.jpg",
-      "/t/a/table-side-nook-oak_hero.jpg",
+      "/t/a/table-side-nook-oak_hero.png",
       "/t/a/table-side-nook-oak_inhabited.jpg",
       "/t/a/table-side-nook-oak_lifestyle.jpg",
       "/t/a/table-side-nook-sage_detail.jpg",
-      "/t/a/table-side-nook-sage_hero.jpg",
+      "/t/a/table-side-nook-sage_hero.png",
       "/t/a/table-side-nook-sage_inhabited.jpg",
       "/t/a/table-side-nook-sage_lifestyle.jpg"
     ]
@@ -177,9 +177,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Bedroom/Beds",
-    "image": "/b/e/bed-walnut-cane_hero.jpg",
+    "image": "/b/e/bed-walnut-cane_hero.png",
     "images": [
-      "/b/e/bed-walnut-cane_hero.jpg",
+      "/b/e/bed-walnut-cane_hero.png",
       "/b/e/bed-walnut-cane_inhabited.jpg",
       "/b/e/bed-walnut-cane_lifestyle.jpg",
       "/b/e/bed-walnut-cane_detail.jpg"
@@ -192,9 +192,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Bedroom/Seating",
-    "image": "/b/e/bench-bedroom-bolster_hero.jpg",
+    "image": "/b/e/bench-bedroom-bolster_hero.png",
     "images": [
-      "/b/e/bench-bedroom-bolster_hero.jpg",
+      "/b/e/bench-bedroom-bolster_hero.png",
       "/b/e/bench-bedroom-bolster_inhabited.jpg",
       "/b/e/bench-bedroom-bolster_lifestyle.jpg",
       "/b/e/bench-bedroom-bolster_detail.jpg"
@@ -207,9 +207,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Dining/Seating",
-    "image": "/b/e/bench-dining_hero.jpg",
+    "image": "/b/e/bench-dining_hero.png",
     "images": [
-      "/b/e/bench-dining_hero.jpg",
+      "/b/e/bench-dining_hero.png",
       "/b/e/bench-dining_inhabited.jpg",
       "/b/e/bench-dining_lifestyle.jpg",
       "/b/e/bench-dining_detail.jpg"
@@ -222,9 +222,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Bedroom/Textiles",
-    "image": "/b/l/blanket-waffle-weave_hero.jpg",
+    "image": "/b/l/blanket-waffle-weave_hero.png",
     "images": [
-      "/b/l/blanket-waffle-weave_hero.jpg",
+      "/b/l/blanket-waffle-weave_hero.png",
       "/b/l/blanket-waffle-weave_inhabited.jpg",
       "/b/l/blanket-waffle-weave_lifestyle.jpg",
       "/b/l/blanket-waffle-weave_detail.jpg"
@@ -237,9 +237,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Accessories/Objects",
-    "image": "/b/o/bookends-travertine_hero.jpg",
+    "image": "/b/o/bookends-travertine_hero.png",
     "images": [
-      "/b/o/bookends-travertine_hero.jpg",
+      "/b/o/bookends-travertine_hero.png",
       "/b/o/bookends-travertine_inhabited.jpg",
       "/b/o/bookends-travertine_lifestyle.jpg",
       "/b/o/bookends-travertine_detail.jpg"
@@ -252,9 +252,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Accessories/Objects",
-    "image": "/b/o/books-coffee-table_hero.jpg",
+    "image": "/b/o/books-coffee-table_hero.png",
     "images": [
-      "/b/o/books-coffee-table_hero.jpg",
+      "/b/o/books-coffee-table_hero.png",
       "/b/o/books-coffee-table_inhabited.jpg",
       "/b/o/books-coffee-table_lifestyle.jpg",
       "/b/o/books-coffee-table_detail.jpg"
@@ -267,9 +267,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Office/Storage",
-    "image": "/b/o/bookshelf-asymmetric_hero.jpg",
+    "image": "/b/o/bookshelf-asymmetric_hero.png",
     "images": [
-      "/b/o/bookshelf-asymmetric_hero.jpg",
+      "/b/o/bookshelf-asymmetric_hero.png",
       "/b/o/bookshelf-asymmetric_inhabited.jpg",
       "/b/o/bookshelf-asymmetric_lifestyle.jpg",
       "/b/o/bookshelf-asymmetric_detail.jpg"
@@ -282,9 +282,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Accessories/Vases & Vessels",
-    "image": "/b/o/bowl-brass_hero.jpg",
+    "image": "/b/o/bowl-brass_hero.png",
     "images": [
-      "/b/o/bowl-brass_hero.jpg",
+      "/b/o/bowl-brass_hero.png",
       "/b/o/bowl-brass_inhabited.jpg",
       "/b/o/bowl-brass_lifestyle.jpg",
       "/b/o/bowl-brass_detail.jpg"
@@ -297,9 +297,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Dining/Tableware",
-    "image": "/b/o/bowl-grov-serving_hero.jpg",
+    "image": "/b/o/bowl-grov-serving_hero.png",
     "images": [
-      "/b/o/bowl-grov-serving_hero.jpg",
+      "/b/o/bowl-grov-serving_hero.png",
       "/b/o/bowl-grov-serving_lifestyle.jpg",
       "/b/o/bowl-grov-serving_detail.jpg"
     ]
@@ -311,9 +311,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Dining/Tableware",
-    "image": "/b/o/bowls-serving-stoneware_hero.jpg",
+    "image": "/b/o/bowls-serving-stoneware_hero.png",
     "images": [
-      "/b/o/bowls-serving-stoneware_hero.jpg",
+      "/b/o/bowls-serving-stoneware_hero.png",
       "/b/o/bowls-serving-stoneware_inhabited.jpg",
       "/b/o/bowls-serving-stoneware_lifestyle.jpg",
       "/b/o/bowls-serving-stoneware_detail.jpg"
@@ -326,9 +326,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Dining/Storage",
-    "image": "/c/a/cabinet-bar_hero.jpg",
+    "image": "/c/a/cabinet-bar_hero.png",
     "images": [
-      "/c/a/cabinet-bar_hero.jpg",
+      "/c/a/cabinet-bar_hero.png",
       "/c/a/cabinet-bar_inhabited.jpg",
       "/c/a/cabinet-bar_lifestyle.jpg",
       "/c/a/cabinet-bar_detail.jpg"
@@ -341,9 +341,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Storage",
-    "image": "/c/a/cabinet-display-fluted_hero.jpg",
+    "image": "/c/a/cabinet-display-fluted_hero.png",
     "images": [
-      "/c/a/cabinet-display-fluted_hero.jpg",
+      "/c/a/cabinet-display-fluted_hero.png",
       "/c/a/cabinet-display-fluted_inhabited.jpg",
       "/c/a/cabinet-display-fluted_lifestyle.jpg",
       "/c/a/cabinet-display-fluted_detail.jpg"
@@ -356,9 +356,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Storage",
-    "image": "/c/a/cabinet-record-arcade_hero.jpg",
+    "image": "/c/a/cabinet-record-arcade_hero.png",
     "images": [
-      "/c/a/cabinet-record-arcade_hero.jpg",
+      "/c/a/cabinet-record-arcade_hero.png",
       "/c/a/cabinet-record-arcade_inhabited.jpg",
       "/c/a/cabinet-record-arcade_lifestyle.jpg",
       "/c/a/cabinet-record-arcade_detail.jpg"
@@ -371,9 +371,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Accessories/Objects",
-    "image": "/c/a/candle-ceramic_hero.jpg",
+    "image": "/c/a/candle-ceramic_hero.png",
     "images": [
-      "/c/a/candle-ceramic_hero.jpg",
+      "/c/a/candle-ceramic_hero.png",
       "/c/a/candle-ceramic_inhabited.jpg",
       "/c/a/candle-ceramic_lifestyle.jpg",
       "/c/a/candle-ceramic_detail.jpg"
@@ -386,9 +386,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Dining/Tableware",
-    "image": "/c/a/candlesticks-brass-trio_hero.jpg",
+    "image": "/c/a/candlesticks-brass-trio_hero.png",
     "images": [
-      "/c/a/candlesticks-brass-trio_hero.jpg",
+      "/c/a/candlesticks-brass-trio_hero.png",
       "/c/a/candlesticks-brass-trio_inhabited.jpg",
       "/c/a/candlesticks-brass-trio_lifestyle.jpg",
       "/c/a/candlesticks-brass-trio_detail.jpg"
@@ -401,9 +401,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Office/Seating",
-    "image": "/c/h/chair-desk-wood_hero.jpg",
+    "image": "/c/h/chair-desk-wood_hero.png",
     "images": [
-      "/c/h/chair-desk-wood_hero.jpg",
+      "/c/h/chair-desk-wood_hero.png",
       "/c/h/chair-desk-wood_inhabited.jpg",
       "/c/h/chair-desk-wood_lifestyle.jpg",
       "/c/h/chair-desk-wood_detail.jpg"
@@ -416,9 +416,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Dining/Seating",
-    "image": "/c/h/chair-dining-wood_hero.jpg",
+    "image": "/c/h/chair-dining-wood_hero.png",
     "images": [
-      "/c/h/chair-dining-wood_hero.jpg",
+      "/c/h/chair-dining-wood_hero.png",
       "/c/h/chair-dining-wood_inhabited.jpg",
       "/c/h/chair-dining-wood_lifestyle.jpg",
       "/c/h/chair-dining-wood_detail.jpg"
@@ -431,9 +431,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "More/Outdoor/Seating",
-    "image": "/c/h/chair-hanging-egg_hero.jpg",
+    "image": "/c/h/chair-hanging-egg_hero.png",
     "images": [
-      "/c/h/chair-hanging-egg_hero.jpg",
+      "/c/h/chair-hanging-egg_hero.png",
       "/c/h/chair-hanging-egg_inhabited.jpg",
       "/c/h/chair-hanging-egg_lifestyle.jpg",
       "/c/h/chair-hanging-egg_detail.jpg"
@@ -446,9 +446,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Dining/Seating",
-    "image": "/c/h/chair-host-arms_hero.jpg",
+    "image": "/c/h/chair-host-arms_hero.png",
     "images": [
-      "/c/h/chair-host-arms_hero.jpg",
+      "/c/h/chair-host-arms_hero.png",
       "/c/h/chair-host-arms_inhabited.jpg",
       "/c/h/chair-host-arms_lifestyle.jpg",
       "/c/h/chair-host-arms_detail.jpg"
@@ -461,9 +461,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "More/Outdoor/Seating",
-    "image": "/c/h/chair-outdoor-lounge_hero.jpg",
+    "image": "/c/h/chair-outdoor-lounge_hero.png",
     "images": [
-      "/c/h/chair-outdoor-lounge_hero.jpg",
+      "/c/h/chair-outdoor-lounge_hero.png",
       "/c/h/chair-outdoor-lounge_inhabited.jpg",
       "/c/h/chair-outdoor-lounge_lifestyle.jpg",
       "/c/h/chair-outdoor-lounge_detail.jpg"
@@ -476,9 +476,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Office/Seating",
-    "image": "/c/h/chair-task-brass_hero.jpg",
+    "image": "/c/h/chair-task-brass_hero.png",
     "images": [
-      "/c/h/chair-task-brass_hero.jpg",
+      "/c/h/chair-task-brass_hero.png",
       "/c/h/chair-task-brass_inhabited.jpg",
       "/c/h/chair-task-brass_lifestyle.jpg",
       "/c/h/chair-task-brass_detail.jpg"
@@ -491,9 +491,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Dining/Lighting",
-    "image": "/c/h/chandelier-cluster_hero.jpg",
+    "image": "/c/h/chandelier-cluster_hero.png",
     "images": [
-      "/c/h/chandelier-cluster_hero.jpg",
+      "/c/h/chandelier-cluster_hero.png",
       "/c/h/chandelier-cluster_inhabited.jpg",
       "/c/h/chandelier-cluster_lifestyle.jpg",
       "/c/h/chandelier-cluster_detail.jpg"
@@ -506,9 +506,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Accessories/Wall Decor",
-    "image": "/c/l/clock-minimal_hero.jpg",
+    "image": "/c/l/clock-minimal_hero.png",
     "images": [
-      "/c/l/clock-minimal_hero.jpg",
+      "/c/l/clock-minimal_hero.png",
       "/c/l/clock-minimal_inhabited.jpg",
       "/c/l/clock-minimal_lifestyle.jpg",
       "/c/l/clock-minimal_detail.jpg"
@@ -521,9 +521,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Office/Storage",
-    "image": "/c/r/credenza-filing_hero.jpg",
+    "image": "/c/r/credenza-filing_hero.png",
     "images": [
-      "/c/r/credenza-filing_hero.jpg",
+      "/c/r/credenza-filing_hero.png",
       "/c/r/credenza-filing_inhabited.jpg",
       "/c/r/credenza-filing_lifestyle.jpg",
       "/c/r/credenza-filing_detail.jpg"
@@ -536,9 +536,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Textiles",
-    "image": "/c/u/curtains-linen-panel_hero.jpg",
+    "image": "/c/u/curtains-linen-panel_hero.png",
     "images": [
-      "/c/u/curtains-linen-panel_hero.jpg",
+      "/c/u/curtains-linen-panel_hero.png",
       "/c/u/curtains-linen-panel_inhabited.jpg",
       "/c/u/curtains-linen-panel_lifestyle.jpg",
       "/c/u/curtains-linen-panel_detail.jpg"
@@ -551,9 +551,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Accessories/Textiles",
-    "image": "/c/u/cushion-leather_hero.jpg",
+    "image": "/c/u/cushion-leather_hero.png",
     "images": [
-      "/c/u/cushion-leather_hero.jpg",
+      "/c/u/cushion-leather_hero.png",
       "/c/u/cushion-leather_inhabited.jpg",
       "/c/u/cushion-leather_lifestyle.jpg",
       "/c/u/cushion-leather_detail.jpg"
@@ -566,9 +566,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Office/Desks",
-    "image": "/d/e/desk-executive_hero.jpg",
+    "image": "/d/e/desk-executive_hero.png",
     "images": [
-      "/d/e/desk-executive_hero.jpg",
+      "/d/e/desk-executive_hero.png",
       "/d/e/desk-executive_inhabited.jpg",
       "/d/e/desk-executive_lifestyle.jpg",
       "/d/e/desk-executive_detail.jpg"
@@ -581,9 +581,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Office/Accessories",
-    "image": "/d/e/desk-pad-leather_hero.jpg",
+    "image": "/d/e/desk-pad-leather_hero.png",
     "images": [
-      "/d/e/desk-pad-leather_hero.jpg",
+      "/d/e/desk-pad-leather_hero.png",
       "/d/e/desk-pad-leather_inhabited.jpg",
       "/d/e/desk-pad-leather_lifestyle.jpg",
       "/d/e/desk-pad-leather_detail.jpg"
@@ -596,9 +596,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Office/Desks",
-    "image": "/d/e/desk-wall-fold_hero.jpg",
+    "image": "/d/e/desk-wall-fold_hero.png",
     "images": [
-      "/d/e/desk-wall-fold_hero.jpg",
+      "/d/e/desk-wall-fold_hero.png",
       "/d/e/desk-wall-fold_inhabited.jpg",
       "/d/e/desk-wall-fold_lifestyle.jpg",
       "/d/e/desk-wall-fold_detail.jpg"
@@ -611,9 +611,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Office/Desks",
-    "image": "/d/e/desk-writing_hero.jpg",
+    "image": "/d/e/desk-writing_hero.png",
     "images": [
-      "/d/e/desk-writing_hero.jpg",
+      "/d/e/desk-writing_hero.png",
       "/d/e/desk-writing_inhabited.jpg",
       "/d/e/desk-writing_lifestyle.jpg",
       "/d/e/desk-writing_detail.jpg"
@@ -626,9 +626,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Dining/Tableware",
-    "image": "/d/i/dinnerware-speckled-cream_hero.jpg",
+    "image": "/d/i/dinnerware-speckled-cream_hero.png",
     "images": [
-      "/d/i/dinnerware-speckled-cream_hero.jpg",
+      "/d/i/dinnerware-speckled-cream_hero.png",
       "/d/i/dinnerware-speckled-cream_inhabited.jpg",
       "/d/i/dinnerware-speckled-cream_lifestyle.jpg",
       "/d/i/dinnerware-speckled-cream_detail.jpg"
@@ -641,9 +641,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Bedroom/Dressers",
-    "image": "/d/r/dresser-fluted_hero.jpg",
+    "image": "/d/r/dresser-fluted_hero.png",
     "images": [
-      "/d/r/dresser-fluted_hero.jpg",
+      "/d/r/dresser-fluted_hero.png",
       "/d/r/dresser-fluted_inhabited.jpg",
       "/d/r/dresser-fluted_lifestyle.jpg",
       "/d/r/dresser-fluted_detail.jpg"
@@ -656,9 +656,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Bedroom/Dressers",
-    "image": "/d/r/dresser-tall-brass_hero.jpg",
+    "image": "/d/r/dresser-tall-brass_hero.png",
     "images": [
-      "/d/r/dresser-tall-brass_hero.jpg",
+      "/d/r/dresser-tall-brass_hero.png",
       "/d/r/dresser-tall-brass_inhabited.jpg",
       "/d/r/dresser-tall-brass_lifestyle.jpg",
       "/d/r/dresser-tall-brass_detail.jpg"
@@ -671,9 +671,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Fireplaces",
-    "image": "/f/i/fireplace-cylinder-white_hero.jpg",
+    "image": "/f/i/fireplace-cylinder-white_hero.png",
     "images": [
-      "/f/i/fireplace-cylinder-white_hero.jpg",
+      "/f/i/fireplace-cylinder-white_hero.png",
       "/f/i/fireplace-cylinder-white_inhabited.jpg",
       "/f/i/fireplace-cylinder-white_lifestyle.jpg",
       "/f/i/fireplace-cylinder-white_detail.jpg"
@@ -686,9 +686,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Fireplaces",
-    "image": "/f/i/fireplace-dome-black_hero.jpg",
+    "image": "/f/i/fireplace-dome-black_hero.png",
     "images": [
-      "/f/i/fireplace-dome-black_hero.jpg",
+      "/f/i/fireplace-dome-black_hero.png",
       "/f/i/fireplace-dome-black_inhabited.jpg",
       "/f/i/fireplace-dome-black_lifestyle.jpg",
       "/f/i/fireplace-dome-black_detail.jpg"
@@ -701,9 +701,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Fireplaces",
-    "image": "/f/i/fireplace-ground-grey_hero.jpg",
+    "image": "/f/i/fireplace-ground-grey_hero.png",
     "images": [
-      "/f/i/fireplace-ground-grey_hero.jpg",
+      "/f/i/fireplace-ground-grey_hero.png",
       "/f/i/fireplace-ground-grey_inhabited.jpg",
       "/f/i/fireplace-ground-grey_lifestyle.jpg",
       "/f/i/fireplace-ground-grey_detail.jpg"
@@ -716,9 +716,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Fireplaces",
-    "image": "/f/i/fireplace-oval-wall_hero.jpg",
+    "image": "/f/i/fireplace-oval-wall_hero.png",
     "images": [
-      "/f/i/fireplace-oval-wall_hero.jpg",
+      "/f/i/fireplace-oval-wall_hero.png",
       "/f/i/fireplace-oval-wall_inhabited.jpg",
       "/f/i/fireplace-oval-wall_lifestyle.jpg",
       "/f/i/fireplace-oval-wall_detail.jpg"
@@ -731,9 +731,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Dining/Storage",
-    "image": "/h/u/hutch-display_hero.jpg",
+    "image": "/h/u/hutch-display_hero.png",
     "images": [
-      "/h/u/hutch-display_hero.jpg",
+      "/h/u/hutch-display_hero.png",
       "/h/u/hutch-display_inhabited.jpg",
       "/h/u/hutch-display_lifestyle.jpg",
       "/h/u/hutch-display_detail.jpg"
@@ -746,9 +746,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Lighting",
-    "image": "/l/a/lamp-arc-floor_hero.jpg",
+    "image": "/l/a/lamp-arc-floor_hero.png",
     "images": [
-      "/l/a/lamp-arc-floor_hero.jpg",
+      "/l/a/lamp-arc-floor_hero.png",
       "/l/a/lamp-arc-floor_inhabited.jpg",
       "/l/a/lamp-arc-floor_lifestyle.jpg",
       "/l/a/lamp-arc-floor_detail.jpg"
@@ -761,9 +761,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Bedroom/Lighting",
-    "image": "/l/a/lamp-bedside-mushroom_hero.jpg",
+    "image": "/l/a/lamp-bedside-mushroom_hero.png",
     "images": [
-      "/l/a/lamp-bedside-mushroom_hero.jpg",
+      "/l/a/lamp-bedside-mushroom_hero.png",
       "/l/a/lamp-bedside-mushroom_inhabited.jpg",
       "/l/a/lamp-bedside-mushroom_lifestyle.jpg",
       "/l/a/lamp-bedside-mushroom_detail.jpg"
@@ -776,9 +776,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Office/Lighting",
-    "image": "/l/a/lamp-desk-brass_hero.jpg",
+    "image": "/l/a/lamp-desk-brass_hero.png",
     "images": [
-      "/l/a/lamp-desk-brass_hero.jpg",
+      "/l/a/lamp-desk-brass_hero.png",
       "/l/a/lamp-desk-brass_inhabited.jpg",
       "/l/a/lamp-desk-brass_lifestyle.jpg",
       "/l/a/lamp-desk-brass_detail.jpg"
@@ -791,9 +791,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Lighting",
-    "image": "/l/a/lamp-table-sculptural_hero.jpg",
+    "image": "/l/a/lamp-table-sculptural_hero.png",
     "images": [
-      "/l/a/lamp-table-sculptural_hero.jpg",
+      "/l/a/lamp-table-sculptural_hero.png",
       "/l/a/lamp-table-sculptural_inhabited.jpg",
       "/l/a/lamp-table-sculptural_lifestyle.jpg",
       "/l/a/lamp-table-sculptural_detail.jpg"
@@ -806,9 +806,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Bedroom/Lighting",
-    "image": "/l/a/lamp-wall-reading_hero.jpg",
+    "image": "/l/a/lamp-wall-reading_hero.png",
     "images": [
-      "/l/a/lamp-wall-reading_hero.jpg",
+      "/l/a/lamp-wall-reading_hero.png",
       "/l/a/lamp-wall-reading_inhabited.jpg",
       "/l/a/lamp-wall-reading_lifestyle.jpg",
       "/l/a/lamp-wall-reading_detail.jpg"
@@ -821,9 +821,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "More/Outdoor/Accessories",
-    "image": "/l/a/lantern-outdoor-floor_hero.jpg",
+    "image": "/l/a/lantern-outdoor-floor_hero.png",
     "images": [
-      "/l/a/lantern-outdoor-floor_hero.jpg",
+      "/l/a/lantern-outdoor-floor_hero.png",
       "/l/a/lantern-outdoor-floor_inhabited.jpg",
       "/l/a/lantern-outdoor-floor_lifestyle.jpg",
       "/l/a/lantern-outdoor-floor_detail.jpg"
@@ -836,9 +836,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Office/Accessories",
-    "image": "/l/e/letter-tray-brass_hero.jpg",
+    "image": "/l/e/letter-tray-brass_hero.png",
     "images": [
-      "/l/e/letter-tray-brass_hero.jpg",
+      "/l/e/letter-tray-brass_hero.png",
       "/l/e/letter-tray-brass_inhabited.jpg",
       "/l/e/letter-tray-brass_lifestyle.jpg",
       "/l/e/letter-tray-brass_detail.jpg"
@@ -851,9 +851,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Office/Lighting",
-    "image": "/l/i/light-monitor-bar_hero.jpg",
+    "image": "/l/i/light-monitor-bar_hero.png",
     "images": [
-      "/l/i/light-monitor-bar_hero.jpg",
+      "/l/i/light-monitor-bar_hero.png",
       "/l/i/light-monitor-bar_inhabited.jpg",
       "/l/i/light-monitor-bar_lifestyle.jpg",
       "/l/i/light-monitor-bar_detail.jpg"
@@ -866,9 +866,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Accessories/Wall Decor",
-    "image": "/m/i/mirror-round-wood_hero.jpg",
+    "image": "/m/i/mirror-round-wood_hero.png",
     "images": [
-      "/m/i/mirror-round-wood_hero.jpg",
+      "/m/i/mirror-round-wood_hero.png",
       "/m/i/mirror-round-wood_inhabited.jpg",
       "/m/i/mirror-round-wood_lifestyle.jpg",
       "/m/i/mirror-round-wood_detail.jpg"
@@ -881,9 +881,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Bedroom/Nightstands",
-    "image": "/n/i/nightstand-floating_hero.jpg",
+    "image": "/n/i/nightstand-floating_hero.png",
     "images": [
-      "/n/i/nightstand-floating_hero.jpg",
+      "/n/i/nightstand-floating_hero.png",
       "/n/i/nightstand-floating_inhabited.jpg",
       "/n/i/nightstand-floating_lifestyle.jpg",
       "/n/i/nightstand-floating_detail.jpg"
@@ -896,9 +896,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Bedroom/Nightstands",
-    "image": "/n/i/nightstand-rounded_hero.jpg",
+    "image": "/n/i/nightstand-rounded_hero.png",
     "images": [
-      "/n/i/nightstand-rounded_hero.jpg",
+      "/n/i/nightstand-rounded_hero.png",
       "/n/i/nightstand-rounded_inhabited.jpg",
       "/n/i/nightstand-rounded_lifestyle.jpg",
       "/n/i/nightstand-rounded_detail.jpg"
@@ -911,9 +911,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Bedroom/Nightstands",
-    "image": "/n/i/nightstand-terrazzo_hero.jpg",
+    "image": "/n/i/nightstand-terrazzo_hero.png",
     "images": [
-      "/n/i/nightstand-terrazzo_hero.jpg",
+      "/n/i/nightstand-terrazzo_hero.png",
       "/n/i/nightstand-terrazzo_inhabited.jpg",
       "/n/i/nightstand-terrazzo_lifestyle.jpg",
       "/n/i/nightstand-terrazzo_detail.jpg"
@@ -926,9 +926,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Seating",
-    "image": "/o/r/orbit-swivel-chair_hero.jpg",
+    "image": "/o/r/orbit-swivel-chair_hero.png",
     "images": [
-      "/o/r/orbit-swivel-chair_hero.jpg",
+      "/o/r/orbit-swivel-chair_hero.png",
       "/o/r/orbit-swivel-chair_inhabited.jpg",
       "/o/r/orbit-swivel-chair_lifestyle.jpg",
       "/o/r/orbit-swivel-chair_detail.jpg"
@@ -941,9 +941,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Office/Storage",
-    "image": "/o/r/organiser-desktop_hero.jpg",
+    "image": "/o/r/organiser-desktop_hero.png",
     "images": [
-      "/o/r/organiser-desktop_hero.jpg",
+      "/o/r/organiser-desktop_hero.png",
       "/o/r/organiser-desktop_inhabited.jpg",
       "/o/r/organiser-desktop_lifestyle.jpg",
       "/o/r/organiser-desktop_detail.jpg"
@@ -956,9 +956,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Office/Accessories",
-    "image": "/p/e/pen-holder-concrete_hero.jpg",
+    "image": "/p/e/pen-holder-concrete_hero.png",
     "images": [
-      "/p/e/pen-holder-concrete_hero.jpg",
+      "/p/e/pen-holder-concrete_hero.png",
       "/p/e/pen-holder-concrete_inhabited.jpg",
       "/p/e/pen-holder-concrete_lifestyle.jpg",
       "/p/e/pen-holder-concrete_detail.jpg"
@@ -971,9 +971,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Lighting",
-    "image": "/p/e/pendant-globe-cluster_hero.jpg",
+    "image": "/p/e/pendant-globe-cluster_hero.png",
     "images": [
-      "/p/e/pendant-globe-cluster_hero.jpg",
+      "/p/e/pendant-globe-cluster_hero.png",
       "/p/e/pendant-globe-cluster_inhabited.jpg",
       "/p/e/pendant-globe-cluster_lifestyle.jpg",
       "/p/e/pendant-globe-cluster_detail.jpg"
@@ -986,9 +986,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Dining/Lighting",
-    "image": "/p/e/pendant-linear-dining_hero.jpg",
+    "image": "/p/e/pendant-linear-dining_hero.png",
     "images": [
-      "/p/e/pendant-linear-dining_hero.jpg",
+      "/p/e/pendant-linear-dining_hero.png",
       "/p/e/pendant-linear-dining_inhabited.jpg",
       "/p/e/pendant-linear-dining_lifestyle.jpg",
       "/p/e/pendant-linear-dining_detail.jpg"
@@ -1001,9 +1001,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "More/Outdoor/Accessories",
-    "image": "/p/l/plant-stand-teak_hero.jpg",
+    "image": "/p/l/plant-stand-teak_hero.png",
     "images": [
-      "/p/l/plant-stand-teak_hero.jpg",
+      "/p/l/plant-stand-teak_hero.png",
       "/p/l/plant-stand-teak_inhabited.jpg",
       "/p/l/plant-stand-teak_lifestyle.jpg",
       "/p/l/plant-stand-teak_detail.jpg"
@@ -1016,9 +1016,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "More/Outdoor/Accessories",
-    "image": "/p/l/planter-concrete-large_hero.jpg",
+    "image": "/p/l/planter-concrete-large_hero.png",
     "images": [
-      "/p/l/planter-concrete-large_hero.jpg",
+      "/p/l/planter-concrete-large_hero.png",
       "/p/l/planter-concrete-large_inhabited.jpg",
       "/p/l/planter-concrete-large_lifestyle.jpg",
       "/p/l/planter-concrete-large_detail.jpg"
@@ -1031,9 +1031,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Office/Accessories",
-    "image": "/p/l/planter-desktop_hero.jpg",
+    "image": "/p/l/planter-desktop_hero.png",
     "images": [
-      "/p/l/planter-desktop_hero.jpg",
+      "/p/l/planter-desktop_hero.png",
       "/p/l/planter-desktop_inhabited.jpg",
       "/p/l/planter-desktop_lifestyle.jpg",
       "/p/l/planter-desktop_detail.jpg"
@@ -1046,9 +1046,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Accessories/Vases & Vessels",
-    "image": "/p/l/planter-terrazzo_hero.jpg",
+    "image": "/p/l/planter-terrazzo_hero.png",
     "images": [
-      "/p/l/planter-terrazzo_hero.jpg",
+      "/p/l/planter-terrazzo_hero.png",
       "/p/l/planter-terrazzo_inhabited.jpg",
       "/p/l/planter-terrazzo_lifestyle.jpg",
       "/p/l/planter-terrazzo_detail.jpg"
@@ -1061,9 +1061,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Textiles",
-    "image": "/r/u/rug-wool-grid_hero.jpg",
+    "image": "/r/u/rug-wool-grid_hero.png",
     "images": [
-      "/r/u/rug-wool-grid_hero.jpg",
+      "/r/u/rug-wool-grid_hero.png",
       "/r/u/rug-wool-grid_inhabited.jpg",
       "/r/u/rug-wool-grid_lifestyle.jpg",
       "/r/u/rug-wool-grid_detail.jpg"
@@ -1076,9 +1076,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Lighting",
-    "image": "/s/c/sconce-wall-brass_hero.jpg",
+    "image": "/s/c/sconce-wall-brass_hero.png",
     "images": [
-      "/s/c/sconce-wall-brass_hero.jpg",
+      "/s/c/sconce-wall-brass_hero.png",
       "/s/c/sconce-wall-brass_inhabited.jpg",
       "/s/c/sconce-wall-brass_lifestyle.jpg",
       "/s/c/sconce-wall-brass_detail.jpg"
@@ -1091,9 +1091,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Accessories/Objects",
-    "image": "/s/c/sculpture-ceramic_hero.jpg",
+    "image": "/s/c/sculpture-ceramic_hero.png",
     "images": [
-      "/s/c/sculpture-ceramic_hero.jpg",
+      "/s/c/sculpture-ceramic_hero.png",
       "/s/c/sculpture-ceramic_inhabited.jpg",
       "/s/c/sculpture-ceramic_lifestyle.jpg",
       "/s/c/sculpture-ceramic_detail.jpg"
@@ -1106,9 +1106,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Bedroom/Textiles",
-    "image": "/s/h/shams-euro-boucle_hero.jpg",
+    "image": "/s/h/shams-euro-boucle_hero.png",
     "images": [
-      "/s/h/shams-euro-boucle_hero.jpg",
+      "/s/h/shams-euro-boucle_hero.png",
       "/s/h/shams-euro-boucle_inhabited.jpg",
       "/s/h/shams-euro-boucle_lifestyle.jpg",
       "/s/h/shams-euro-boucle_detail.jpg"
@@ -1121,9 +1121,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Accessories/Wall Decor",
-    "image": "/s/h/shelf-floating-set_hero.jpg",
+    "image": "/s/h/shelf-floating-set_hero.png",
     "images": [
-      "/s/h/shelf-floating-set_hero.jpg",
+      "/s/h/shelf-floating-set_hero.png",
       "/s/h/shelf-floating-set_inhabited.jpg",
       "/s/h/shelf-floating-set_lifestyle.jpg",
       "/s/h/shelf-floating-set_detail.jpg"
@@ -1136,9 +1136,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Storage",
-    "image": "/s/h/shelving-wall-modular_hero.jpg",
+    "image": "/s/h/shelving-wall-modular_hero.png",
     "images": [
-      "/s/h/shelving-wall-modular_hero.jpg",
+      "/s/h/shelving-wall-modular_hero.png",
       "/s/h/shelving-wall-modular_inhabited.jpg",
       "/s/h/shelving-wall-modular_lifestyle.jpg",
       "/s/h/shelving-wall-modular_detail.jpg"
@@ -1151,9 +1151,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Dining/Storage",
-    "image": "/s/i/sideboard-arched_hero.jpg",
+    "image": "/s/i/sideboard-arched_hero.png",
     "images": [
-      "/s/i/sideboard-arched_hero.jpg",
+      "/s/i/sideboard-arched_hero.png",
       "/s/i/sideboard-arched_inhabited.jpg",
       "/s/i/sideboard-arched_lifestyle.jpg",
       "/s/i/sideboard-arched_detail.jpg"
@@ -1166,9 +1166,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Bedroom/Seating",
-    "image": "/s/t/stool-vanity-velvet_hero.jpg",
+    "image": "/s/t/stool-vanity-velvet_hero.png",
     "images": [
-      "/s/t/stool-vanity-velvet_hero.jpg",
+      "/s/t/stool-vanity-velvet_hero.png",
       "/s/t/stool-vanity-velvet_inhabited.jpg",
       "/s/t/stool-vanity-velvet_lifestyle.jpg",
       "/s/t/stool-vanity-velvet_detail.jpg"
@@ -1181,9 +1181,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Seating",
-    "image": "/s/y/sylvan-armchair_hero.jpg",
+    "image": "/s/y/sylvan-armchair_hero.png",
     "images": [
-      "/s/y/sylvan-armchair_hero.jpg",
+      "/s/y/sylvan-armchair_hero.png",
       "/s/y/sylvan-armchair_inhabited.jpg",
       "/s/y/sylvan-armchair_lifestyle.jpg",
       "/s/y/sylvan-armchair_detail.jpg"
@@ -1196,9 +1196,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Tables",
-    "image": "/t/a/table-console-haven_hero.jpg",
+    "image": "/t/a/table-console-haven_hero.png",
     "images": [
-      "/t/a/table-console-haven_hero.jpg",
+      "/t/a/table-console-haven_hero.png",
       "/t/a/table-console-haven_inhabited.jpg",
       "/t/a/table-console-haven_lifestyle.jpg",
       "/t/a/table-console-haven_detail.jpg"
@@ -1211,9 +1211,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Dining/Tables",
-    "image": "/t/a/table-dining-extendable_hero.jpg",
+    "image": "/t/a/table-dining-extendable_hero.png",
     "images": [
-      "/t/a/table-dining-extendable_hero.jpg",
+      "/t/a/table-dining-extendable_hero.png",
       "/t/a/table-dining-extendable_inhabited.jpg",
       "/t/a/table-dining-extendable_lifestyle.jpg",
       "/t/a/table-dining-extendable_detail.jpg"
@@ -1226,9 +1226,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Dining/Tables",
-    "image": "/t/a/table-dining-round_hero.jpg",
+    "image": "/t/a/table-dining-round_hero.png",
     "images": [
-      "/t/a/table-dining-round_hero.jpg",
+      "/t/a/table-dining-round_hero.png",
       "/t/a/table-dining-round_inhabited.jpg",
       "/t/a/table-dining-round_lifestyle.jpg",
       "/t/a/table-dining-round_detail.jpg"
@@ -1241,9 +1241,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Tables",
-    "image": "/t/a/table-nesting-echo_hero.jpg",
+    "image": "/t/a/table-nesting-echo_hero.png",
     "images": [
-      "/t/a/table-nesting-echo_hero.jpg",
+      "/t/a/table-nesting-echo_hero.png",
       "/t/a/table-nesting-echo_inhabited.jpg",
       "/t/a/table-nesting-echo_lifestyle.jpg",
       "/t/a/table-nesting-echo_detail.jpg"
@@ -1256,9 +1256,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "More/Outdoor/Tables",
-    "image": "/t/a/table-outdoor-coffee_hero.jpg",
+    "image": "/t/a/table-outdoor-coffee_hero.png",
     "images": [
-      "/t/a/table-outdoor-coffee_hero.jpg",
+      "/t/a/table-outdoor-coffee_hero.png",
       "/t/a/table-outdoor-coffee_inhabited.jpg",
       "/t/a/table-outdoor-coffee_lifestyle.jpg",
       "/t/a/table-outdoor-coffee_detail.jpg"
@@ -1271,9 +1271,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "More/Outdoor/Tables",
-    "image": "/t/a/table-outdoor-dining_hero.jpg",
+    "image": "/t/a/table-outdoor-dining_hero.png",
     "images": [
-      "/t/a/table-outdoor-dining_hero.jpg",
+      "/t/a/table-outdoor-dining_hero.png",
       "/t/a/table-outdoor-dining_inhabited.jpg",
       "/t/a/table-outdoor-dining_lifestyle.jpg",
       "/t/a/table-outdoor-dining_detail.jpg"
@@ -1286,9 +1286,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "More/Outdoor/Tables",
-    "image": "/t/a/table-outdoor-side_hero.jpg",
+    "image": "/t/a/table-outdoor-side_hero.png",
     "images": [
-      "/t/a/table-outdoor-side_hero.jpg",
+      "/t/a/table-outdoor-side_hero.png",
       "/t/a/table-outdoor-side_inhabited.jpg",
       "/t/a/table-outdoor-side_lifestyle.jpg",
       "/t/a/table-outdoor-side_detail.jpg"
@@ -1301,9 +1301,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Tables",
-    "image": "/t/a/table-oval-coffee_hero.jpg",
+    "image": "/t/a/table-oval-coffee_hero.png",
     "images": [
-      "/t/a/table-oval-coffee_hero.jpg",
+      "/t/a/table-oval-coffee_hero.png",
       "/t/a/table-oval-coffee_inhabited.jpg",
       "/t/a/table-oval-coffee_lifestyle.jpg",
       "/t/a/table-oval-coffee_detail.jpg"
@@ -1316,9 +1316,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Dining/Tableware",
-    "image": "/t/a/table-runner-linen_hero.jpg",
+    "image": "/t/a/table-runner-linen_hero.png",
     "images": [
-      "/t/a/table-runner-linen_hero.jpg",
+      "/t/a/table-runner-linen_hero.png",
       "/t/a/table-runner-linen_inhabited.jpg",
       "/t/a/table-runner-linen_lifestyle.jpg",
       "/t/a/table-runner-linen_detail.jpg"
@@ -1331,9 +1331,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Tables",
-    "image": "/t/a/table-side-terrazzo_hero.jpg",
+    "image": "/t/a/table-side-terrazzo_hero.png",
     "images": [
-      "/t/a/table-side-terrazzo_hero.jpg",
+      "/t/a/table-side-terrazzo_hero.png",
       "/t/a/table-side-terrazzo_inhabited.jpg",
       "/t/a/table-side-terrazzo_lifestyle.jpg",
       "/t/a/table-side-terrazzo_detail.jpg"
@@ -1346,9 +1346,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Storage",
-    "image": "/t/a/tambour-credenza_hero.jpg",
+    "image": "/t/a/tambour-credenza_hero.png",
     "images": [
-      "/t/a/tambour-credenza_hero.jpg",
+      "/t/a/tambour-credenza_hero.png",
       "/t/a/tambour-credenza_inhabited.jpg",
       "/t/a/tambour-credenza_lifestyle.jpg",
       "/t/a/tambour-credenza_detail.jpg"
@@ -1361,9 +1361,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Living Room/Textiles",
-    "image": "/t/h/throw-chunky-knit_hero.jpg",
+    "image": "/t/h/throw-chunky-knit_hero.png",
     "images": [
-      "/t/h/throw-chunky-knit_hero.jpg",
+      "/t/h/throw-chunky-knit_hero.png",
       "/t/h/throw-chunky-knit_inhabited.jpg",
       "/t/h/throw-chunky-knit_lifestyle.jpg",
       "/t/h/throw-chunky-knit_detail.jpg"
@@ -1376,9 +1376,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Accessories/Textiles",
-    "image": "/t/h/throw-mohair_hero.jpg",
+    "image": "/t/h/throw-mohair_hero.png",
     "images": [
-      "/t/h/throw-mohair_hero.jpg",
+      "/t/h/throw-mohair_hero.png",
       "/t/h/throw-mohair_inhabited.jpg",
       "/t/h/throw-mohair_lifestyle.jpg",
       "/t/h/throw-mohair_detail.jpg"
@@ -1391,9 +1391,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Accessories/Objects",
-    "image": "/t/r/tray-brass_hero.jpg",
+    "image": "/t/r/tray-brass_hero.png",
     "images": [
-      "/t/r/tray-brass_hero.jpg",
+      "/t/r/tray-brass_hero.png",
       "/t/r/tray-brass_inhabited.jpg",
       "/t/r/tray-brass_lifestyle.jpg",
       "/t/r/tray-brass_detail.jpg"
@@ -1406,9 +1406,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Accessories/Vases & Vessels",
-    "image": "/v/a/vase-ceramic-set_hero.jpg",
+    "image": "/v/a/vase-ceramic-set_hero.png",
     "images": [
-      "/v/a/vase-ceramic-set_hero.jpg",
+      "/v/a/vase-ceramic-set_hero.png",
       "/v/a/vase-ceramic-set_inhabited.jpg",
       "/v/a/vase-ceramic-set_lifestyle.jpg",
       "/v/a/vase-ceramic-set_detail.jpg"
@@ -1421,9 +1421,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Accessories/Vases & Vessels",
-    "image": "/v/a/vase-smoked-glass_hero.jpg",
+    "image": "/v/a/vase-smoked-glass_hero.png",
     "images": [
-      "/v/a/vase-smoked-glass_hero.jpg",
+      "/v/a/vase-smoked-glass_hero.png",
       "/v/a/vase-smoked-glass_inhabited.jpg",
       "/v/a/vase-smoked-glass_lifestyle.jpg",
       "/v/a/vase-smoked-glass_detail.jpg"
@@ -1436,9 +1436,9 @@
     "type": "simple",
     "department": "Furniture",
     "category": "Accessories/Wall Decor",
-    "image": "/w/a/wall-hanging-textile_hero.jpg",
+    "image": "/w/a/wall-hanging-textile_hero.png",
     "images": [
-      "/w/a/wall-hanging-textile_hero.jpg",
+      "/w/a/wall-hanging-textile_hero.png",
       "/w/a/wall-hanging-textile_inhabited.jpg",
       "/w/a/wall-hanging-textile_lifestyle.jpg",
       "/w/a/wall-hanging-textile_detail.jpg"
@@ -1451,9 +1451,9 @@
     "type": "configurable",
     "department": "Furniture",
     "category": "Living Room/Seating",
-    "image": "/c/h/chair-vila_hero.jpg",
+    "image": "/c/h/chair-vila_hero.png",
     "images": [
-      "/c/h/chair-vila_hero.jpg"
+      "/c/h/chair-vila_hero.png"
     ]
   },
   {
@@ -1463,9 +1463,9 @@
     "type": "configurable",
     "department": "Furniture",
     "category": "Bedroom/Textiles",
-    "image": "/b/e/bedding-linen_hero.jpg",
+    "image": "/b/e/bedding-linen_hero.png",
     "images": [
-      "/b/e/bedding-linen_hero.jpg"
+      "/b/e/bedding-linen_hero.png"
     ]
   },
   {
@@ -1475,9 +1475,9 @@
     "type": "configurable",
     "department": "Furniture",
     "category": "Bedroom/Beds",
-    "image": "/b/e/bed-haven_hero.jpg",
+    "image": "/b/e/bed-haven_hero.png",
     "images": [
-      "/b/e/bed-haven_hero.jpg"
+      "/b/e/bed-haven_hero.png"
     ]
   },
   {
@@ -1487,9 +1487,9 @@
     "type": "configurable",
     "department": "Furniture",
     "category": "Accessories/Textiles",
-    "image": "/c/u/cushion-boucle_hero.jpg",
+    "image": "/c/u/cushion-boucle_hero.png",
     "images": [
-      "/c/u/cushion-boucle_hero.jpg",
+      "/c/u/cushion-boucle_hero.png",
       "/c/u/cushion-boucle_detail.jpg"
     ]
   },
@@ -1500,9 +1500,9 @@
     "type": "configurable",
     "department": "Furniture",
     "category": "Dining/Seating",
-    "image": "/c/h/chair-mjuk_hero.jpg",
+    "image": "/c/h/chair-mjuk_hero.png",
     "images": [
-      "/c/h/chair-mjuk_hero.jpg",
+      "/c/h/chair-mjuk_hero.png",
       "/c/h/chair-mjuk_lifestyle.jpg",
       "/c/h/chair-mjuk_detail.jpg",
       "/c/h/chair-mjuk_inhabited.jpg"
@@ -1515,9 +1515,9 @@
     "type": "configurable",
     "department": "Furniture",
     "category": "Dining/Tables",
-    "image": "/t/a/table-ovale_hero.jpg",
+    "image": "/t/a/table-ovale_hero.png",
     "images": [
-      "/t/a/table-ovale_hero.jpg"
+      "/t/a/table-ovale_hero.png"
     ]
   },
   {
@@ -1539,9 +1539,9 @@
     "type": "configurable",
     "department": "Furniture",
     "category": "Living Room/Tables",
-    "image": "/t/a/table-side-nook_hero.jpg",
+    "image": "/t/a/table-side-nook_hero.png",
     "images": [
-      "/t/a/table-side-nook_hero.jpg"
+      "/t/a/table-side-nook_hero.png"
     ]
   },
   {
@@ -1551,9 +1551,9 @@
     "type": "configurable",
     "department": "Furniture",
     "category": "Living Room/Seating",
-    "image": "/s/o/sofa-meridian_hero.jpg",
+    "image": "/s/o/sofa-meridian_hero.png",
     "images": [
-      "/s/o/sofa-meridian_hero.jpg"
+      "/s/o/sofa-meridian_hero.png"
     ]
   },
   {
@@ -1562,7 +1562,7 @@
     "type": "bundle",
     "department": "Furniture",
     "category": "Living Room",
-    "image": "/a/t/atlas-pouf_hero.jpg",
+    "image": "/a/t/atlas-pouf_hero.png",
     "price": 0.0
   },
   {
@@ -1571,7 +1571,7 @@
     "type": "grouped",
     "department": "Furniture",
     "category": "Living Room",
-    "image": "/a/t/atlas-pouf_hero.jpg",
+    "image": "/a/t/atlas-pouf_hero.png",
     "price": 0.0
   },
   {
@@ -1580,7 +1580,7 @@
     "type": "bundle",
     "department": "Furniture",
     "category": "Bedroom",
-    "image": "/b/e/bench-bedroom-bolster_hero.jpg",
+    "image": "/b/e/bench-bedroom-bolster_hero.png",
     "price": 0.0
   },
   {
@@ -1589,7 +1589,7 @@
     "type": "grouped",
     "department": "Furniture",
     "category": "Bedroom",
-    "image": "/b/e/bed-walnut-cane_hero.jpg",
+    "image": "/b/e/bed-walnut-cane_hero.png",
     "price": 0.0
   },
   {
@@ -1598,7 +1598,7 @@
     "type": "bundle",
     "department": "Furniture",
     "category": "Dining",
-    "image": "/b/e/bench-dining_hero.jpg",
+    "image": "/b/e/bench-dining_hero.png",
     "price": 0.0
   },
   {
@@ -1607,7 +1607,7 @@
     "type": "grouped",
     "department": "Furniture",
     "category": "Dining",
-    "image": "/b/e/bench-dining_hero.jpg",
+    "image": "/b/e/bench-dining_hero.png",
     "price": 0.0
   },
   {
@@ -1616,7 +1616,7 @@
     "type": "bundle",
     "department": "Furniture",
     "category": "Accessories",
-    "image": "/b/o/bookends-travertine_hero.jpg",
+    "image": "/b/o/bookends-travertine_hero.png",
     "price": 0.0
   },
   {
@@ -1625,7 +1625,7 @@
     "type": "grouped",
     "department": "Furniture",
     "category": "Accessories",
-    "image": "/b/o/bookends-travertine_hero.jpg",
+    "image": "/b/o/bookends-travertine_hero.png",
     "price": 0.0
   },
   {
@@ -1634,7 +1634,7 @@
     "type": "bundle",
     "department": "Furniture",
     "category": "Office",
-    "image": "/b/o/bookshelf-asymmetric_hero.jpg",
+    "image": "/b/o/bookshelf-asymmetric_hero.png",
     "price": 0.0
   },
   {
@@ -1643,7 +1643,7 @@
     "type": "grouped",
     "department": "Furniture",
     "category": "Office",
-    "image": "/b/o/bookshelf-asymmetric_hero.jpg",
+    "image": "/b/o/bookshelf-asymmetric_hero.png",
     "price": 0.0
   },
   {
@@ -1652,7 +1652,7 @@
     "type": "bundle",
     "department": "Furniture",
     "category": "More",
-    "image": "/c/h/chair-hanging-egg_hero.jpg",
+    "image": "/c/h/chair-hanging-egg_hero.png",
     "price": 0.0
   },
   {
@@ -1661,7 +1661,7 @@
     "type": "grouped",
     "department": "Furniture",
     "category": "More",
-    "image": "/c/h/chair-hanging-egg_hero.jpg",
+    "image": "/c/h/chair-hanging-egg_hero.png",
     "price": 0.0
   }
 ]

@@ -7,7 +7,7 @@
     "type": "configurable",
     "department": "Medicare",
     "category": "Pain & Fever/Pain Relief",
-    "image": "/m/c/mc-paracetamol-500-mg-tablets_hero-photo.jpg",
+    "image": "/m/c/mc-paracetamol-500-mg-tablets_hero-photo.png",
     "variants": [
       "10 Count",
       "30 Count",
@@ -22,7 +22,7 @@
     "type": "configurable",
     "department": "Medicare",
     "category": "Pain & Fever/Pain Relief",
-    "image": "/m/c/mc-ibuprofen-200-mg-tablets_hero-photo.jpg",
+    "image": "/m/c/mc-ibuprofen-200-mg-tablets_hero-photo.png",
     "variants": [
       "10 Count",
       "30 Count",
@@ -37,7 +37,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Pain & Fever/Pain Relief",
-    "image": "/m/c/mc-aspirin-75-mg-tablets_hero-photo.jpg"
+    "image": "/m/c/mc-aspirin-75-mg-tablets_hero-photo.png"
   },
   {
     "sku": "mc-pain-relief-gel",
@@ -47,7 +47,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Pain & Fever/Pain Relief",
-    "image": "/m/c/mc-pain-relief-gel_hero-photo.jpg"
+    "image": "/m/c/mc-pain-relief-gel_hero-photo.png"
   },
   {
     "sku": "mc-heat-patches-pack",
@@ -57,7 +57,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Pain & Fever/Pain Relief",
-    "image": "/m/c/mc-heat-patches-pack_hero-photo.jpg"
+    "image": "/m/c/mc-heat-patches-pack_hero-photo.png"
   },
   {
     "sku": "mc-migraine-relief-caplets",
@@ -67,7 +67,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Pain & Fever/Pain Relief",
-    "image": "/m/c/mc-migraine-relief-caplets_hero-photo.jpg"
+    "image": "/m/c/mc-migraine-relief-caplets_hero-photo.png"
   },
   {
     "sku": "mc-children-s-paracetamol-suspension",
@@ -77,7 +77,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Pain & Fever/Children's Medicine",
-    "image": "/m/c/mc-children-s-paracetamol-suspension_hero-photo.jpg"
+    "image": "/m/c/mc-children-s-paracetamol-suspension_hero-photo.png"
   },
   {
     "sku": "mc-children-s-ibuprofen-suspension",
@@ -87,7 +87,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Pain & Fever/Children's Medicine",
-    "image": "/m/c/mc-children-s-ibuprofen-suspension_hero-photo.jpg"
+    "image": "/m/c/mc-children-s-ibuprofen-suspension_hero-photo.png"
   },
   {
     "sku": "mc-teething-gel",
@@ -97,7 +97,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Pain & Fever/Children's Medicine",
-    "image": "/m/c/mc-teething-gel_hero-photo.jpg"
+    "image": "/m/c/mc-teething-gel_hero-photo.png"
   },
   {
     "sku": "mc-oral-rehydration-salts",
@@ -107,7 +107,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Pain & Fever/Children's Medicine",
-    "image": "/m/c/mc-oral-rehydration-salts_hero-photo.jpg"
+    "image": "/m/c/mc-oral-rehydration-salts_hero-photo.png"
   },
   {
     "sku": "mc-children-s-cough-syrup",
@@ -117,7 +117,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Pain & Fever/Children's Medicine",
-    "image": "/m/c/mc-children-s-cough-syrup_hero-photo.jpg"
+    "image": "/m/c/mc-children-s-cough-syrup_hero-photo.png"
   },
   {
     "sku": "mc-saline-nasal-drops",
@@ -127,7 +127,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Pain & Fever/Children's Medicine",
-    "image": "/m/c/mc-saline-nasal-drops_hero-photo.jpg"
+    "image": "/m/c/mc-saline-nasal-drops_hero-photo.png"
   },
   {
     "sku": "mc-cold-flu-capsules",
@@ -137,7 +137,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy/Cold & Flu",
-    "image": "/m/c/mc-cold-flu-capsules_hero-photo.jpg"
+    "image": "/m/c/mc-cold-flu-capsules_hero-photo.png"
   },
   {
     "sku": "mc-dry-cough-syrup",
@@ -147,7 +147,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy/Cold & Flu",
-    "image": "/m/c/mc-dry-cough-syrup_hero-photo.jpg"
+    "image": "/m/c/mc-dry-cough-syrup_hero-photo.png"
   },
   {
     "sku": "mc-throat-lozenges",
@@ -157,7 +157,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy/Cold & Flu",
-    "image": "/m/c/mc-throat-lozenges_hero-photo.jpg"
+    "image": "/m/c/mc-throat-lozenges_hero-photo.png"
   },
   {
     "sku": "mc-vapour-rub",
@@ -167,7 +167,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy/Cold & Flu",
-    "image": "/m/c/mc-vapour-rub_hero-photo.jpg"
+    "image": "/m/c/mc-vapour-rub_hero-photo.png"
   },
   {
     "sku": "mc-steam-inhalant-capsules",
@@ -177,7 +177,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy/Cold & Flu",
-    "image": "/m/c/mc-steam-inhalant-capsules_hero-photo.jpg"
+    "image": "/m/c/mc-steam-inhalant-capsules_hero-photo.png"
   },
   {
     "sku": "mc-nasal-decongestant-spray",
@@ -187,7 +187,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy/Cold & Flu",
-    "image": "/m/c/mc-nasal-decongestant-spray_hero-photo.jpg"
+    "image": "/m/c/mc-nasal-decongestant-spray_hero-photo.png"
   },
   {
     "sku": "mc-cetirizine-10-mg-tablets",
@@ -197,7 +197,7 @@
     "type": "configurable",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy/Allergy",
-    "image": "/m/c/mc-cetirizine-10-mg-tablets_hero-photo.jpg",
+    "image": "/m/c/mc-cetirizine-10-mg-tablets_hero-photo.png",
     "variants": [
       "10 Count",
       "30 Count",
@@ -212,7 +212,7 @@
     "type": "configurable",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy/Allergy",
-    "image": "/m/c/mc-loratadine-10-mg-tablets_hero-photo.jpg",
+    "image": "/m/c/mc-loratadine-10-mg-tablets_hero-photo.png",
     "variants": [
       "10 Count",
       "30 Count",
@@ -227,7 +227,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy/Allergy",
-    "image": "/m/c/mc-allergy-eye-drops_hero-photo.jpg"
+    "image": "/m/c/mc-allergy-eye-drops_hero-photo.png"
   },
   {
     "sku": "mc-antihistamine-cream",
@@ -237,7 +237,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy/Allergy",
-    "image": "/m/c/mc-antihistamine-cream_hero-photo.jpg"
+    "image": "/m/c/mc-antihistamine-cream_hero-photo.png"
   },
   {
     "sku": "mc-calamine-lotion",
@@ -247,7 +247,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy/Allergy",
-    "image": "/m/c/mc-calamine-lotion_hero-photo.jpg"
+    "image": "/m/c/mc-calamine-lotion_hero-photo.png"
   },
   {
     "sku": "mc-saline-nasal-rinse-kit",
@@ -257,7 +257,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy/Allergy",
-    "image": "/m/c/mc-saline-nasal-rinse-kit_hero-photo.jpg"
+    "image": "/m/c/mc-saline-nasal-rinse-kit_hero-photo.png"
   },
   {
     "sku": "mc-antacid-chewable-tablets",
@@ -267,7 +267,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Digestive Health/Digestive",
-    "image": "/m/c/mc-antacid-chewable-tablets_hero-photo.jpg"
+    "image": "/m/c/mc-antacid-chewable-tablets_hero-photo.png"
   },
   {
     "sku": "mc-digestive-enzyme-capsules",
@@ -277,7 +277,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Digestive Health/Digestive",
-    "image": "/m/c/mc-digestive-enzyme-capsules_hero-photo.jpg"
+    "image": "/m/c/mc-digestive-enzyme-capsules_hero-photo.png"
   },
   {
     "sku": "mc-fibre-supplement-powder",
@@ -287,7 +287,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Digestive Health/Digestive",
-    "image": "/m/c/mc-fibre-supplement-powder_hero-photo.jpg"
+    "image": "/m/c/mc-fibre-supplement-powder_hero-photo.png"
   },
   {
     "sku": "mc-probiotic-capsules",
@@ -297,7 +297,7 @@
     "type": "configurable",
     "department": "Medicare",
     "category": "Digestive Health/Digestive",
-    "image": "/m/c/mc-probiotic-capsules_hero-photo.jpg",
+    "image": "/m/c/mc-probiotic-capsules_hero-photo.png",
     "variants": [
       "10 Count",
       "30 Count",
@@ -312,7 +312,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Digestive Health/Digestive",
-    "image": "/m/c/mc-anti-diarrhoea-capsules_hero-photo.jpg"
+    "image": "/m/c/mc-anti-diarrhoea-capsules_hero-photo.png"
   },
   {
     "sku": "mc-gas-relief-drops",
@@ -322,7 +322,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Digestive Health/Digestive",
-    "image": "/m/c/mc-gas-relief-drops_hero-photo.jpg"
+    "image": "/m/c/mc-gas-relief-drops_hero-photo.png"
   },
   {
     "sku": "mc-vitamin-d3-1000-iu",
@@ -332,7 +332,7 @@
     "type": "configurable",
     "department": "Medicare",
     "category": "Vitamins & Supplements/Vitamins",
-    "image": "/m/c/mc-vitamin-d3-1000-iu_hero-photo.jpg",
+    "image": "/m/c/mc-vitamin-d3-1000-iu_hero-photo.png",
     "variants": [
       "10 Count",
       "30 Count",
@@ -347,7 +347,7 @@
     "type": "configurable",
     "department": "Medicare",
     "category": "Vitamins & Supplements/Vitamins",
-    "image": "/m/c/mc-vitamin-c-1000-mg_hero-photo.jpg",
+    "image": "/m/c/mc-vitamin-c-1000-mg_hero-photo.png",
     "variants": [
       "10 Count",
       "30 Count",
@@ -362,7 +362,7 @@
     "type": "configurable",
     "department": "Medicare",
     "category": "Vitamins & Supplements/Vitamins",
-    "image": "/m/c/mc-multivitamin-daily_hero-photo.jpg",
+    "image": "/m/c/mc-multivitamin-daily_hero-photo.png",
     "variants": [
       "10 Count",
       "30 Count",
@@ -377,7 +377,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Vitamins & Supplements/Vitamins",
-    "image": "/m/c/mc-vitamin-b12_hero-photo.jpg"
+    "image": "/m/c/mc-vitamin-b12_hero-photo.png"
   },
   {
     "sku": "mc-kids-multivitamin-gummies",
@@ -387,7 +387,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Vitamins & Supplements/Vitamins",
-    "image": "/m/c/mc-kids-multivitamin-gummies_hero-photo.jpg"
+    "image": "/m/c/mc-kids-multivitamin-gummies_hero-photo.png"
   },
   {
     "sku": "mc-iron-folic-acid",
@@ -397,7 +397,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Vitamins & Supplements/Vitamins",
-    "image": "/m/c/mc-iron-folic-acid_hero-photo.jpg"
+    "image": "/m/c/mc-iron-folic-acid_hero-photo.png"
   },
   {
     "sku": "mc-omega-3-fish-oil",
@@ -407,7 +407,7 @@
     "type": "configurable",
     "department": "Medicare",
     "category": "Vitamins & Supplements/Supplements",
-    "image": "/m/c/mc-omega-3-fish-oil_hero-photo.jpg",
+    "image": "/m/c/mc-omega-3-fish-oil_hero-photo.png",
     "variants": [
       "10 Count",
       "30 Count",
@@ -422,7 +422,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Vitamins & Supplements/Supplements",
-    "image": "/m/c/mc-calcium-magnesium_hero-photo.jpg"
+    "image": "/m/c/mc-calcium-magnesium_hero-photo.png"
   },
   {
     "sku": "mc-zinc-tablets",
@@ -432,7 +432,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Vitamins & Supplements/Supplements",
-    "image": "/m/c/mc-zinc-tablets_hero-photo.jpg"
+    "image": "/m/c/mc-zinc-tablets_hero-photo.png"
   },
   {
     "sku": "mc-glucosamine-joint-support",
@@ -442,7 +442,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Vitamins & Supplements/Supplements",
-    "image": "/m/c/mc-glucosamine-joint-support_hero-photo.jpg"
+    "image": "/m/c/mc-glucosamine-joint-support_hero-photo.png"
   },
   {
     "sku": "mc-biotin-hair-nails",
@@ -452,7 +452,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Vitamins & Supplements/Supplements",
-    "image": "/m/c/mc-biotin-hair-nails_hero-photo.jpg"
+    "image": "/m/c/mc-biotin-hair-nails_hero-photo.png"
   },
   {
     "sku": "mc-melatonin-sleep-aid",
@@ -462,7 +462,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Vitamins & Supplements/Supplements",
-    "image": "/m/c/mc-melatonin-sleep-aid_hero-photo.jpg"
+    "image": "/m/c/mc-melatonin-sleep-aid_hero-photo.png"
   },
   {
     "sku": "mc-antiseptic-liquid",
@@ -472,7 +472,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Skin & Wound Care/Skin & Wound",
-    "image": "/m/c/mc-antiseptic-liquid_hero-photo.jpg"
+    "image": "/m/c/mc-antiseptic-liquid_hero-photo.png"
   },
   {
     "sku": "mc-antibiotic-ointment",
@@ -482,7 +482,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Skin & Wound Care/Skin & Wound",
-    "image": "/m/c/mc-antibiotic-ointment_hero-photo.jpg"
+    "image": "/m/c/mc-antibiotic-ointment_hero-photo.png"
   },
   {
     "sku": "mc-burn-relief-gel",
@@ -492,7 +492,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Skin & Wound Care/Skin & Wound",
-    "image": "/m/c/mc-burn-relief-gel_hero-photo.jpg"
+    "image": "/m/c/mc-burn-relief-gel_hero-photo.png"
   },
   {
     "sku": "mc-antifungal-cream",
@@ -502,7 +502,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Skin & Wound Care/Skin & Wound",
-    "image": "/m/c/mc-antifungal-cream_hero-photo.jpg"
+    "image": "/m/c/mc-antifungal-cream_hero-photo.png"
   },
   {
     "sku": "mc-hydrocolloid-blister-plasters",
@@ -512,7 +512,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Skin & Wound Care/Skin & Wound",
-    "image": "/m/c/mc-hydrocolloid-blister-plasters_hero-photo.jpg"
+    "image": "/m/c/mc-hydrocolloid-blister-plasters_hero-photo.png"
   },
   {
     "sku": "mc-petroleum-jelly",
@@ -522,7 +522,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Skin & Wound Care/Skin & Wound",
-    "image": "/m/c/mc-petroleum-jelly_hero-photo.jpg"
+    "image": "/m/c/mc-petroleum-jelly_hero-photo.png"
   },
   {
     "sku": "mc-diclofenac-gel",
@@ -532,7 +532,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Pain & Fever/Muscle & Joint",
-    "image": "/m/c/mc-diclofenac-gel_hero-photo.jpg"
+    "image": "/m/c/mc-diclofenac-gel_hero-photo.png"
   },
   {
     "sku": "mc-cooling-muscle-spray",
@@ -542,7 +542,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Pain & Fever/Muscle & Joint",
-    "image": "/m/c/mc-cooling-muscle-spray_hero-photo.jpg"
+    "image": "/m/c/mc-cooling-muscle-spray_hero-photo.png"
   },
   {
     "sku": "mc-joint-support-capsules",
@@ -552,7 +552,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Pain & Fever/Muscle & Joint",
-    "image": "/m/c/mc-joint-support-capsules_hero-photo.jpg"
+    "image": "/m/c/mc-joint-support-capsules_hero-photo.png"
   },
   {
     "sku": "mc-arnica-cream",
@@ -562,7 +562,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Pain & Fever/Muscle & Joint",
-    "image": "/m/c/mc-arnica-cream_hero-photo.jpg"
+    "image": "/m/c/mc-arnica-cream_hero-photo.png"
   },
   {
     "sku": "mc-magnesium-bath-flakes",
@@ -572,7 +572,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Pain & Fever/Muscle & Joint",
-    "image": "/m/c/mc-magnesium-bath-flakes_hero-photo.jpg"
+    "image": "/m/c/mc-magnesium-bath-flakes_hero-photo.png"
   },
   {
     "sku": "mc-pain-relief-plasters",
@@ -582,7 +582,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Pain & Fever/Muscle & Joint",
-    "image": "/m/c/mc-pain-relief-plasters_hero-photo.jpg"
+    "image": "/m/c/mc-pain-relief-plasters_hero-photo.png"
   },
   {
     "sku": "mc-lubricating-eye-drops",
@@ -592,7 +592,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy/Eye & Ear",
-    "image": "/m/c/mc-lubricating-eye-drops_hero-photo.jpg"
+    "image": "/m/c/mc-lubricating-eye-drops_hero-photo.png"
   },
   {
     "sku": "mc-eye-wash-solution",
@@ -602,7 +602,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy/Eye & Ear",
-    "image": "/m/c/mc-eye-wash-solution_hero-photo.jpg"
+    "image": "/m/c/mc-eye-wash-solution_hero-photo.png"
   },
   {
     "sku": "mc-ear-wax-removal-drops",
@@ -612,7 +612,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy/Eye & Ear",
-    "image": "/m/c/mc-ear-wax-removal-drops_hero-photo.jpg"
+    "image": "/m/c/mc-ear-wax-removal-drops_hero-photo.png"
   },
   {
     "sku": "mc-contact-lens-solution",
@@ -622,7 +622,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy/Eye & Ear",
-    "image": "/m/c/mc-contact-lens-solution_hero-photo.jpg"
+    "image": "/m/c/mc-contact-lens-solution_hero-photo.png"
   },
   {
     "sku": "mc-ear-bulb-syringe",
@@ -632,7 +632,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy/Eye & Ear",
-    "image": "/m/c/mc-ear-bulb-syringe_hero-photo.jpg"
+    "image": "/m/c/mc-ear-bulb-syringe_hero-photo.png"
   },
   {
     "sku": "mc-eye-lid-wipes",
@@ -642,7 +642,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy/Eye & Ear",
-    "image": "/m/c/mc-eye-lid-wipes_hero-photo.jpg"
+    "image": "/m/c/mc-eye-lid-wipes_hero-photo.png"
   },
   {
     "sku": "mc-mouth-ulcer-gel",
@@ -652,7 +652,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Digestive Health/Oral Care",
-    "image": "/m/c/mc-mouth-ulcer-gel_hero-photo.jpg"
+    "image": "/m/c/mc-mouth-ulcer-gel_hero-photo.png"
   },
   {
     "sku": "mc-antiseptic-mouthwash",
@@ -662,7 +662,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Digestive Health/Oral Care",
-    "image": "/m/c/mc-antiseptic-mouthwash_hero-photo.jpg"
+    "image": "/m/c/mc-antiseptic-mouthwash_hero-photo.png"
   },
   {
     "sku": "mc-sensitive-toothpaste",
@@ -672,7 +672,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Digestive Health/Oral Care",
-    "image": "/m/c/mc-sensitive-toothpaste_hero-photo.jpg"
+    "image": "/m/c/mc-sensitive-toothpaste_hero-photo.png"
   },
   {
     "sku": "mc-interdental-brushes",
@@ -682,7 +682,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Digestive Health/Oral Care",
-    "image": "/m/c/mc-interdental-brushes_hero-photo.jpg"
+    "image": "/m/c/mc-interdental-brushes_hero-photo.png"
   },
   {
     "sku": "mc-dental-floss",
@@ -692,7 +692,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Digestive Health/Oral Care",
-    "image": "/m/c/mc-dental-floss_hero-photo.jpg"
+    "image": "/m/c/mc-dental-floss_hero-photo.png"
   },
   {
     "sku": "mc-dry-mouth-spray",
@@ -702,7 +702,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Digestive Health/Oral Care",
-    "image": "/m/c/mc-dry-mouth-spray_hero-photo.jpg"
+    "image": "/m/c/mc-dry-mouth-spray_hero-photo.png"
   },
   {
     "sku": "mc-ashwagandha-capsules",
@@ -712,7 +712,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Vitamins & Supplements/Herbal & Ayurveda",
-    "image": "/m/c/mc-ashwagandha-capsules_hero-photo.jpg"
+    "image": "/m/c/mc-ashwagandha-capsules_hero-photo.png"
   },
   {
     "sku": "mc-turmeric-curcumin",
@@ -722,7 +722,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Vitamins & Supplements/Herbal & Ayurveda",
-    "image": "/m/c/mc-turmeric-curcumin_hero-photo.jpg"
+    "image": "/m/c/mc-turmeric-curcumin_hero-photo.png"
   },
   {
     "sku": "mc-triphala-tablets",
@@ -732,7 +732,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Vitamins & Supplements/Herbal & Ayurveda",
-    "image": "/m/c/mc-triphala-tablets_hero-photo.jpg"
+    "image": "/m/c/mc-triphala-tablets_hero-photo.png"
   },
   {
     "sku": "mc-giloy-tablets",
@@ -742,7 +742,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Vitamins & Supplements/Herbal & Ayurveda",
-    "image": "/m/c/mc-giloy-tablets_hero-photo.jpg"
+    "image": "/m/c/mc-giloy-tablets_hero-photo.png"
   },
   {
     "sku": "mc-chyawanprash",
@@ -752,7 +752,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Vitamins & Supplements/Herbal & Ayurveda",
-    "image": "/m/c/mc-chyawanprash_hero-photo.jpg"
+    "image": "/m/c/mc-chyawanprash_hero-photo.png"
   },
   {
     "sku": "mc-tulsi-drops",
@@ -762,7 +762,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Vitamins & Supplements/Herbal & Ayurveda",
-    "image": "/m/c/mc-tulsi-drops_hero-photo.jpg"
+    "image": "/m/c/mc-tulsi-drops_hero-photo.png"
   },
   {
     "sku": "mc-fragrance-free-moisturising-cream",
@@ -772,7 +772,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Skin & Wound Care/Dermatology",
-    "image": "/m/c/mc-fragrance-free-moisturising-cream_hero-photo.jpg"
+    "image": "/m/c/mc-fragrance-free-moisturising-cream_hero-photo.png"
   },
   {
     "sku": "mc-hydrocortisone-1-cream",
@@ -782,7 +782,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Skin & Wound Care/Dermatology",
-    "image": "/m/c/mc-hydrocortisone-1-cream_hero-photo.jpg"
+    "image": "/m/c/mc-hydrocortisone-1-cream_hero-photo.png"
   },
   {
     "sku": "mc-anti-dandruff-shampoo",
@@ -792,7 +792,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Skin & Wound Care/Dermatology",
-    "image": "/m/c/mc-anti-dandruff-shampoo_hero-photo.jpg"
+    "image": "/m/c/mc-anti-dandruff-shampoo_hero-photo.png"
   },
   {
     "sku": "mc-wart-removal-gel",
@@ -802,7 +802,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Skin & Wound Care/Dermatology",
-    "image": "/m/c/mc-wart-removal-gel_hero-photo.jpg"
+    "image": "/m/c/mc-wart-removal-gel_hero-photo.png"
   },
   {
     "sku": "mc-acne-spot-treatment",
@@ -812,7 +812,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Skin & Wound Care/Dermatology",
-    "image": "/m/c/mc-acne-spot-treatment_hero-photo.jpg"
+    "image": "/m/c/mc-acne-spot-treatment_hero-photo.png"
   },
   {
     "sku": "mc-urea-foot-cream",
@@ -822,7 +822,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Skin & Wound Care/Dermatology",
-    "image": "/m/c/mc-urea-foot-cream_hero-photo.jpg"
+    "image": "/m/c/mc-urea-foot-cream_hero-photo.png"
   },
   {
     "sku": "mc-glucose-test-strips-50",
@@ -832,7 +832,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Diabetes & Heart/Diabetes Care",
-    "image": "/m/c/mc-glucose-test-strips-50_hero-photo.jpg"
+    "image": "/m/c/mc-glucose-test-strips-50_hero-photo.png"
   },
   {
     "sku": "mc-lancets-100-pack",
@@ -842,7 +842,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Diabetes & Heart/Diabetes Care",
-    "image": "/m/c/mc-lancets-100-pack_hero-photo.jpg"
+    "image": "/m/c/mc-lancets-100-pack_hero-photo.png"
   },
   {
     "sku": "mc-glucose-tablets",
@@ -852,7 +852,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Diabetes & Heart/Diabetes Care",
-    "image": "/m/c/mc-glucose-tablets_hero-photo.jpg"
+    "image": "/m/c/mc-glucose-tablets_hero-photo.png"
   },
   {
     "sku": "mc-sugar-free-sweetener",
@@ -862,7 +862,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Diabetes & Heart/Diabetes Care",
-    "image": "/m/c/mc-sugar-free-sweetener_hero-photo.jpg"
+    "image": "/m/c/mc-sugar-free-sweetener_hero-photo.png"
   },
   {
     "sku": "mc-diabetic-socks",
@@ -872,7 +872,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Diabetes & Heart/Diabetes Care",
-    "image": "/m/c/mc-diabetic-socks_hero-photo.jpg"
+    "image": "/m/c/mc-diabetic-socks_hero-photo.png"
   },
   {
     "sku": "mc-insulin-cooling-wallet",
@@ -882,7 +882,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Diabetes & Heart/Diabetes Care",
-    "image": "/m/c/mc-insulin-cooling-wallet_hero-photo.jpg"
+    "image": "/m/c/mc-insulin-cooling-wallet_hero-photo.png"
   },
   {
     "sku": "mc-coenzyme-q10",
@@ -892,7 +892,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Diabetes & Heart/Heart & BP",
-    "image": "/m/c/mc-coenzyme-q10_hero-photo.jpg"
+    "image": "/m/c/mc-coenzyme-q10_hero-photo.png"
   },
   {
     "sku": "mc-garlic-capsules",
@@ -902,7 +902,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Diabetes & Heart/Heart & BP",
-    "image": "/m/c/mc-garlic-capsules_hero-photo.jpg"
+    "image": "/m/c/mc-garlic-capsules_hero-photo.png"
   },
   {
     "sku": "mc-low-sodium-salt",
@@ -912,7 +912,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Diabetes & Heart/Heart & BP",
-    "image": "/m/c/mc-low-sodium-salt_hero-photo.jpg"
+    "image": "/m/c/mc-low-sodium-salt_hero-photo.png"
   },
   {
     "sku": "mc-pill-reminder-box",
@@ -922,7 +922,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Diabetes & Heart/Heart & BP",
-    "image": "/m/c/mc-pill-reminder-box_hero-photo.jpg"
+    "image": "/m/c/mc-pill-reminder-box_hero-photo.png"
   },
   {
     "sku": "mc-bp-log-book",
@@ -932,7 +932,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Diabetes & Heart/Heart & BP",
-    "image": "/m/c/mc-bp-log-book_hero-photo.jpg"
+    "image": "/m/c/mc-bp-log-book_hero-photo.png"
   },
   {
     "sku": "mc-psyllium-husk",
@@ -942,7 +942,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Diabetes & Heart/Heart & BP",
-    "image": "/m/c/mc-psyllium-husk_hero-photo.jpg"
+    "image": "/m/c/mc-psyllium-husk_hero-photo.png"
   },
   {
     "sku": "mc-pregnancy-test-kit",
@@ -952,7 +952,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Family Planning & Tests/Tests",
-    "image": "/m/c/mc-pregnancy-test-kit_hero-photo.jpg"
+    "image": "/m/c/mc-pregnancy-test-kit_hero-photo.png"
   },
   {
     "sku": "mc-ovulation-test-strips",
@@ -962,7 +962,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Family Planning & Tests/Tests",
-    "image": "/m/c/mc-ovulation-test-strips_hero-photo.jpg"
+    "image": "/m/c/mc-ovulation-test-strips_hero-photo.png"
   },
   {
     "sku": "mc-rapid-antigen-test",
@@ -972,7 +972,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Family Planning & Tests/Tests",
-    "image": "/m/c/mc-rapid-antigen-test_hero-photo.jpg"
+    "image": "/m/c/mc-rapid-antigen-test_hero-photo.png"
   },
   {
     "sku": "mc-urine-test-strips",
@@ -982,7 +982,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Family Planning & Tests/Tests",
-    "image": "/m/c/mc-urine-test-strips_hero-photo.jpg"
+    "image": "/m/c/mc-urine-test-strips_hero-photo.png"
   },
   {
     "sku": "mc-cholesterol-test-kit",
@@ -992,7 +992,7 @@
     "type": "simple",
     "department": "Medicare",
     "category": "Family Planning & Tests/Tests",
-    "image": "/m/c/mc-cholesterol-test-kit_hero-photo.jpg"
+    "image": "/m/c/mc-cholesterol-test-kit_hero-photo.png"
   },
   {
     "sku": "mc-prenatal-vitamins",
@@ -1002,7 +1002,7 @@
     "type": "configurable",
     "department": "Medicare",
     "category": "Family Planning & Tests/Tests",
-    "image": "/m/c/mc-prenatal-vitamins_hero-photo.jpg",
+    "image": "/m/c/mc-prenatal-vitamins_hero-photo.png",
     "variants": [
       "10 Count",
       "30 Count",
@@ -1015,7 +1015,7 @@
     "type": "bundle",
     "department": "Medicare",
     "category": "Pain & Fever",
-    "image": "/m/c/mc-aspirin-75-mg-tablets_hero-photo.jpg",
+    "image": "/m/c/mc-aspirin-75-mg-tablets_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1024,7 +1024,7 @@
     "type": "grouped",
     "department": "Medicare",
     "category": "Pain & Fever",
-    "image": "/m/c/mc-aspirin-75-mg-tablets_hero-photo.jpg",
+    "image": "/m/c/mc-aspirin-75-mg-tablets_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1033,7 +1033,7 @@
     "type": "bundle",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy",
-    "image": "/m/c/mc-cold-flu-capsules_hero-photo.jpg",
+    "image": "/m/c/mc-cold-flu-capsules_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1042,7 +1042,7 @@
     "type": "grouped",
     "department": "Medicare",
     "category": "Cold, Cough & Allergy",
-    "image": "/m/c/mc-cold-flu-capsules_hero-photo.jpg",
+    "image": "/m/c/mc-cold-flu-capsules_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1051,7 +1051,7 @@
     "type": "bundle",
     "department": "Medicare",
     "category": "Digestive Health",
-    "image": "/m/c/mc-antacid-chewable-tablets_hero-photo.jpg",
+    "image": "/m/c/mc-antacid-chewable-tablets_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1060,7 +1060,7 @@
     "type": "grouped",
     "department": "Medicare",
     "category": "Digestive Health",
-    "image": "/m/c/mc-antacid-chewable-tablets_hero-photo.jpg",
+    "image": "/m/c/mc-antacid-chewable-tablets_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1069,7 +1069,7 @@
     "type": "bundle",
     "department": "Medicare",
     "category": "Vitamins & Supplements",
-    "image": "/m/c/mc-vitamin-b12_hero-photo.jpg",
+    "image": "/m/c/mc-vitamin-b12_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1078,7 +1078,7 @@
     "type": "grouped",
     "department": "Medicare",
     "category": "Vitamins & Supplements",
-    "image": "/m/c/mc-vitamin-b12_hero-photo.jpg",
+    "image": "/m/c/mc-vitamin-b12_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1087,7 +1087,7 @@
     "type": "bundle",
     "department": "Medicare",
     "category": "Skin & Wound Care",
-    "image": "/m/c/mc-antiseptic-liquid_hero-photo.jpg",
+    "image": "/m/c/mc-antiseptic-liquid_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1096,7 +1096,7 @@
     "type": "grouped",
     "department": "Medicare",
     "category": "Skin & Wound Care",
-    "image": "/m/c/mc-antiseptic-liquid_hero-photo.jpg",
+    "image": "/m/c/mc-antiseptic-liquid_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1105,7 +1105,7 @@
     "type": "bundle",
     "department": "Medicare",
     "category": "Diabetes & Heart",
-    "image": "/m/c/mc-glucose-test-strips-50_hero-photo.jpg",
+    "image": "/m/c/mc-glucose-test-strips-50_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1114,7 +1114,7 @@
     "type": "grouped",
     "department": "Medicare",
     "category": "Diabetes & Heart",
-    "image": "/m/c/mc-glucose-test-strips-50_hero-photo.jpg",
+    "image": "/m/c/mc-glucose-test-strips-50_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1123,7 +1123,7 @@
     "type": "bundle",
     "department": "Medicare",
     "category": "Family Planning & Tests",
-    "image": "/m/c/mc-pregnancy-test-kit_hero-photo.jpg",
+    "image": "/m/c/mc-pregnancy-test-kit_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1132,7 +1132,7 @@
     "type": "grouped",
     "department": "Medicare",
     "category": "Family Planning & Tests",
-    "image": "/m/c/mc-pregnancy-test-kit_hero-photo.jpg",
+    "image": "/m/c/mc-pregnancy-test-kit_hero-photo.png",
     "price": 0.0
   }
 ]

@@ -7,7 +7,7 @@
     "type": "configurable",
     "department": "Cosmetics",
     "category": "Makeup/Face",
-    "image": "/c/o/co-liquid-foundation_hero-photo.jpg",
+    "image": "/c/o/co-liquid-foundation_hero-photo.png",
     "variants": [
       "Light",
       "Medium",
@@ -22,7 +22,7 @@
     "type": "configurable",
     "department": "Cosmetics",
     "category": "Makeup/Face",
-    "image": "/c/o/co-concealer-wand_hero-photo.jpg",
+    "image": "/c/o/co-concealer-wand_hero-photo.png",
     "variants": [
       "Light",
       "Medium",
@@ -37,7 +37,7 @@
     "type": "configurable",
     "department": "Cosmetics",
     "category": "Makeup/Face",
-    "image": "/c/o/co-pressed-powder-compact_hero-photo.jpg",
+    "image": "/c/o/co-pressed-powder-compact_hero-photo.png",
     "variants": [
       "Light",
       "Medium",
@@ -52,7 +52,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Face",
-    "image": "/c/o/co-cream-blush-stick_hero-photo.jpg"
+    "image": "/c/o/co-cream-blush-stick_hero-photo.png"
   },
   {
     "sku": "co-highlighter-palette",
@@ -62,7 +62,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Face",
-    "image": "/c/o/co-highlighter-palette_hero-photo.jpg"
+    "image": "/c/o/co-highlighter-palette_hero-photo.png"
   },
   {
     "sku": "co-setting-spray",
@@ -72,7 +72,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Face",
-    "image": "/c/o/co-setting-spray_hero-photo.jpg"
+    "image": "/c/o/co-setting-spray_hero-photo.png"
   },
   {
     "sku": "co-volumizing-mascara",
@@ -82,7 +82,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Eyes",
-    "image": "/c/o/co-volumizing-mascara_hero-photo.jpg"
+    "image": "/c/o/co-volumizing-mascara_hero-photo.png"
   },
   {
     "sku": "co-gel-eyeliner-pencil",
@@ -92,7 +92,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Eyes",
-    "image": "/c/o/co-gel-eyeliner-pencil_hero-photo.jpg"
+    "image": "/c/o/co-gel-eyeliner-pencil_hero-photo.png"
   },
   {
     "sku": "co-neutral-eyeshadow-palette",
@@ -102,7 +102,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Eyes",
-    "image": "/c/o/co-neutral-eyeshadow-palette_hero-photo.jpg"
+    "image": "/c/o/co-neutral-eyeshadow-palette_hero-photo.png"
   },
   {
     "sku": "co-brow-pencil",
@@ -112,7 +112,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Eyes",
-    "image": "/c/o/co-brow-pencil_hero-photo.jpg"
+    "image": "/c/o/co-brow-pencil_hero-photo.png"
   },
   {
     "sku": "co-liquid-eyeliner-pen",
@@ -122,7 +122,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Eyes",
-    "image": "/c/o/co-liquid-eyeliner-pen_hero-photo.jpg"
+    "image": "/c/o/co-liquid-eyeliner-pen_hero-photo.png"
   },
   {
     "sku": "co-kajal-kohl-stick",
@@ -132,7 +132,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Eyes",
-    "image": "/c/o/co-kajal-kohl-stick_hero-photo.jpg"
+    "image": "/c/o/co-kajal-kohl-stick_hero-photo.png"
   },
   {
     "sku": "co-matte-lipstick",
@@ -142,7 +142,7 @@
     "type": "configurable",
     "department": "Cosmetics",
     "category": "Makeup/Lips",
-    "image": "/c/o/co-matte-lipstick_hero-photo.jpg",
+    "image": "/c/o/co-matte-lipstick_hero-photo.png",
     "variants": [
       "Nude",
       "Rose",
@@ -157,7 +157,7 @@
     "type": "configurable",
     "department": "Cosmetics",
     "category": "Makeup/Lips",
-    "image": "/c/o/co-lip-gloss_hero-photo.jpg",
+    "image": "/c/o/co-lip-gloss_hero-photo.png",
     "variants": [
       "Nude",
       "Rose",
@@ -172,7 +172,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Lips",
-    "image": "/c/o/co-lip-liner-pencil_hero-photo.jpg"
+    "image": "/c/o/co-lip-liner-pencil_hero-photo.png"
   },
   {
     "sku": "co-tinted-lip-balm",
@@ -182,7 +182,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Lips",
-    "image": "/c/o/co-tinted-lip-balm_hero-photo.jpg"
+    "image": "/c/o/co-tinted-lip-balm_hero-photo.png"
   },
   {
     "sku": "co-liquid-lip-colour",
@@ -192,7 +192,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Lips",
-    "image": "/c/o/co-liquid-lip-colour_hero-photo.jpg"
+    "image": "/c/o/co-liquid-lip-colour_hero-photo.png"
   },
   {
     "sku": "co-lip-scrub",
@@ -202,7 +202,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Lips",
-    "image": "/c/o/co-lip-scrub_hero-photo.jpg"
+    "image": "/c/o/co-lip-scrub_hero-photo.png"
   },
   {
     "sku": "co-gentle-foaming-cleanser",
@@ -212,7 +212,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Cleansers & Toners",
-    "image": "/c/o/co-gentle-foaming-cleanser_hero-photo.jpg"
+    "image": "/c/o/co-gentle-foaming-cleanser_hero-photo.png"
   },
   {
     "sku": "co-micellar-water",
@@ -222,7 +222,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Cleansers & Toners",
-    "image": "/c/o/co-micellar-water_hero-photo.jpg"
+    "image": "/c/o/co-micellar-water_hero-photo.png"
   },
   {
     "sku": "co-hydrating-toner",
@@ -232,7 +232,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Cleansers & Toners",
-    "image": "/c/o/co-hydrating-toner_hero-photo.jpg"
+    "image": "/c/o/co-hydrating-toner_hero-photo.png"
   },
   {
     "sku": "co-clay-face-mask",
@@ -242,7 +242,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Cleansers & Toners",
-    "image": "/c/o/co-clay-face-mask_hero-photo.jpg"
+    "image": "/c/o/co-clay-face-mask_hero-photo.png"
   },
   {
     "sku": "co-exfoliating-face-scrub",
@@ -252,7 +252,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Cleansers & Toners",
-    "image": "/c/o/co-exfoliating-face-scrub_hero-photo.jpg"
+    "image": "/c/o/co-exfoliating-face-scrub_hero-photo.png"
   },
   {
     "sku": "co-makeup-remover-pads",
@@ -262,7 +262,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Cleansers & Toners",
-    "image": "/c/o/co-makeup-remover-pads_hero-photo.jpg"
+    "image": "/c/o/co-makeup-remover-pads_hero-photo.png"
   },
   {
     "sku": "co-vitamin-c-serum",
@@ -272,7 +272,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Serums & Moisturisers",
-    "image": "/c/o/co-vitamin-c-serum_hero-photo.jpg"
+    "image": "/c/o/co-vitamin-c-serum_hero-photo.png"
   },
   {
     "sku": "co-hyaluronic-acid-serum",
@@ -282,7 +282,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Serums & Moisturisers",
-    "image": "/c/o/co-hyaluronic-acid-serum_hero-photo.jpg"
+    "image": "/c/o/co-hyaluronic-acid-serum_hero-photo.png"
   },
   {
     "sku": "co-daily-moisturiser-spf-30",
@@ -292,7 +292,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Serums & Moisturisers",
-    "image": "/c/o/co-daily-moisturiser-spf-30_hero-photo.jpg"
+    "image": "/c/o/co-daily-moisturiser-spf-30_hero-photo.png"
   },
   {
     "sku": "co-night-repair-cream",
@@ -302,7 +302,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Serums & Moisturisers",
-    "image": "/c/o/co-night-repair-cream_hero-photo.jpg"
+    "image": "/c/o/co-night-repair-cream_hero-photo.png"
   },
   {
     "sku": "co-eye-cream",
@@ -312,7 +312,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Serums & Moisturisers",
-    "image": "/c/o/co-eye-cream_hero-photo.jpg"
+    "image": "/c/o/co-eye-cream_hero-photo.png"
   },
   {
     "sku": "co-sheet-masks-pack",
@@ -322,7 +322,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Serums & Moisturisers",
-    "image": "/c/o/co-sheet-masks-pack_hero-photo.jpg"
+    "image": "/c/o/co-sheet-masks-pack_hero-photo.png"
   },
   {
     "sku": "co-argan-oil-shampoo",
@@ -332,7 +332,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Haircare/Hair",
-    "image": "/c/o/co-argan-oil-shampoo_hero-photo.jpg"
+    "image": "/c/o/co-argan-oil-shampoo_hero-photo.png"
   },
   {
     "sku": "co-repair-conditioner",
@@ -342,7 +342,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Haircare/Hair",
-    "image": "/c/o/co-repair-conditioner_hero-photo.jpg"
+    "image": "/c/o/co-repair-conditioner_hero-photo.png"
   },
   {
     "sku": "co-hair-serum",
@@ -352,7 +352,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Haircare/Hair",
-    "image": "/c/o/co-hair-serum_hero-photo.jpg"
+    "image": "/c/o/co-hair-serum_hero-photo.png"
   },
   {
     "sku": "co-deep-hair-mask",
@@ -362,7 +362,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Haircare/Hair",
-    "image": "/c/o/co-deep-hair-mask_hero-photo.jpg"
+    "image": "/c/o/co-deep-hair-mask_hero-photo.png"
   },
   {
     "sku": "co-dry-shampoo",
@@ -372,7 +372,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Haircare/Hair",
-    "image": "/c/o/co-dry-shampoo_hero-photo.jpg"
+    "image": "/c/o/co-dry-shampoo_hero-photo.png"
   },
   {
     "sku": "co-wooden-paddle-brush",
@@ -382,7 +382,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Haircare/Hair",
-    "image": "/c/o/co-wooden-paddle-brush_hero-photo.jpg"
+    "image": "/c/o/co-wooden-paddle-brush_hero-photo.png"
   },
   {
     "sku": "co-floral-eau-de-parfum",
@@ -392,7 +392,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Fragrance",
-    "image": "/c/o/co-floral-eau-de-parfum_hero-photo.jpg"
+    "image": "/c/o/co-floral-eau-de-parfum_hero-photo.png"
   },
   {
     "sku": "co-woody-eau-de-toilette",
@@ -402,7 +402,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Fragrance",
-    "image": "/c/o/co-woody-eau-de-toilette_hero-photo.jpg"
+    "image": "/c/o/co-woody-eau-de-toilette_hero-photo.png"
   },
   {
     "sku": "co-citrus-body-mist",
@@ -412,7 +412,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Fragrance",
-    "image": "/c/o/co-citrus-body-mist_hero-photo.jpg"
+    "image": "/c/o/co-citrus-body-mist_hero-photo.png"
   },
   {
     "sku": "co-rollerball-perfume-oil",
@@ -422,7 +422,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Fragrance",
-    "image": "/c/o/co-rollerball-perfume-oil_hero-photo.jpg"
+    "image": "/c/o/co-rollerball-perfume-oil_hero-photo.png"
   },
   {
     "sku": "co-fragrance-discovery-set",
@@ -432,7 +432,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Fragrance",
-    "image": "/c/o/co-fragrance-discovery-set_hero-photo.jpg"
+    "image": "/c/o/co-fragrance-discovery-set_hero-photo.png"
   },
   {
     "sku": "co-solid-perfume-tin",
@@ -442,7 +442,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Fragrance",
-    "image": "/c/o/co-solid-perfume-tin_hero-photo.jpg"
+    "image": "/c/o/co-solid-perfume-tin_hero-photo.png"
   },
   {
     "sku": "co-shea-body-butter",
@@ -452,7 +452,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Bath & Body",
-    "image": "/c/o/co-shea-body-butter_hero-photo.jpg"
+    "image": "/c/o/co-shea-body-butter_hero-photo.png"
   },
   {
     "sku": "co-coffee-body-scrub",
@@ -462,7 +462,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Bath & Body",
-    "image": "/c/o/co-coffee-body-scrub_hero-photo.jpg"
+    "image": "/c/o/co-coffee-body-scrub_hero-photo.png"
   },
   {
     "sku": "co-lavender-bath-salts",
@@ -472,7 +472,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Bath & Body",
-    "image": "/c/o/co-lavender-bath-salts_hero-photo.jpg"
+    "image": "/c/o/co-lavender-bath-salts_hero-photo.png"
   },
   {
     "sku": "co-moisturising-body-wash",
@@ -482,7 +482,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Bath & Body",
-    "image": "/c/o/co-moisturising-body-wash_hero-photo.jpg"
+    "image": "/c/o/co-moisturising-body-wash_hero-photo.png"
   },
   {
     "sku": "co-hand-cream-trio",
@@ -492,7 +492,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Bath & Body",
-    "image": "/c/o/co-hand-cream-trio_hero-photo.jpg"
+    "image": "/c/o/co-hand-cream-trio_hero-photo.png"
   },
   {
     "sku": "co-makeup-brush-set",
@@ -502,7 +502,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Bath & Body",
-    "image": "/c/o/co-makeup-brush-set_hero-photo.jpg"
+    "image": "/c/o/co-makeup-brush-set_hero-photo.png"
   },
   {
     "sku": "co-gel-effect-nail-polish",
@@ -512,7 +512,7 @@
     "type": "configurable",
     "department": "Cosmetics",
     "category": "Makeup/Nails",
-    "image": "/c/o/co-gel-effect-nail-polish_hero-photo.jpg",
+    "image": "/c/o/co-gel-effect-nail-polish_hero-photo.png",
     "variants": [
       "Nude",
       "Rose",
@@ -527,7 +527,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Nails",
-    "image": "/c/o/co-base-top-coat-duo_hero-photo.jpg"
+    "image": "/c/o/co-base-top-coat-duo_hero-photo.png"
   },
   {
     "sku": "co-cuticle-oil-pen",
@@ -537,7 +537,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Nails",
-    "image": "/c/o/co-cuticle-oil-pen_hero-photo.jpg"
+    "image": "/c/o/co-cuticle-oil-pen_hero-photo.png"
   },
   {
     "sku": "co-nail-file-set",
@@ -547,7 +547,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Nails",
-    "image": "/c/o/co-nail-file-set_hero-photo.jpg"
+    "image": "/c/o/co-nail-file-set_hero-photo.png"
   },
   {
     "sku": "co-press-on-nails-kit",
@@ -557,7 +557,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Nails",
-    "image": "/c/o/co-press-on-nails-kit_hero-photo.jpg"
+    "image": "/c/o/co-press-on-nails-kit_hero-photo.png"
   },
   {
     "sku": "co-nail-polish-remover",
@@ -567,7 +567,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Nails",
-    "image": "/c/o/co-nail-polish-remover_hero-photo.jpg"
+    "image": "/c/o/co-nail-polish-remover_hero-photo.png"
   },
   {
     "sku": "co-blending-sponges-set",
@@ -577,7 +577,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Tools",
-    "image": "/c/o/co-blending-sponges-set_hero-photo.jpg"
+    "image": "/c/o/co-blending-sponges-set_hero-photo.png"
   },
   {
     "sku": "co-eyelash-curler",
@@ -587,7 +587,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Tools",
-    "image": "/c/o/co-eyelash-curler_hero-photo.jpg"
+    "image": "/c/o/co-eyelash-curler_hero-photo.png"
   },
   {
     "sku": "co-vanity-led-mirror",
@@ -597,7 +597,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Tools",
-    "image": "/c/o/co-vanity-led-mirror_hero-photo.jpg"
+    "image": "/c/o/co-vanity-led-mirror_hero-photo.png"
   },
   {
     "sku": "co-makeup-bag",
@@ -607,7 +607,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Tools",
-    "image": "/c/o/co-makeup-bag_hero-photo.jpg"
+    "image": "/c/o/co-makeup-bag_hero-photo.png"
   },
   {
     "sku": "co-brush-cleaning-mat",
@@ -617,7 +617,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Tools",
-    "image": "/c/o/co-brush-cleaning-mat_hero-photo.jpg"
+    "image": "/c/o/co-brush-cleaning-mat_hero-photo.png"
   },
   {
     "sku": "co-travel-bottle-set",
@@ -627,7 +627,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Makeup/Tools",
-    "image": "/c/o/co-travel-bottle-set_hero-photo.jpg"
+    "image": "/c/o/co-travel-bottle-set_hero-photo.png"
   },
   {
     "sku": "co-sunscreen-spf-50",
@@ -637,7 +637,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Sun Care",
-    "image": "/c/o/co-sunscreen-spf-50_hero-photo.jpg"
+    "image": "/c/o/co-sunscreen-spf-50_hero-photo.png"
   },
   {
     "sku": "co-tinted-sunscreen",
@@ -647,7 +647,7 @@
     "type": "configurable",
     "department": "Cosmetics",
     "category": "Skincare/Sun Care",
-    "image": "/c/o/co-tinted-sunscreen_hero-photo.jpg",
+    "image": "/c/o/co-tinted-sunscreen_hero-photo.png",
     "variants": [
       "Light",
       "Medium",
@@ -662,7 +662,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Sun Care",
-    "image": "/c/o/co-after-sun-aloe-gel_hero-photo.jpg"
+    "image": "/c/o/co-after-sun-aloe-gel_hero-photo.png"
   },
   {
     "sku": "co-sunscreen-stick",
@@ -672,7 +672,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Sun Care",
-    "image": "/c/o/co-sunscreen-stick_hero-photo.jpg"
+    "image": "/c/o/co-sunscreen-stick_hero-photo.png"
   },
   {
     "sku": "co-self-tan-mousse",
@@ -682,7 +682,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Sun Care",
-    "image": "/c/o/co-self-tan-mousse_hero-photo.jpg"
+    "image": "/c/o/co-self-tan-mousse_hero-photo.png"
   },
   {
     "sku": "co-lip-balm-spf-15",
@@ -692,7 +692,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Sun Care",
-    "image": "/c/o/co-lip-balm-spf-15_hero-photo.jpg"
+    "image": "/c/o/co-lip-balm-spf-15_hero-photo.png"
   },
   {
     "sku": "co-beard-oil",
@@ -702,7 +702,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Men's Grooming",
-    "image": "/c/o/co-beard-oil_hero-photo.jpg"
+    "image": "/c/o/co-beard-oil_hero-photo.png"
   },
   {
     "sku": "co-shaving-cream",
@@ -712,7 +712,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Men's Grooming",
-    "image": "/c/o/co-shaving-cream_hero-photo.jpg"
+    "image": "/c/o/co-shaving-cream_hero-photo.png"
   },
   {
     "sku": "co-aftershave-balm",
@@ -722,7 +722,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Men's Grooming",
-    "image": "/c/o/co-aftershave-balm_hero-photo.jpg"
+    "image": "/c/o/co-aftershave-balm_hero-photo.png"
   },
   {
     "sku": "co-charcoal-face-wash",
@@ -732,7 +732,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Men's Grooming",
-    "image": "/c/o/co-charcoal-face-wash_hero-photo.jpg"
+    "image": "/c/o/co-charcoal-face-wash_hero-photo.png"
   },
   {
     "sku": "co-safety-razor",
@@ -742,7 +742,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Men's Grooming",
-    "image": "/c/o/co-safety-razor_hero-photo.jpg"
+    "image": "/c/o/co-safety-razor_hero-photo.png"
   },
   {
     "sku": "co-beard-comb",
@@ -752,7 +752,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Skincare/Men's Grooming",
-    "image": "/c/o/co-beard-comb_hero-photo.jpg"
+    "image": "/c/o/co-beard-comb_hero-photo.png"
   },
   {
     "sku": "co-styling-hair-wax",
@@ -762,7 +762,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Haircare/Styling",
-    "image": "/c/o/co-styling-hair-wax_hero-photo.jpg"
+    "image": "/c/o/co-styling-hair-wax_hero-photo.png"
   },
   {
     "sku": "co-heat-protect-spray",
@@ -772,7 +772,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Haircare/Styling",
-    "image": "/c/o/co-heat-protect-spray_hero-photo.jpg"
+    "image": "/c/o/co-heat-protect-spray_hero-photo.png"
   },
   {
     "sku": "co-curl-defining-cream",
@@ -782,7 +782,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Haircare/Styling",
-    "image": "/c/o/co-curl-defining-cream_hero-photo.jpg"
+    "image": "/c/o/co-curl-defining-cream_hero-photo.png"
   },
   {
     "sku": "co-volume-mousse",
@@ -792,7 +792,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Haircare/Styling",
-    "image": "/c/o/co-volume-mousse_hero-photo.jpg"
+    "image": "/c/o/co-volume-mousse_hero-photo.png"
   },
   {
     "sku": "co-flexible-hairspray",
@@ -802,7 +802,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Haircare/Styling",
-    "image": "/c/o/co-flexible-hairspray_hero-photo.jpg"
+    "image": "/c/o/co-flexible-hairspray_hero-photo.png"
   },
   {
     "sku": "co-silk-scrunchies-set",
@@ -812,7 +812,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Haircare/Styling",
-    "image": "/c/o/co-silk-scrunchies-set_hero-photo.jpg"
+    "image": "/c/o/co-silk-scrunchies-set_hero-photo.png"
   },
   {
     "sku": "co-ionic-hair-dryer",
@@ -822,7 +822,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Haircare/Hair Tools",
-    "image": "/c/o/co-ionic-hair-dryer_hero-photo.jpg"
+    "image": "/c/o/co-ionic-hair-dryer_hero-photo.png"
   },
   {
     "sku": "co-ceramic-hair-straightener",
@@ -832,7 +832,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Haircare/Hair Tools",
-    "image": "/c/o/co-ceramic-hair-straightener_hero-photo.jpg"
+    "image": "/c/o/co-ceramic-hair-straightener_hero-photo.png"
   },
   {
     "sku": "co-curling-wand",
@@ -842,7 +842,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Haircare/Hair Tools",
-    "image": "/c/o/co-curling-wand_hero-photo.jpg"
+    "image": "/c/o/co-curling-wand_hero-photo.png"
   },
   {
     "sku": "co-hot-air-brush",
@@ -852,7 +852,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Haircare/Hair Tools",
-    "image": "/c/o/co-hot-air-brush_hero-photo.jpg"
+    "image": "/c/o/co-hot-air-brush_hero-photo.png"
   },
   {
     "sku": "co-heated-rollers-set",
@@ -862,7 +862,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Haircare/Hair Tools",
-    "image": "/c/o/co-heated-rollers-set_hero-photo.jpg"
+    "image": "/c/o/co-heated-rollers-set_hero-photo.png"
   },
   {
     "sku": "co-wide-tooth-comb",
@@ -872,7 +872,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Haircare/Hair Tools",
-    "image": "/c/o/co-wide-tooth-comb_hero-photo.jpg"
+    "image": "/c/o/co-wide-tooth-comb_hero-photo.png"
   },
   {
     "sku": "co-skincare-gift-set",
@@ -882,7 +882,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Gift Sets",
-    "image": "/c/o/co-skincare-gift-set_hero-photo.jpg"
+    "image": "/c/o/co-skincare-gift-set_hero-photo.png"
   },
   {
     "sku": "co-lipstick-trio-gift-set",
@@ -892,7 +892,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Gift Sets",
-    "image": "/c/o/co-lipstick-trio-gift-set_hero-photo.jpg"
+    "image": "/c/o/co-lipstick-trio-gift-set_hero-photo.png"
   },
   {
     "sku": "co-bath-bombs-gift-box",
@@ -902,7 +902,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Gift Sets",
-    "image": "/c/o/co-bath-bombs-gift-box_hero-photo.jpg"
+    "image": "/c/o/co-bath-bombs-gift-box_hero-photo.png"
   },
   {
     "sku": "co-men-s-grooming-kit",
@@ -912,7 +912,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Gift Sets",
-    "image": "/c/o/co-men-s-grooming-kit_hero-photo.jpg"
+    "image": "/c/o/co-men-s-grooming-kit_hero-photo.png"
   },
   {
     "sku": "co-spa-hamper",
@@ -922,7 +922,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Gift Sets",
-    "image": "/c/o/co-spa-hamper_hero-photo.jpg"
+    "image": "/c/o/co-spa-hamper_hero-photo.png"
   },
   {
     "sku": "co-mini-fragrance-gift-set",
@@ -932,7 +932,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Gift Sets",
-    "image": "/c/o/co-mini-fragrance-gift-set_hero-photo.jpg"
+    "image": "/c/o/co-mini-fragrance-gift-set_hero-photo.png"
   },
   {
     "sku": "co-lavender-essential-oil",
@@ -942,7 +942,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Wellness",
-    "image": "/c/o/co-lavender-essential-oil_hero-photo.jpg"
+    "image": "/c/o/co-lavender-essential-oil_hero-photo.png"
   },
   {
     "sku": "co-aroma-diffuser",
@@ -952,7 +952,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Wellness",
-    "image": "/c/o/co-aroma-diffuser_hero-photo.jpg"
+    "image": "/c/o/co-aroma-diffuser_hero-photo.png"
   },
   {
     "sku": "co-jade-face-roller",
@@ -962,7 +962,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Wellness",
-    "image": "/c/o/co-jade-face-roller_hero-photo.jpg"
+    "image": "/c/o/co-jade-face-roller_hero-photo.png"
   },
   {
     "sku": "co-gua-sha-stone",
@@ -972,7 +972,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Wellness",
-    "image": "/c/o/co-gua-sha-stone_hero-photo.jpg"
+    "image": "/c/o/co-gua-sha-stone_hero-photo.png"
   },
   {
     "sku": "co-scented-soy-candle",
@@ -982,7 +982,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Wellness",
-    "image": "/c/o/co-scented-soy-candle_hero-photo.jpg"
+    "image": "/c/o/co-scented-soy-candle_hero-photo.png"
   },
   {
     "sku": "co-dry-body-brush",
@@ -992,7 +992,7 @@
     "type": "simple",
     "department": "Cosmetics",
     "category": "Fragrance & Bath/Wellness",
-    "image": "/c/o/co-dry-body-brush_hero-photo.jpg"
+    "image": "/c/o/co-dry-body-brush_hero-photo.png"
   },
   {
     "sku": "co-bundle-makeup",
@@ -1000,7 +1000,7 @@
     "type": "bundle",
     "department": "Cosmetics",
     "category": "Makeup",
-    "image": "/c/o/co-cream-blush-stick_hero-photo.jpg",
+    "image": "/c/o/co-cream-blush-stick_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1009,7 +1009,7 @@
     "type": "grouped",
     "department": "Cosmetics",
     "category": "Makeup",
-    "image": "/c/o/co-cream-blush-stick_hero-photo.jpg",
+    "image": "/c/o/co-cream-blush-stick_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1018,7 +1018,7 @@
     "type": "bundle",
     "department": "Cosmetics",
     "category": "Skincare",
-    "image": "/c/o/co-gentle-foaming-cleanser_hero-photo.jpg",
+    "image": "/c/o/co-gentle-foaming-cleanser_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1027,7 +1027,7 @@
     "type": "grouped",
     "department": "Cosmetics",
     "category": "Skincare",
-    "image": "/c/o/co-gentle-foaming-cleanser_hero-photo.jpg",
+    "image": "/c/o/co-gentle-foaming-cleanser_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1036,7 +1036,7 @@
     "type": "bundle",
     "department": "Cosmetics",
     "category": "Haircare",
-    "image": "/c/o/co-argan-oil-shampoo_hero-photo.jpg",
+    "image": "/c/o/co-argan-oil-shampoo_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1045,7 +1045,7 @@
     "type": "grouped",
     "department": "Cosmetics",
     "category": "Haircare",
-    "image": "/c/o/co-argan-oil-shampoo_hero-photo.jpg",
+    "image": "/c/o/co-argan-oil-shampoo_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1054,7 +1054,7 @@
     "type": "bundle",
     "department": "Cosmetics",
     "category": "Fragrance & Bath",
-    "image": "/c/o/co-floral-eau-de-parfum_hero-photo.jpg",
+    "image": "/c/o/co-floral-eau-de-parfum_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1063,7 +1063,7 @@
     "type": "grouped",
     "department": "Cosmetics",
     "category": "Fragrance & Bath",
-    "image": "/c/o/co-floral-eau-de-parfum_hero-photo.jpg",
+    "image": "/c/o/co-floral-eau-de-parfum_hero-photo.png",
     "price": 0.0
   }
 ]

@@ -7,7 +7,7 @@
     "type": "configurable",
     "department": "Auto Parts",
     "category": "Engine/Filters",
-    "image": "/a/p/ap-engine-oil-filter_hero-photo.jpg",
+    "image": "/a/p/ap-engine-oil-filter_hero-photo.png",
     "variants": [
       "Hatchback",
       "Sedan",
@@ -22,7 +22,7 @@
     "type": "configurable",
     "department": "Auto Parts",
     "category": "Engine/Filters",
-    "image": "/a/p/ap-panel-air-filter_hero-photo.jpg",
+    "image": "/a/p/ap-panel-air-filter_hero-photo.png",
     "variants": [
       "Hatchback",
       "Sedan",
@@ -37,7 +37,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Filters",
-    "image": "/a/p/ap-cabin-pollen-filter_hero-photo.jpg"
+    "image": "/a/p/ap-cabin-pollen-filter_hero-photo.png"
   },
   {
     "sku": "ap-inline-fuel-filter",
@@ -47,7 +47,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Filters",
-    "image": "/a/p/ap-inline-fuel-filter_hero-photo.jpg"
+    "image": "/a/p/ap-inline-fuel-filter_hero-photo.png"
   },
   {
     "sku": "ap-performance-cone-air-filter",
@@ -57,7 +57,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Filters",
-    "image": "/a/p/ap-performance-cone-air-filter_hero-photo.jpg"
+    "image": "/a/p/ap-performance-cone-air-filter_hero-photo.png"
   },
   {
     "sku": "ap-filter-wrench",
@@ -67,7 +67,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Filters",
-    "image": "/a/p/ap-filter-wrench_hero-photo.jpg"
+    "image": "/a/p/ap-filter-wrench_hero-photo.png"
   },
   {
     "sku": "ap-iridium-spark-plugs-set",
@@ -77,7 +77,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Ignition & Belts",
-    "image": "/a/p/ap-iridium-spark-plugs-set_hero-photo.jpg"
+    "image": "/a/p/ap-iridium-spark-plugs-set_hero-photo.png"
   },
   {
     "sku": "ap-ignition-coil",
@@ -87,7 +87,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Ignition & Belts",
-    "image": "/a/p/ap-ignition-coil_hero-photo.jpg"
+    "image": "/a/p/ap-ignition-coil_hero-photo.png"
   },
   {
     "sku": "ap-serpentine-drive-belt",
@@ -97,7 +97,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Ignition & Belts",
-    "image": "/a/p/ap-serpentine-drive-belt_hero-photo.jpg"
+    "image": "/a/p/ap-serpentine-drive-belt_hero-photo.png"
   },
   {
     "sku": "ap-timing-belt-kit",
@@ -107,7 +107,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Ignition & Belts",
-    "image": "/a/p/ap-timing-belt-kit_hero-photo.jpg"
+    "image": "/a/p/ap-timing-belt-kit_hero-photo.png"
   },
   {
     "sku": "ap-spark-plug-wire-set",
@@ -117,7 +117,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Ignition & Belts",
-    "image": "/a/p/ap-spark-plug-wire-set_hero-photo.jpg"
+    "image": "/a/p/ap-spark-plug-wire-set_hero-photo.png"
   },
   {
     "sku": "ap-glow-plugs-set",
@@ -127,7 +127,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Ignition & Belts",
-    "image": "/a/p/ap-glow-plugs-set_hero-photo.jpg"
+    "image": "/a/p/ap-glow-plugs-set_hero-photo.png"
   },
   {
     "sku": "ap-ceramic-front-brake-pads",
@@ -137,7 +137,7 @@
     "type": "configurable",
     "department": "Auto Parts",
     "category": "Brakes & Suspension/Brakes",
-    "image": "/a/p/ap-ceramic-front-brake-pads_hero-photo.jpg",
+    "image": "/a/p/ap-ceramic-front-brake-pads_hero-photo.png",
     "variants": [
       "Hatchback",
       "Sedan",
@@ -152,7 +152,7 @@
     "type": "configurable",
     "department": "Auto Parts",
     "category": "Brakes & Suspension/Brakes",
-    "image": "/a/p/ap-vented-brake-disc_hero-photo.jpg",
+    "image": "/a/p/ap-vented-brake-disc_hero-photo.png",
     "variants": [
       "Hatchback",
       "Sedan",
@@ -167,7 +167,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Brakes & Suspension/Brakes",
-    "image": "/a/p/ap-brake-fluid-dot-4_hero-photo.jpg"
+    "image": "/a/p/ap-brake-fluid-dot-4_hero-photo.png"
   },
   {
     "sku": "ap-brake-caliper",
@@ -177,7 +177,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Brakes & Suspension/Brakes",
-    "image": "/a/p/ap-brake-caliper_hero-photo.jpg"
+    "image": "/a/p/ap-brake-caliper_hero-photo.png"
   },
   {
     "sku": "ap-rear-brake-shoes",
@@ -187,7 +187,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Brakes & Suspension/Brakes",
-    "image": "/a/p/ap-rear-brake-shoes_hero-photo.jpg"
+    "image": "/a/p/ap-rear-brake-shoes_hero-photo.png"
   },
   {
     "sku": "ap-brake-cleaner-spray",
@@ -197,7 +197,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Brakes & Suspension/Brakes",
-    "image": "/a/p/ap-brake-cleaner-spray_hero-photo.jpg"
+    "image": "/a/p/ap-brake-cleaner-spray_hero-photo.png"
   },
   {
     "sku": "ap-front-shock-absorber",
@@ -207,7 +207,7 @@
     "type": "configurable",
     "department": "Auto Parts",
     "category": "Brakes & Suspension/Suspension",
-    "image": "/a/p/ap-front-shock-absorber_hero-photo.jpg",
+    "image": "/a/p/ap-front-shock-absorber_hero-photo.png",
     "variants": [
       "Hatchback",
       "Sedan",
@@ -222,7 +222,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Brakes & Suspension/Suspension",
-    "image": "/a/p/ap-coil-spring_hero-photo.jpg"
+    "image": "/a/p/ap-coil-spring_hero-photo.png"
   },
   {
     "sku": "ap-control-arm",
@@ -232,7 +232,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Brakes & Suspension/Suspension",
-    "image": "/a/p/ap-control-arm_hero-photo.jpg"
+    "image": "/a/p/ap-control-arm_hero-photo.png"
   },
   {
     "sku": "ap-stabilizer-link",
@@ -242,7 +242,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Brakes & Suspension/Suspension",
-    "image": "/a/p/ap-stabilizer-link_hero-photo.jpg"
+    "image": "/a/p/ap-stabilizer-link_hero-photo.png"
   },
   {
     "sku": "ap-ball-joint",
@@ -252,7 +252,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Brakes & Suspension/Suspension",
-    "image": "/a/p/ap-ball-joint_hero-photo.jpg"
+    "image": "/a/p/ap-ball-joint_hero-photo.png"
   },
   {
     "sku": "ap-strut-mount-kit",
@@ -262,7 +262,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Brakes & Suspension/Suspension",
-    "image": "/a/p/ap-strut-mount-kit_hero-photo.jpg"
+    "image": "/a/p/ap-strut-mount-kit_hero-photo.png"
   },
   {
     "sku": "ap-12v-car-battery",
@@ -272,7 +272,7 @@
     "type": "configurable",
     "department": "Auto Parts",
     "category": "Electrical & Lighting/Batteries & Electrical",
-    "image": "/a/p/ap-12v-car-battery_hero-photo.jpg",
+    "image": "/a/p/ap-12v-car-battery_hero-photo.png",
     "variants": [
       "Hatchback",
       "Sedan",
@@ -287,7 +287,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Electrical & Lighting/Batteries & Electrical",
-    "image": "/a/p/ap-jump-starter-pack_hero-photo.jpg"
+    "image": "/a/p/ap-jump-starter-pack_hero-photo.png"
   },
   {
     "sku": "ap-battery-charger",
@@ -297,7 +297,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Electrical & Lighting/Batteries & Electrical",
-    "image": "/a/p/ap-battery-charger_hero-photo.jpg"
+    "image": "/a/p/ap-battery-charger_hero-photo.png"
   },
   {
     "sku": "ap-alternator",
@@ -307,7 +307,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Electrical & Lighting/Batteries & Electrical",
-    "image": "/a/p/ap-alternator_hero-photo.jpg"
+    "image": "/a/p/ap-alternator_hero-photo.png"
   },
   {
     "sku": "ap-starter-motor",
@@ -317,7 +317,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Electrical & Lighting/Batteries & Electrical",
-    "image": "/a/p/ap-starter-motor_hero-photo.jpg"
+    "image": "/a/p/ap-starter-motor_hero-photo.png"
   },
   {
     "sku": "ap-fuse-assortment-kit",
@@ -327,7 +327,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Electrical & Lighting/Batteries & Electrical",
-    "image": "/a/p/ap-fuse-assortment-kit_hero-photo.jpg"
+    "image": "/a/p/ap-fuse-assortment-kit_hero-photo.png"
   },
   {
     "sku": "ap-led-headlight-bulbs",
@@ -337,7 +337,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Electrical & Lighting/Lighting",
-    "image": "/a/p/ap-led-headlight-bulbs_hero-photo.jpg"
+    "image": "/a/p/ap-led-headlight-bulbs_hero-photo.png"
   },
   {
     "sku": "ap-halogen-h4-bulbs",
@@ -347,7 +347,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Electrical & Lighting/Lighting",
-    "image": "/a/p/ap-halogen-h4-bulbs_hero-photo.jpg"
+    "image": "/a/p/ap-halogen-h4-bulbs_hero-photo.png"
   },
   {
     "sku": "ap-tail-light-assembly",
@@ -357,7 +357,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Electrical & Lighting/Lighting",
-    "image": "/a/p/ap-tail-light-assembly_hero-photo.jpg"
+    "image": "/a/p/ap-tail-light-assembly_hero-photo.png"
   },
   {
     "sku": "ap-led-fog-lights",
@@ -367,7 +367,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Electrical & Lighting/Lighting",
-    "image": "/a/p/ap-led-fog-lights_hero-photo.jpg"
+    "image": "/a/p/ap-led-fog-lights_hero-photo.png"
   },
   {
     "sku": "ap-interior-led-kit",
@@ -377,7 +377,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Electrical & Lighting/Lighting",
-    "image": "/a/p/ap-interior-led-kit_hero-photo.jpg"
+    "image": "/a/p/ap-interior-led-kit_hero-photo.png"
   },
   {
     "sku": "ap-work-light-bar",
@@ -387,7 +387,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Electrical & Lighting/Lighting",
-    "image": "/a/p/ap-work-light-bar_hero-photo.jpg"
+    "image": "/a/p/ap-work-light-bar_hero-photo.png"
   },
   {
     "sku": "ap-fully-synthetic-engine-oil-5w-30",
@@ -397,7 +397,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Care & Accessories/Fluids & Care",
-    "image": "/a/p/ap-fully-synthetic-engine-oil-5w-30_hero-photo.jpg"
+    "image": "/a/p/ap-fully-synthetic-engine-oil-5w-30_hero-photo.png"
   },
   {
     "sku": "ap-coolant-antifreeze",
@@ -407,7 +407,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Care & Accessories/Fluids & Care",
-    "image": "/a/p/ap-coolant-antifreeze_hero-photo.jpg"
+    "image": "/a/p/ap-coolant-antifreeze_hero-photo.png"
   },
   {
     "sku": "ap-windscreen-washer-fluid",
@@ -417,7 +417,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Care & Accessories/Fluids & Care",
-    "image": "/a/p/ap-windscreen-washer-fluid_hero-photo.jpg"
+    "image": "/a/p/ap-windscreen-washer-fluid_hero-photo.png"
   },
   {
     "sku": "ap-car-shampoo",
@@ -427,7 +427,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Care & Accessories/Fluids & Care",
-    "image": "/a/p/ap-car-shampoo_hero-photo.jpg"
+    "image": "/a/p/ap-car-shampoo_hero-photo.png"
   },
   {
     "sku": "ap-microfibre-cloths-pack",
@@ -437,7 +437,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Care & Accessories/Fluids & Care",
-    "image": "/a/p/ap-microfibre-cloths-pack_hero-photo.jpg"
+    "image": "/a/p/ap-microfibre-cloths-pack_hero-photo.png"
   },
   {
     "sku": "ap-tyre-shine-spray",
@@ -447,7 +447,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Care & Accessories/Fluids & Care",
-    "image": "/a/p/ap-tyre-shine-spray_hero-photo.jpg"
+    "image": "/a/p/ap-tyre-shine-spray_hero-photo.png"
   },
   {
     "sku": "ap-all-weather-floor-mats",
@@ -457,7 +457,7 @@
     "type": "configurable",
     "department": "Auto Parts",
     "category": "Care & Accessories/Interior & Tools",
-    "image": "/a/p/ap-all-weather-floor-mats_hero-photo.jpg",
+    "image": "/a/p/ap-all-weather-floor-mats_hero-photo.png",
     "variants": [
       "Hatchback",
       "Sedan",
@@ -472,7 +472,7 @@
     "type": "configurable",
     "department": "Auto Parts",
     "category": "Care & Accessories/Interior & Tools",
-    "image": "/a/p/ap-seat-covers-set_hero-photo.jpg",
+    "image": "/a/p/ap-seat-covers-set_hero-photo.png",
     "variants": [
       "Hatchback",
       "Sedan",
@@ -487,7 +487,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Care & Accessories/Interior & Tools",
-    "image": "/a/p/ap-wiper-blades-pair_hero-photo.jpg"
+    "image": "/a/p/ap-wiper-blades-pair_hero-photo.png"
   },
   {
     "sku": "ap-digital-tyre-inflator",
@@ -497,7 +497,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Care & Accessories/Interior & Tools",
-    "image": "/a/p/ap-digital-tyre-inflator_hero-photo.jpg"
+    "image": "/a/p/ap-digital-tyre-inflator_hero-photo.png"
   },
   {
     "sku": "ap-socket-wrench-set",
@@ -507,7 +507,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Care & Accessories/Interior & Tools",
-    "image": "/a/p/ap-socket-wrench-set_hero-photo.jpg"
+    "image": "/a/p/ap-socket-wrench-set_hero-photo.png"
   },
   {
     "sku": "ap-phone-car-mount",
@@ -517,7 +517,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Care & Accessories/Interior & Tools",
-    "image": "/a/p/ap-phone-car-mount_hero-photo.jpg"
+    "image": "/a/p/ap-phone-car-mount_hero-photo.png"
   },
   {
     "sku": "ap-aluminium-radiator",
@@ -527,7 +527,7 @@
     "type": "configurable",
     "department": "Auto Parts",
     "category": "Engine/Cooling",
-    "image": "/a/p/ap-aluminium-radiator_hero-photo.jpg",
+    "image": "/a/p/ap-aluminium-radiator_hero-photo.png",
     "variants": [
       "Hatchback",
       "Sedan",
@@ -542,7 +542,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Cooling",
-    "image": "/a/p/ap-water-pump_hero-photo.jpg"
+    "image": "/a/p/ap-water-pump_hero-photo.png"
   },
   {
     "sku": "ap-thermostat-housing",
@@ -552,7 +552,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Cooling",
-    "image": "/a/p/ap-thermostat-housing_hero-photo.jpg"
+    "image": "/a/p/ap-thermostat-housing_hero-photo.png"
   },
   {
     "sku": "ap-radiator-hose-kit",
@@ -562,7 +562,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Cooling",
-    "image": "/a/p/ap-radiator-hose-kit_hero-photo.jpg"
+    "image": "/a/p/ap-radiator-hose-kit_hero-photo.png"
   },
   {
     "sku": "ap-electric-cooling-fan",
@@ -572,7 +572,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Cooling",
-    "image": "/a/p/ap-electric-cooling-fan_hero-photo.jpg"
+    "image": "/a/p/ap-electric-cooling-fan_hero-photo.png"
   },
   {
     "sku": "ap-radiator-cap",
@@ -582,7 +582,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Cooling",
-    "image": "/a/p/ap-radiator-cap_hero-photo.jpg"
+    "image": "/a/p/ap-radiator-cap_hero-photo.png"
   },
   {
     "sku": "ap-catalytic-converter",
@@ -592,7 +592,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Exhaust",
-    "image": "/a/p/ap-catalytic-converter_hero-photo.jpg"
+    "image": "/a/p/ap-catalytic-converter_hero-photo.png"
   },
   {
     "sku": "ap-rear-silencer",
@@ -602,7 +602,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Exhaust",
-    "image": "/a/p/ap-rear-silencer_hero-photo.jpg"
+    "image": "/a/p/ap-rear-silencer_hero-photo.png"
   },
   {
     "sku": "ap-exhaust-gasket-set",
@@ -612,7 +612,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Exhaust",
-    "image": "/a/p/ap-exhaust-gasket-set_hero-photo.jpg"
+    "image": "/a/p/ap-exhaust-gasket-set_hero-photo.png"
   },
   {
     "sku": "ap-oxygen-sensor",
@@ -622,7 +622,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Exhaust",
-    "image": "/a/p/ap-oxygen-sensor_hero-photo.jpg"
+    "image": "/a/p/ap-oxygen-sensor_hero-photo.png"
   },
   {
     "sku": "ap-exhaust-clamp",
@@ -632,7 +632,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Exhaust",
-    "image": "/a/p/ap-exhaust-clamp_hero-photo.jpg"
+    "image": "/a/p/ap-exhaust-clamp_hero-photo.png"
   },
   {
     "sku": "ap-stainless-exhaust-tip",
@@ -642,7 +642,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Engine/Exhaust",
-    "image": "/a/p/ap-stainless-exhaust-tip_hero-photo.jpg"
+    "image": "/a/p/ap-stainless-exhaust-tip_hero-photo.png"
   },
   {
     "sku": "ap-tie-rod-end",
@@ -652,7 +652,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Brakes & Suspension/Steering",
-    "image": "/a/p/ap-tie-rod-end_hero-photo.jpg"
+    "image": "/a/p/ap-tie-rod-end_hero-photo.png"
   },
   {
     "sku": "ap-power-steering-pump",
@@ -662,7 +662,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Brakes & Suspension/Steering",
-    "image": "/a/p/ap-power-steering-pump_hero-photo.jpg"
+    "image": "/a/p/ap-power-steering-pump_hero-photo.png"
   },
   {
     "sku": "ap-steering-rack-boot",
@@ -672,7 +672,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Brakes & Suspension/Steering",
-    "image": "/a/p/ap-steering-rack-boot_hero-photo.jpg"
+    "image": "/a/p/ap-steering-rack-boot_hero-photo.png"
   },
   {
     "sku": "ap-leather-steering-wheel-cover",
@@ -682,7 +682,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Brakes & Suspension/Steering",
-    "image": "/a/p/ap-leather-steering-wheel-cover_hero-photo.jpg"
+    "image": "/a/p/ap-leather-steering-wheel-cover_hero-photo.png"
   },
   {
     "sku": "ap-wheel-bearing-hub",
@@ -692,7 +692,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Brakes & Suspension/Steering",
-    "image": "/a/p/ap-wheel-bearing-hub_hero-photo.jpg"
+    "image": "/a/p/ap-wheel-bearing-hub_hero-photo.png"
   },
   {
     "sku": "ap-cv-joint-kit",
@@ -702,7 +702,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Brakes & Suspension/Steering",
-    "image": "/a/p/ap-cv-joint-kit_hero-photo.jpg"
+    "image": "/a/p/ap-cv-joint-kit_hero-photo.png"
   },
   {
     "sku": "ap-all-season-tyre-15-inch",
@@ -712,7 +712,7 @@
     "type": "configurable",
     "department": "Auto Parts",
     "category": "Wheels & Tyres/Tyres",
-    "image": "/a/p/ap-all-season-tyre-15-inch_hero-photo.jpg",
+    "image": "/a/p/ap-all-season-tyre-15-inch_hero-photo.png",
     "variants": [
       "Hatchback",
       "Sedan",
@@ -727,7 +727,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Wheels & Tyres/Tyres",
-    "image": "/a/p/ap-performance-tyre-17-inch_hero-photo.jpg"
+    "image": "/a/p/ap-performance-tyre-17-inch_hero-photo.png"
   },
   {
     "sku": "ap-all-terrain-suv-tyre",
@@ -737,7 +737,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Wheels & Tyres/Tyres",
-    "image": "/a/p/ap-all-terrain-suv-tyre_hero-photo.jpg"
+    "image": "/a/p/ap-all-terrain-suv-tyre_hero-photo.png"
   },
   {
     "sku": "ap-puncture-repair-kit",
@@ -747,7 +747,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Wheels & Tyres/Tyres",
-    "image": "/a/p/ap-puncture-repair-kit_hero-photo.jpg"
+    "image": "/a/p/ap-puncture-repair-kit_hero-photo.png"
   },
   {
     "sku": "ap-digital-tyre-pressure-gauge",
@@ -757,7 +757,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Wheels & Tyres/Tyres",
-    "image": "/a/p/ap-digital-tyre-pressure-gauge_hero-photo.jpg"
+    "image": "/a/p/ap-digital-tyre-pressure-gauge_hero-photo.png"
   },
   {
     "sku": "ap-valve-caps-set",
@@ -767,7 +767,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Wheels & Tyres/Tyres",
-    "image": "/a/p/ap-valve-caps-set_hero-photo.jpg"
+    "image": "/a/p/ap-valve-caps-set_hero-photo.png"
   },
   {
     "sku": "ap-alloy-wheel-16-inch",
@@ -777,7 +777,7 @@
     "type": "configurable",
     "department": "Auto Parts",
     "category": "Wheels & Tyres/Wheels",
-    "image": "/a/p/ap-alloy-wheel-16-inch_hero-photo.jpg",
+    "image": "/a/p/ap-alloy-wheel-16-inch_hero-photo.png",
     "variants": [
       "Hatchback",
       "Sedan",
@@ -792,7 +792,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Wheels & Tyres/Wheels",
-    "image": "/a/p/ap-steel-wheel_hero-photo.jpg"
+    "image": "/a/p/ap-steel-wheel_hero-photo.png"
   },
   {
     "sku": "ap-wheel-trims-set",
@@ -802,7 +802,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Wheels & Tyres/Wheels",
-    "image": "/a/p/ap-wheel-trims-set_hero-photo.jpg"
+    "image": "/a/p/ap-wheel-trims-set_hero-photo.png"
   },
   {
     "sku": "ap-locking-wheel-nuts",
@@ -812,7 +812,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Wheels & Tyres/Wheels",
-    "image": "/a/p/ap-locking-wheel-nuts_hero-photo.jpg"
+    "image": "/a/p/ap-locking-wheel-nuts_hero-photo.png"
   },
   {
     "sku": "ap-lug-nut-set",
@@ -822,7 +822,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Wheels & Tyres/Wheels",
-    "image": "/a/p/ap-lug-nut-set_hero-photo.jpg"
+    "image": "/a/p/ap-lug-nut-set_hero-photo.png"
   },
   {
     "sku": "ap-spare-wheel-cover",
@@ -832,7 +832,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Wheels & Tyres/Wheels",
-    "image": "/a/p/ap-spare-wheel-cover_hero-photo.jpg"
+    "image": "/a/p/ap-spare-wheel-cover_hero-photo.png"
   },
   {
     "sku": "ap-parking-sensor-kit",
@@ -842,7 +842,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Electrical & Lighting/Sensors",
-    "image": "/a/p/ap-parking-sensor-kit_hero-photo.jpg"
+    "image": "/a/p/ap-parking-sensor-kit_hero-photo.png"
   },
   {
     "sku": "ap-reversing-camera",
@@ -852,7 +852,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Electrical & Lighting/Sensors",
-    "image": "/a/p/ap-reversing-camera_hero-photo.jpg"
+    "image": "/a/p/ap-reversing-camera_hero-photo.png"
   },
   {
     "sku": "ap-dash-cam",
@@ -862,7 +862,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Electrical & Lighting/Sensors",
-    "image": "/a/p/ap-dash-cam_hero-photo.jpg"
+    "image": "/a/p/ap-dash-cam_hero-photo.png"
   },
   {
     "sku": "ap-obd2-diagnostic-scanner",
@@ -872,7 +872,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Electrical & Lighting/Sensors",
-    "image": "/a/p/ap-obd2-diagnostic-scanner_hero-photo.jpg"
+    "image": "/a/p/ap-obd2-diagnostic-scanner_hero-photo.png"
   },
   {
     "sku": "ap-abs-wheel-speed-sensor",
@@ -882,7 +882,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Electrical & Lighting/Sensors",
-    "image": "/a/p/ap-abs-wheel-speed-sensor_hero-photo.jpg"
+    "image": "/a/p/ap-abs-wheel-speed-sensor_hero-photo.png"
   },
   {
     "sku": "ap-maf-sensor",
@@ -892,7 +892,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Electrical & Lighting/Sensors",
-    "image": "/a/p/ap-maf-sensor_hero-photo.jpg"
+    "image": "/a/p/ap-maf-sensor_hero-photo.png"
   },
   {
     "sku": "ap-side-mirror-assembly",
@@ -902,7 +902,7 @@
     "type": "configurable",
     "department": "Auto Parts",
     "category": "Body & Exterior/Body Parts",
-    "image": "/a/p/ap-side-mirror-assembly_hero-photo.jpg",
+    "image": "/a/p/ap-side-mirror-assembly_hero-photo.png",
     "variants": [
       "Hatchback",
       "Sedan",
@@ -917,7 +917,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Body & Exterior/Body Parts",
-    "image": "/a/p/ap-front-bumper-grille_hero-photo.jpg"
+    "image": "/a/p/ap-front-bumper-grille_hero-photo.png"
   },
   {
     "sku": "ap-door-handle",
@@ -927,7 +927,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Body & Exterior/Body Parts",
-    "image": "/a/p/ap-door-handle_hero-photo.jpg"
+    "image": "/a/p/ap-door-handle_hero-photo.png"
   },
   {
     "sku": "ap-bonnet-gas-struts",
@@ -937,7 +937,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Body & Exterior/Body Parts",
-    "image": "/a/p/ap-bonnet-gas-struts_hero-photo.jpg"
+    "image": "/a/p/ap-bonnet-gas-struts_hero-photo.png"
   },
   {
     "sku": "ap-mud-flaps-set",
@@ -947,7 +947,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Body & Exterior/Body Parts",
-    "image": "/a/p/ap-mud-flaps-set_hero-photo.jpg"
+    "image": "/a/p/ap-mud-flaps-set_hero-photo.png"
   },
   {
     "sku": "ap-roof-rack-cross-bars",
@@ -957,7 +957,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Body & Exterior/Body Parts",
-    "image": "/a/p/ap-roof-rack-cross-bars_hero-photo.jpg"
+    "image": "/a/p/ap-roof-rack-cross-bars_hero-photo.png"
   },
   {
     "sku": "ap-car-emergency-kit",
@@ -967,7 +967,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Care & Accessories/Emergency & Travel",
-    "image": "/a/p/ap-car-emergency-kit_hero-photo.jpg"
+    "image": "/a/p/ap-car-emergency-kit_hero-photo.png"
   },
   {
     "sku": "ap-tow-rope",
@@ -977,7 +977,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Care & Accessories/Emergency & Travel",
-    "image": "/a/p/ap-tow-rope_hero-photo.jpg"
+    "image": "/a/p/ap-tow-rope_hero-photo.png"
   },
   {
     "sku": "ap-booster-cables",
@@ -987,7 +987,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Care & Accessories/Emergency & Travel",
-    "image": "/a/p/ap-booster-cables_hero-photo.jpg"
+    "image": "/a/p/ap-booster-cables_hero-photo.png"
   },
   {
     "sku": "ap-warning-triangle",
@@ -997,7 +997,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Care & Accessories/Emergency & Travel",
-    "image": "/a/p/ap-warning-triangle_hero-photo.jpg"
+    "image": "/a/p/ap-warning-triangle_hero-photo.png"
   },
   {
     "sku": "ap-car-fire-extinguisher",
@@ -1007,7 +1007,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Care & Accessories/Emergency & Travel",
-    "image": "/a/p/ap-car-fire-extinguisher_hero-photo.jpg"
+    "image": "/a/p/ap-car-fire-extinguisher_hero-photo.png"
   },
   {
     "sku": "ap-boot-organiser",
@@ -1017,7 +1017,7 @@
     "type": "simple",
     "department": "Auto Parts",
     "category": "Care & Accessories/Emergency & Travel",
-    "image": "/a/p/ap-boot-organiser_hero-photo.jpg"
+    "image": "/a/p/ap-boot-organiser_hero-photo.png"
   },
   {
     "sku": "ap-bundle-engine",
@@ -1025,7 +1025,7 @@
     "type": "bundle",
     "department": "Auto Parts",
     "category": "Engine",
-    "image": "/a/p/ap-cabin-pollen-filter_hero-photo.jpg",
+    "image": "/a/p/ap-cabin-pollen-filter_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1034,7 +1034,7 @@
     "type": "grouped",
     "department": "Auto Parts",
     "category": "Engine",
-    "image": "/a/p/ap-cabin-pollen-filter_hero-photo.jpg",
+    "image": "/a/p/ap-cabin-pollen-filter_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1043,7 +1043,7 @@
     "type": "bundle",
     "department": "Auto Parts",
     "category": "Brakes & Suspension",
-    "image": "/a/p/ap-brake-fluid-dot-4_hero-photo.jpg",
+    "image": "/a/p/ap-brake-fluid-dot-4_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1052,7 +1052,7 @@
     "type": "grouped",
     "department": "Auto Parts",
     "category": "Brakes & Suspension",
-    "image": "/a/p/ap-brake-fluid-dot-4_hero-photo.jpg",
+    "image": "/a/p/ap-brake-fluid-dot-4_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1061,7 +1061,7 @@
     "type": "bundle",
     "department": "Auto Parts",
     "category": "Electrical & Lighting",
-    "image": "/a/p/ap-jump-starter-pack_hero-photo.jpg",
+    "image": "/a/p/ap-jump-starter-pack_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1070,7 +1070,7 @@
     "type": "grouped",
     "department": "Auto Parts",
     "category": "Electrical & Lighting",
-    "image": "/a/p/ap-jump-starter-pack_hero-photo.jpg",
+    "image": "/a/p/ap-jump-starter-pack_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1079,7 +1079,7 @@
     "type": "bundle",
     "department": "Auto Parts",
     "category": "Care & Accessories",
-    "image": "/a/p/ap-fully-synthetic-engine-oil-5w-30_hero-photo.jpg",
+    "image": "/a/p/ap-fully-synthetic-engine-oil-5w-30_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1088,7 +1088,7 @@
     "type": "grouped",
     "department": "Auto Parts",
     "category": "Care & Accessories",
-    "image": "/a/p/ap-fully-synthetic-engine-oil-5w-30_hero-photo.jpg",
+    "image": "/a/p/ap-fully-synthetic-engine-oil-5w-30_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1097,7 +1097,7 @@
     "type": "bundle",
     "department": "Auto Parts",
     "category": "Wheels & Tyres",
-    "image": "/a/p/ap-performance-tyre-17-inch_hero-photo.jpg",
+    "image": "/a/p/ap-performance-tyre-17-inch_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1106,7 +1106,7 @@
     "type": "grouped",
     "department": "Auto Parts",
     "category": "Wheels & Tyres",
-    "image": "/a/p/ap-performance-tyre-17-inch_hero-photo.jpg",
+    "image": "/a/p/ap-performance-tyre-17-inch_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1115,7 +1115,7 @@
     "type": "bundle",
     "department": "Auto Parts",
     "category": "Body & Exterior",
-    "image": "/a/p/ap-front-bumper-grille_hero-photo.jpg",
+    "image": "/a/p/ap-front-bumper-grille_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1124,7 +1124,7 @@
     "type": "grouped",
     "department": "Auto Parts",
     "category": "Body & Exterior",
-    "image": "/a/p/ap-front-bumper-grille_hero-photo.jpg",
+    "image": "/a/p/ap-front-bumper-grille_hero-photo.png",
     "price": 0.0
   }
 ]

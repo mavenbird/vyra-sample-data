@@ -7,7 +7,7 @@
     "type": "configurable",
     "department": "Electronics",
     "category": "Audio/Headphones",
-    "image": "/e/l/el-wireless-over-ear-headphones_hero-photo.jpg",
+    "image": "/e/l/el-wireless-over-ear-headphones_hero-photo.png",
     "variants": [
       "Black",
       "White",
@@ -22,7 +22,7 @@
     "type": "configurable",
     "department": "Electronics",
     "category": "Audio/Headphones",
-    "image": "/e/l/el-noise-cancelling-headphones_hero-photo.jpg",
+    "image": "/e/l/el-noise-cancelling-headphones_hero-photo.png",
     "variants": [
       "Black",
       "White",
@@ -37,7 +37,7 @@
     "type": "configurable",
     "department": "Electronics",
     "category": "Audio/Headphones",
-    "image": "/e/l/el-true-wireless-earbuds_hero-photo.jpg",
+    "image": "/e/l/el-true-wireless-earbuds_hero-photo.png",
     "variants": [
       "Black",
       "White",
@@ -52,7 +52,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Audio/Headphones",
-    "image": "/e/l/el-sport-neckband-earphones_hero-photo.jpg"
+    "image": "/e/l/el-sport-neckband-earphones_hero-photo.png"
   },
   {
     "sku": "el-wired-studio-headphones",
@@ -62,7 +62,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Audio/Headphones",
-    "image": "/e/l/el-wired-studio-headphones_hero-photo.jpg"
+    "image": "/e/l/el-wired-studio-headphones_hero-photo.png"
   },
   {
     "sku": "el-kids-volume-limited-headphones",
@@ -72,7 +72,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Audio/Headphones",
-    "image": "/e/l/el-kids-volume-limited-headphones_hero-photo.jpg"
+    "image": "/e/l/el-kids-volume-limited-headphones_hero-photo.png"
   },
   {
     "sku": "el-portable-bluetooth-speaker",
@@ -82,7 +82,7 @@
     "type": "configurable",
     "department": "Electronics",
     "category": "Audio/Speakers",
-    "image": "/e/l/el-portable-bluetooth-speaker_hero-photo.jpg",
+    "image": "/e/l/el-portable-bluetooth-speaker_hero-photo.png",
     "variants": [
       "Black",
       "White",
@@ -97,7 +97,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Audio/Speakers",
-    "image": "/e/l/el-smart-home-speaker_hero-photo.jpg"
+    "image": "/e/l/el-smart-home-speaker_hero-photo.png"
   },
   {
     "sku": "el-bookshelf-speakers-pair",
@@ -107,7 +107,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Audio/Speakers",
-    "image": "/e/l/el-bookshelf-speakers-pair_hero-photo.jpg"
+    "image": "/e/l/el-bookshelf-speakers-pair_hero-photo.png"
   },
   {
     "sku": "el-soundbar-with-subwoofer",
@@ -117,7 +117,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Audio/Speakers",
-    "image": "/e/l/el-soundbar-with-subwoofer_hero-photo.jpg"
+    "image": "/e/l/el-soundbar-with-subwoofer_hero-photo.png"
   },
   {
     "sku": "el-waterproof-shower-speaker",
@@ -127,7 +127,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Audio/Speakers",
-    "image": "/e/l/el-waterproof-shower-speaker_hero-photo.jpg"
+    "image": "/e/l/el-waterproof-shower-speaker_hero-photo.png"
   },
   {
     "sku": "el-party-speaker-with-lights",
@@ -137,7 +137,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Audio/Speakers",
-    "image": "/e/l/el-party-speaker-with-lights_hero-photo.jpg"
+    "image": "/e/l/el-party-speaker-with-lights_hero-photo.png"
   },
   {
     "sku": "el-14-inch-ultrabook-laptop",
@@ -147,7 +147,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Laptops & Tablets",
-    "image": "/e/l/el-14-inch-ultrabook-laptop_hero-photo.jpg"
+    "image": "/e/l/el-14-inch-ultrabook-laptop_hero-photo.png"
   },
   {
     "sku": "el-15-inch-everyday-laptop",
@@ -157,7 +157,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Laptops & Tablets",
-    "image": "/e/l/el-15-inch-everyday-laptop_hero-photo.jpg"
+    "image": "/e/l/el-15-inch-everyday-laptop_hero-photo.png"
   },
   {
     "sku": "el-gaming-laptop-16-inch",
@@ -167,7 +167,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Laptops & Tablets",
-    "image": "/e/l/el-gaming-laptop-16-inch_hero-photo.jpg"
+    "image": "/e/l/el-gaming-laptop-16-inch_hero-photo.png"
   },
   {
     "sku": "el-10-inch-android-tablet",
@@ -177,7 +177,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Laptops & Tablets",
-    "image": "/e/l/el-10-inch-android-tablet_hero-photo.jpg"
+    "image": "/e/l/el-10-inch-android-tablet_hero-photo.png"
   },
   {
     "sku": "el-kids-tablet-with-bumper-case",
@@ -187,7 +187,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Laptops & Tablets",
-    "image": "/e/l/el-kids-tablet-with-bumper-case_hero-photo.jpg"
+    "image": "/e/l/el-kids-tablet-with-bumper-case_hero-photo.png"
   },
   {
     "sku": "el-2-in-1-convertible-laptop",
@@ -197,7 +197,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Laptops & Tablets",
-    "image": "/e/l/el-2-in-1-convertible-laptop_hero-photo.jpg"
+    "image": "/e/l/el-2-in-1-convertible-laptop_hero-photo.png"
   },
   {
     "sku": "el-wireless-ergonomic-mouse",
@@ -207,7 +207,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Accessories",
-    "image": "/e/l/el-wireless-ergonomic-mouse_hero-photo.jpg"
+    "image": "/e/l/el-wireless-ergonomic-mouse_hero-photo.png"
   },
   {
     "sku": "el-mechanical-keyboard",
@@ -217,7 +217,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Accessories",
-    "image": "/e/l/el-mechanical-keyboard_hero-photo.jpg"
+    "image": "/e/l/el-mechanical-keyboard_hero-photo.png"
   },
   {
     "sku": "el-usb-c-docking-hub",
@@ -227,7 +227,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Accessories",
-    "image": "/e/l/el-usb-c-docking-hub_hero-photo.jpg"
+    "image": "/e/l/el-usb-c-docking-hub_hero-photo.png"
   },
   {
     "sku": "el-laptop-stand-aluminium",
@@ -237,7 +237,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Accessories",
-    "image": "/e/l/el-laptop-stand-aluminium_hero-photo.jpg"
+    "image": "/e/l/el-laptop-stand-aluminium_hero-photo.png"
   },
   {
     "sku": "el-1080p-webcam",
@@ -247,7 +247,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Accessories",
-    "image": "/e/l/el-1080p-webcam_hero-photo.jpg"
+    "image": "/e/l/el-1080p-webcam_hero-photo.png"
   },
   {
     "sku": "el-portable-ssd-1tb",
@@ -257,7 +257,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Accessories",
-    "image": "/e/l/el-portable-ssd-1tb_hero-photo.jpg"
+    "image": "/e/l/el-portable-ssd-1tb_hero-photo.png"
   },
   {
     "sku": "el-6-5-inch-smartphone",
@@ -267,7 +267,7 @@
     "type": "configurable",
     "department": "Electronics",
     "category": "Phones & Wearables/Smartphones",
-    "image": "/e/l/el-6-5-inch-smartphone_hero-photo.jpg",
+    "image": "/e/l/el-6-5-inch-smartphone_hero-photo.png",
     "variants": [
       "Black",
       "White",
@@ -282,7 +282,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Phones & Wearables/Smartphones",
-    "image": "/e/l/el-compact-5g-smartphone_hero-photo.jpg"
+    "image": "/e/l/el-compact-5g-smartphone_hero-photo.png"
   },
   {
     "sku": "el-rugged-outdoor-phone",
@@ -292,7 +292,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Phones & Wearables/Smartphones",
-    "image": "/e/l/el-rugged-outdoor-phone_hero-photo.jpg"
+    "image": "/e/l/el-rugged-outdoor-phone_hero-photo.png"
   },
   {
     "sku": "el-senior-big-button-phone",
@@ -302,7 +302,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Phones & Wearables/Smartphones",
-    "image": "/e/l/el-senior-big-button-phone_hero-photo.jpg"
+    "image": "/e/l/el-senior-big-button-phone_hero-photo.png"
   },
   {
     "sku": "el-foldable-smartphone",
@@ -312,7 +312,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Phones & Wearables/Smartphones",
-    "image": "/e/l/el-foldable-smartphone_hero-photo.jpg"
+    "image": "/e/l/el-foldable-smartphone_hero-photo.png"
   },
   {
     "sku": "el-refurbished-starter-phone",
@@ -322,7 +322,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Phones & Wearables/Smartphones",
-    "image": "/e/l/el-refurbished-starter-phone_hero-photo.jpg"
+    "image": "/e/l/el-refurbished-starter-phone_hero-photo.png"
   },
   {
     "sku": "el-fitness-tracker-band",
@@ -332,7 +332,7 @@
     "type": "configurable",
     "department": "Electronics",
     "category": "Phones & Wearables/Wearables",
-    "image": "/e/l/el-fitness-tracker-band_hero-photo.jpg",
+    "image": "/e/l/el-fitness-tracker-band_hero-photo.png",
     "variants": [
       "Black",
       "White",
@@ -347,7 +347,7 @@
     "type": "configurable",
     "department": "Electronics",
     "category": "Phones & Wearables/Wearables",
-    "image": "/e/l/el-smartwatch-44mm_hero-photo.jpg",
+    "image": "/e/l/el-smartwatch-44mm_hero-photo.png",
     "variants": [
       "Black",
       "White",
@@ -362,7 +362,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Phones & Wearables/Wearables",
-    "image": "/e/l/el-kids-gps-watch_hero-photo.jpg"
+    "image": "/e/l/el-kids-gps-watch_hero-photo.png"
   },
   {
     "sku": "el-smart-ring",
@@ -372,7 +372,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Phones & Wearables/Wearables",
-    "image": "/e/l/el-smart-ring_hero-photo.jpg"
+    "image": "/e/l/el-smart-ring_hero-photo.png"
   },
   {
     "sku": "el-sport-gps-watch",
@@ -382,7 +382,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Phones & Wearables/Wearables",
-    "image": "/e/l/el-sport-gps-watch_hero-photo.jpg"
+    "image": "/e/l/el-sport-gps-watch_hero-photo.png"
   },
   {
     "sku": "el-sleep-headband",
@@ -392,7 +392,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Phones & Wearables/Wearables",
-    "image": "/e/l/el-sleep-headband_hero-photo.jpg"
+    "image": "/e/l/el-sleep-headband_hero-photo.png"
   },
   {
     "sku": "el-43-inch-4k-smart-tv",
@@ -402,7 +402,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Home & Entertainment/TV & Video",
-    "image": "/e/l/el-43-inch-4k-smart-tv_hero-photo.jpg"
+    "image": "/e/l/el-43-inch-4k-smart-tv_hero-photo.png"
   },
   {
     "sku": "el-55-inch-qled-tv",
@@ -412,7 +412,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Home & Entertainment/TV & Video",
-    "image": "/e/l/el-55-inch-qled-tv_hero-photo.jpg"
+    "image": "/e/l/el-55-inch-qled-tv_hero-photo.png"
   },
   {
     "sku": "el-streaming-media-stick",
@@ -422,7 +422,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Home & Entertainment/TV & Video",
-    "image": "/e/l/el-streaming-media-stick_hero-photo.jpg"
+    "image": "/e/l/el-streaming-media-stick_hero-photo.png"
   },
   {
     "sku": "el-mini-projector",
@@ -432,7 +432,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Home & Entertainment/TV & Video",
-    "image": "/e/l/el-mini-projector_hero-photo.jpg"
+    "image": "/e/l/el-mini-projector_hero-photo.png"
   },
   {
     "sku": "el-tv-wall-mount",
@@ -442,7 +442,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Home & Entertainment/TV & Video",
-    "image": "/e/l/el-tv-wall-mount_hero-photo.jpg"
+    "image": "/e/l/el-tv-wall-mount_hero-photo.png"
   },
   {
     "sku": "el-universal-remote",
@@ -452,7 +452,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Home & Entertainment/TV & Video",
-    "image": "/e/l/el-universal-remote_hero-photo.jpg"
+    "image": "/e/l/el-universal-remote_hero-photo.png"
   },
   {
     "sku": "el-20000mah-power-bank",
@@ -462,7 +462,7 @@
     "type": "configurable",
     "department": "Electronics",
     "category": "Home & Entertainment/Power & Cables",
-    "image": "/e/l/el-20000mah-power-bank_hero-photo.jpg",
+    "image": "/e/l/el-20000mah-power-bank_hero-photo.png",
     "variants": [
       "Black",
       "White",
@@ -477,7 +477,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Home & Entertainment/Power & Cables",
-    "image": "/e/l/el-65w-usb-c-charger_hero-photo.jpg"
+    "image": "/e/l/el-65w-usb-c-charger_hero-photo.png"
   },
   {
     "sku": "el-wireless-charging-pad",
@@ -487,7 +487,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Home & Entertainment/Power & Cables",
-    "image": "/e/l/el-wireless-charging-pad_hero-photo.jpg"
+    "image": "/e/l/el-wireless-charging-pad_hero-photo.png"
   },
   {
     "sku": "el-braided-usb-c-cable-2m",
@@ -497,7 +497,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Home & Entertainment/Power & Cables",
-    "image": "/e/l/el-braided-usb-c-cable-2m_hero-photo.jpg"
+    "image": "/e/l/el-braided-usb-c-cable-2m_hero-photo.png"
   },
   {
     "sku": "el-surge-protector-strip",
@@ -507,7 +507,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Home & Entertainment/Power & Cables",
-    "image": "/e/l/el-surge-protector-strip_hero-photo.jpg"
+    "image": "/e/l/el-surge-protector-strip_hero-photo.png"
   },
   {
     "sku": "el-smart-plug-twin-pack",
@@ -517,7 +517,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Home & Entertainment/Power & Cables",
-    "image": "/e/l/el-smart-plug-twin-pack_hero-photo.jpg"
+    "image": "/e/l/el-smart-plug-twin-pack_hero-photo.png"
   },
   {
     "sku": "el-belt-drive-turntable",
@@ -527,7 +527,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Audio/Turntables & Radio",
-    "image": "/e/l/el-belt-drive-turntable_hero-photo.jpg"
+    "image": "/e/l/el-belt-drive-turntable_hero-photo.png"
   },
   {
     "sku": "el-retro-dab-radio",
@@ -537,7 +537,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Audio/Turntables & Radio",
-    "image": "/e/l/el-retro-dab-radio_hero-photo.jpg"
+    "image": "/e/l/el-retro-dab-radio_hero-photo.png"
   },
   {
     "sku": "el-portable-cassette-player",
@@ -547,7 +547,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Audio/Turntables & Radio",
-    "image": "/e/l/el-portable-cassette-player_hero-photo.jpg"
+    "image": "/e/l/el-portable-cassette-player_hero-photo.png"
   },
   {
     "sku": "el-bluetooth-audio-receiver",
@@ -557,7 +557,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Audio/Turntables & Radio",
-    "image": "/e/l/el-bluetooth-audio-receiver_hero-photo.jpg"
+    "image": "/e/l/el-bluetooth-audio-receiver_hero-photo.png"
   },
   {
     "sku": "el-clock-radio",
@@ -567,7 +567,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Audio/Turntables & Radio",
-    "image": "/e/l/el-clock-radio_hero-photo.jpg"
+    "image": "/e/l/el-clock-radio_hero-photo.png"
   },
   {
     "sku": "el-karaoke-microphone",
@@ -577,7 +577,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Audio/Turntables & Radio",
-    "image": "/e/l/el-karaoke-microphone_hero-photo.jpg"
+    "image": "/e/l/el-karaoke-microphone_hero-photo.png"
   },
   {
     "sku": "el-27-inch-qhd-monitor",
@@ -587,7 +587,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Monitors & Printers",
-    "image": "/e/l/el-27-inch-qhd-monitor_hero-photo.jpg"
+    "image": "/e/l/el-27-inch-qhd-monitor_hero-photo.png"
   },
   {
     "sku": "el-24-inch-ips-monitor",
@@ -597,7 +597,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Monitors & Printers",
-    "image": "/e/l/el-24-inch-ips-monitor_hero-photo.jpg"
+    "image": "/e/l/el-24-inch-ips-monitor_hero-photo.png"
   },
   {
     "sku": "el-portable-usb-c-monitor",
@@ -607,7 +607,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Monitors & Printers",
-    "image": "/e/l/el-portable-usb-c-monitor_hero-photo.jpg"
+    "image": "/e/l/el-portable-usb-c-monitor_hero-photo.png"
   },
   {
     "sku": "el-inkjet-all-in-one-printer",
@@ -617,7 +617,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Monitors & Printers",
-    "image": "/e/l/el-inkjet-all-in-one-printer_hero-photo.jpg"
+    "image": "/e/l/el-inkjet-all-in-one-printer_hero-photo.png"
   },
   {
     "sku": "el-mono-laser-printer",
@@ -627,7 +627,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Monitors & Printers",
-    "image": "/e/l/el-mono-laser-printer_hero-photo.jpg"
+    "image": "/e/l/el-mono-laser-printer_hero-photo.png"
   },
   {
     "sku": "el-monitor-arm",
@@ -637,7 +637,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Monitors & Printers",
-    "image": "/e/l/el-monitor-arm_hero-photo.jpg"
+    "image": "/e/l/el-monitor-arm_hero-photo.png"
   },
   {
     "sku": "el-wi-fi-6-router",
@@ -647,7 +647,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Networking & Storage",
-    "image": "/e/l/el-wi-fi-6-router_hero-photo.jpg"
+    "image": "/e/l/el-wi-fi-6-router_hero-photo.png"
   },
   {
     "sku": "el-mesh-wi-fi-kit",
@@ -657,7 +657,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Networking & Storage",
-    "image": "/e/l/el-mesh-wi-fi-kit_hero-photo.jpg"
+    "image": "/e/l/el-mesh-wi-fi-kit_hero-photo.png"
   },
   {
     "sku": "el-usb-flash-drive-128gb",
@@ -667,7 +667,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Networking & Storage",
-    "image": "/e/l/el-usb-flash-drive-128gb_hero-photo.jpg"
+    "image": "/e/l/el-usb-flash-drive-128gb_hero-photo.png"
   },
   {
     "sku": "el-external-hard-drive-2tb",
@@ -677,7 +677,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Networking & Storage",
-    "image": "/e/l/el-external-hard-drive-2tb_hero-photo.jpg"
+    "image": "/e/l/el-external-hard-drive-2tb_hero-photo.png"
   },
   {
     "sku": "el-nas-2-bay-enclosure",
@@ -687,7 +687,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Networking & Storage",
-    "image": "/e/l/el-nas-2-bay-enclosure_hero-photo.jpg"
+    "image": "/e/l/el-nas-2-bay-enclosure_hero-photo.png"
   },
   {
     "sku": "el-ethernet-switch-8-port",
@@ -697,7 +697,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Computers/Networking & Storage",
-    "image": "/e/l/el-ethernet-switch-8-port_hero-photo.jpg"
+    "image": "/e/l/el-ethernet-switch-8-port_hero-photo.png"
   },
   {
     "sku": "el-clear-phone-case",
@@ -707,7 +707,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Phones & Wearables/Phone Accessories",
-    "image": "/e/l/el-clear-phone-case_hero-photo.jpg"
+    "image": "/e/l/el-clear-phone-case_hero-photo.png"
   },
   {
     "sku": "el-tempered-glass-screen-protector",
@@ -717,7 +717,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Phones & Wearables/Phone Accessories",
-    "image": "/e/l/el-tempered-glass-screen-protector_hero-photo.jpg"
+    "image": "/e/l/el-tempered-glass-screen-protector_hero-photo.png"
   },
   {
     "sku": "el-magnetic-car-charger",
@@ -727,7 +727,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Phones & Wearables/Phone Accessories",
-    "image": "/e/l/el-magnetic-car-charger_hero-photo.jpg"
+    "image": "/e/l/el-magnetic-car-charger_hero-photo.png"
   },
   {
     "sku": "el-selfie-stick-tripod",
@@ -737,7 +737,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Phones & Wearables/Phone Accessories",
-    "image": "/e/l/el-selfie-stick-tripod_hero-photo.jpg"
+    "image": "/e/l/el-selfie-stick-tripod_hero-photo.png"
   },
   {
     "sku": "el-phone-gimbal",
@@ -747,7 +747,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Phones & Wearables/Phone Accessories",
-    "image": "/e/l/el-phone-gimbal_hero-photo.jpg"
+    "image": "/e/l/el-phone-gimbal_hero-photo.png"
   },
   {
     "sku": "el-ring-light-with-stand",
@@ -757,7 +757,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Phones & Wearables/Phone Accessories",
-    "image": "/e/l/el-ring-light-with-stand_hero-photo.jpg"
+    "image": "/e/l/el-ring-light-with-stand_hero-photo.png"
   },
   {
     "sku": "el-mirrorless-camera-kit",
@@ -767,7 +767,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Cameras & Drones/Cameras",
-    "image": "/e/l/el-mirrorless-camera-kit_hero-photo.jpg"
+    "image": "/e/l/el-mirrorless-camera-kit_hero-photo.png"
   },
   {
     "sku": "el-action-camera",
@@ -777,7 +777,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Cameras & Drones/Cameras",
-    "image": "/e/l/el-action-camera_hero-photo.jpg"
+    "image": "/e/l/el-action-camera_hero-photo.png"
   },
   {
     "sku": "el-instant-film-camera",
@@ -787,7 +787,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Cameras & Drones/Cameras",
-    "image": "/e/l/el-instant-film-camera_hero-photo.jpg"
+    "image": "/e/l/el-instant-film-camera_hero-photo.png"
   },
   {
     "sku": "el-compact-vlogging-camera",
@@ -797,7 +797,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Cameras & Drones/Cameras",
-    "image": "/e/l/el-compact-vlogging-camera_hero-photo.jpg"
+    "image": "/e/l/el-compact-vlogging-camera_hero-photo.png"
   },
   {
     "sku": "el-camera-backpack",
@@ -807,7 +807,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Cameras & Drones/Cameras",
-    "image": "/e/l/el-camera-backpack_hero-photo.jpg"
+    "image": "/e/l/el-camera-backpack_hero-photo.png"
   },
   {
     "sku": "el-carbon-fibre-tripod",
@@ -817,7 +817,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Cameras & Drones/Cameras",
-    "image": "/e/l/el-carbon-fibre-tripod_hero-photo.jpg"
+    "image": "/e/l/el-carbon-fibre-tripod_hero-photo.png"
   },
   {
     "sku": "el-mini-folding-drone",
@@ -827,7 +827,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Cameras & Drones/Drones & Security",
-    "image": "/e/l/el-mini-folding-drone_hero-photo.jpg"
+    "image": "/e/l/el-mini-folding-drone_hero-photo.png"
   },
   {
     "sku": "el-kids-camera-drone",
@@ -837,7 +837,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Cameras & Drones/Drones & Security",
-    "image": "/e/l/el-kids-camera-drone_hero-photo.jpg"
+    "image": "/e/l/el-kids-camera-drone_hero-photo.png"
   },
   {
     "sku": "el-wi-fi-security-camera",
@@ -847,7 +847,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Cameras & Drones/Drones & Security",
-    "image": "/e/l/el-wi-fi-security-camera_hero-photo.jpg"
+    "image": "/e/l/el-wi-fi-security-camera_hero-photo.png"
   },
   {
     "sku": "el-video-doorbell",
@@ -857,7 +857,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Cameras & Drones/Drones & Security",
-    "image": "/e/l/el-video-doorbell_hero-photo.jpg"
+    "image": "/e/l/el-video-doorbell_hero-photo.png"
   },
   {
     "sku": "el-outdoor-spotlight-camera",
@@ -867,7 +867,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Cameras & Drones/Drones & Security",
-    "image": "/e/l/el-outdoor-spotlight-camera_hero-photo.jpg"
+    "image": "/e/l/el-outdoor-spotlight-camera_hero-photo.png"
   },
   {
     "sku": "el-smart-door-lock",
@@ -877,7 +877,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Cameras & Drones/Drones & Security",
-    "image": "/e/l/el-smart-door-lock_hero-photo.jpg"
+    "image": "/e/l/el-smart-door-lock_hero-photo.png"
   },
   {
     "sku": "el-wireless-game-controller",
@@ -887,7 +887,7 @@
     "type": "configurable",
     "department": "Electronics",
     "category": "Gaming/Gaming Gear",
-    "image": "/e/l/el-wireless-game-controller_hero-photo.jpg",
+    "image": "/e/l/el-wireless-game-controller_hero-photo.png",
     "variants": [
       "Black",
       "White",
@@ -902,7 +902,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Gaming/Gaming Gear",
-    "image": "/e/l/el-gaming-headset_hero-photo.jpg"
+    "image": "/e/l/el-gaming-headset_hero-photo.png"
   },
   {
     "sku": "el-rgb-gaming-mouse",
@@ -912,7 +912,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Gaming/Gaming Gear",
-    "image": "/e/l/el-rgb-gaming-mouse_hero-photo.jpg"
+    "image": "/e/l/el-rgb-gaming-mouse_hero-photo.png"
   },
   {
     "sku": "el-large-desk-mat",
@@ -922,7 +922,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Gaming/Gaming Gear",
-    "image": "/e/l/el-large-desk-mat_hero-photo.jpg"
+    "image": "/e/l/el-large-desk-mat_hero-photo.png"
   },
   {
     "sku": "el-racing-wheel-set",
@@ -932,7 +932,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Gaming/Gaming Gear",
-    "image": "/e/l/el-racing-wheel-set_hero-photo.jpg"
+    "image": "/e/l/el-racing-wheel-set_hero-photo.png"
   },
   {
     "sku": "el-handheld-retro-console",
@@ -942,7 +942,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Gaming/Gaming Gear",
-    "image": "/e/l/el-handheld-retro-console_hero-photo.jpg"
+    "image": "/e/l/el-handheld-retro-console_hero-photo.png"
   },
   {
     "sku": "el-smart-led-bulb-4-pack",
@@ -952,7 +952,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Home & Entertainment/Smart Home",
-    "image": "/e/l/el-smart-led-bulb-4-pack_hero-photo.jpg"
+    "image": "/e/l/el-smart-led-bulb-4-pack_hero-photo.png"
   },
   {
     "sku": "el-smart-thermostat",
@@ -962,7 +962,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Home & Entertainment/Smart Home",
-    "image": "/e/l/el-smart-thermostat_hero-photo.jpg"
+    "image": "/e/l/el-smart-thermostat_hero-photo.png"
   },
   {
     "sku": "el-robot-vacuum-cleaner",
@@ -972,7 +972,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Home & Entertainment/Smart Home",
-    "image": "/e/l/el-robot-vacuum-cleaner_hero-photo.jpg"
+    "image": "/e/l/el-robot-vacuum-cleaner_hero-photo.png"
   },
   {
     "sku": "el-smart-display-8-inch",
@@ -982,7 +982,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Home & Entertainment/Smart Home",
-    "image": "/e/l/el-smart-display-8-inch_hero-photo.jpg"
+    "image": "/e/l/el-smart-display-8-inch_hero-photo.png"
   },
   {
     "sku": "el-smart-led-strip",
@@ -992,7 +992,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Home & Entertainment/Smart Home",
-    "image": "/e/l/el-smart-led-strip_hero-photo.jpg"
+    "image": "/e/l/el-smart-led-strip_hero-photo.png"
   },
   {
     "sku": "el-motion-sensor",
@@ -1002,7 +1002,7 @@
     "type": "simple",
     "department": "Electronics",
     "category": "Home & Entertainment/Smart Home",
-    "image": "/e/l/el-motion-sensor_hero-photo.jpg"
+    "image": "/e/l/el-motion-sensor_hero-photo.png"
   },
   {
     "sku": "el-bundle-audio",
@@ -1010,7 +1010,7 @@
     "type": "bundle",
     "department": "Electronics",
     "category": "Audio",
-    "image": "/e/l/el-sport-neckband-earphones_hero-photo.jpg",
+    "image": "/e/l/el-sport-neckband-earphones_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1019,7 +1019,7 @@
     "type": "grouped",
     "department": "Electronics",
     "category": "Audio",
-    "image": "/e/l/el-sport-neckband-earphones_hero-photo.jpg",
+    "image": "/e/l/el-sport-neckband-earphones_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1028,7 +1028,7 @@
     "type": "bundle",
     "department": "Electronics",
     "category": "Computers",
-    "image": "/e/l/el-14-inch-ultrabook-laptop_hero-photo.jpg",
+    "image": "/e/l/el-14-inch-ultrabook-laptop_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1037,7 +1037,7 @@
     "type": "grouped",
     "department": "Electronics",
     "category": "Computers",
-    "image": "/e/l/el-14-inch-ultrabook-laptop_hero-photo.jpg",
+    "image": "/e/l/el-14-inch-ultrabook-laptop_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1046,7 +1046,7 @@
     "type": "bundle",
     "department": "Electronics",
     "category": "Phones & Wearables",
-    "image": "/e/l/el-compact-5g-smartphone_hero-photo.jpg",
+    "image": "/e/l/el-compact-5g-smartphone_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1055,7 +1055,7 @@
     "type": "grouped",
     "department": "Electronics",
     "category": "Phones & Wearables",
-    "image": "/e/l/el-compact-5g-smartphone_hero-photo.jpg",
+    "image": "/e/l/el-compact-5g-smartphone_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1064,7 +1064,7 @@
     "type": "bundle",
     "department": "Electronics",
     "category": "Home & Entertainment",
-    "image": "/e/l/el-43-inch-4k-smart-tv_hero-photo.jpg",
+    "image": "/e/l/el-43-inch-4k-smart-tv_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1073,7 +1073,7 @@
     "type": "grouped",
     "department": "Electronics",
     "category": "Home & Entertainment",
-    "image": "/e/l/el-43-inch-4k-smart-tv_hero-photo.jpg",
+    "image": "/e/l/el-43-inch-4k-smart-tv_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1082,7 +1082,7 @@
     "type": "bundle",
     "department": "Electronics",
     "category": "Cameras & Drones",
-    "image": "/e/l/el-mirrorless-camera-kit_hero-photo.jpg",
+    "image": "/e/l/el-mirrorless-camera-kit_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1091,7 +1091,7 @@
     "type": "grouped",
     "department": "Electronics",
     "category": "Cameras & Drones",
-    "image": "/e/l/el-mirrorless-camera-kit_hero-photo.jpg",
+    "image": "/e/l/el-mirrorless-camera-kit_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1100,7 +1100,7 @@
     "type": "bundle",
     "department": "Electronics",
     "category": "Gaming",
-    "image": "/e/l/el-gaming-headset_hero-photo.jpg",
+    "image": "/e/l/el-gaming-headset_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1109,7 +1109,7 @@
     "type": "grouped",
     "department": "Electronics",
     "category": "Gaming",
-    "image": "/e/l/el-gaming-headset_hero-photo.jpg",
+    "image": "/e/l/el-gaming-headset_hero-photo.png",
     "price": 0.0
   }
 ]
