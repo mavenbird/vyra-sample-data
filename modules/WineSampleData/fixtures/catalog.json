@@ -7,7 +7,7 @@
     "type": "configurable",
     "department": "Wine",
     "category": "Red Wine/Cabernet & Bordeaux Blends",
-    "image": "/w/n/wn-stonebridge-cabernet-sauvignon_hero-photo.jpg",
+    "image": "/w/n/wn-stonebridge-cabernet-sauvignon_hero-photo.png",
     "variants": [
       "375 ml",
       "750 ml",
@@ -22,7 +22,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Red Wine/Cabernet & Bordeaux Blends",
-    "image": "/w/n/wn-ridgeline-reserve-cabernet_hero-photo.jpg"
+    "image": "/w/n/wn-ridgeline-reserve-cabernet_hero-photo.png"
   },
   {
     "sku": "wn-valley-floor-bordeaux-blend",
@@ -32,7 +32,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Red Wine/Cabernet & Bordeaux Blends",
-    "image": "/w/n/wn-valley-floor-bordeaux-blend_hero-photo.jpg"
+    "image": "/w/n/wn-valley-floor-bordeaux-blend_hero-photo.png"
   },
   {
     "sku": "wn-old-oak-merlot",
@@ -42,7 +42,7 @@
     "type": "configurable",
     "department": "Wine",
     "category": "Red Wine/Cabernet & Bordeaux Blends",
-    "image": "/w/n/wn-old-oak-merlot_hero-photo.jpg",
+    "image": "/w/n/wn-old-oak-merlot_hero-photo.png",
     "variants": [
       "375 ml",
       "750 ml",
@@ -57,7 +57,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Red Wine/Cabernet & Bordeaux Blends",
-    "image": "/w/n/wn-hillcrest-cabernet-franc_hero-photo.jpg"
+    "image": "/w/n/wn-hillcrest-cabernet-franc_hero-photo.png"
   },
   {
     "sku": "wn-twin-rivers-red-blend",
@@ -67,7 +67,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Red Wine/Cabernet & Bordeaux Blends",
-    "image": "/w/n/wn-twin-rivers-red-blend_hero-photo.jpg"
+    "image": "/w/n/wn-twin-rivers-red-blend_hero-photo.png"
   },
   {
     "sku": "wn-coastal-fog-pinot-noir",
@@ -77,7 +77,7 @@
     "type": "configurable",
     "department": "Wine",
     "category": "Red Wine/Pinot Noir & Light Reds",
-    "image": "/w/n/wn-coastal-fog-pinot-noir_hero-photo.jpg",
+    "image": "/w/n/wn-coastal-fog-pinot-noir_hero-photo.png",
     "variants": [
       "375 ml",
       "750 ml",
@@ -92,7 +92,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Red Wine/Pinot Noir & Light Reds",
-    "image": "/w/n/wn-misty-slope-pinot-noir-reserve_hero-photo.jpg"
+    "image": "/w/n/wn-misty-slope-pinot-noir-reserve_hero-photo.png"
   },
   {
     "sku": "wn-garden-hill-gamay",
@@ -102,7 +102,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Red Wine/Pinot Noir & Light Reds",
-    "image": "/w/n/wn-garden-hill-gamay_hero-photo.jpg"
+    "image": "/w/n/wn-garden-hill-gamay_hero-photo.png"
   },
   {
     "sku": "wn-northfield-grenache",
@@ -112,7 +112,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Red Wine/Pinot Noir & Light Reds",
-    "image": "/w/n/wn-northfield-grenache_hero-photo.jpg"
+    "image": "/w/n/wn-northfield-grenache_hero-photo.png"
   },
   {
     "sku": "wn-little-vale-chilled-red",
@@ -122,7 +122,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Red Wine/Pinot Noir & Light Reds",
-    "image": "/w/n/wn-little-vale-chilled-red_hero-photo.jpg"
+    "image": "/w/n/wn-little-vale-chilled-red_hero-photo.png"
   },
   {
     "sku": "wn-copper-ridge-zinfandel",
@@ -132,7 +132,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Red Wine/Pinot Noir & Light Reds",
-    "image": "/w/n/wn-copper-ridge-zinfandel_hero-photo.jpg"
+    "image": "/w/n/wn-copper-ridge-zinfandel_hero-photo.png"
   },
   {
     "sku": "wn-red-earth-shiraz",
@@ -142,7 +142,7 @@
     "type": "configurable",
     "department": "Wine",
     "category": "Red Wine/Shiraz & Bold Reds",
-    "image": "/w/n/wn-red-earth-shiraz_hero-photo.jpg",
+    "image": "/w/n/wn-red-earth-shiraz_hero-photo.png",
     "variants": [
       "375 ml",
       "750 ml",
@@ -157,7 +157,7 @@
     "type": "configurable",
     "department": "Wine",
     "category": "Red Wine/Shiraz & Bold Reds",
-    "image": "/w/n/wn-sunbaked-malbec_hero-photo.jpg",
+    "image": "/w/n/wn-sunbaked-malbec_hero-photo.png",
     "variants": [
       "375 ml",
       "750 ml",
@@ -172,7 +172,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Red Wine/Shiraz & Bold Reds",
-    "image": "/w/n/wn-iron-gate-tempranillo_hero-photo.jpg"
+    "image": "/w/n/wn-iron-gate-tempranillo_hero-photo.png"
   },
   {
     "sku": "wn-highland-syrah",
@@ -182,7 +182,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Red Wine/Shiraz & Bold Reds",
-    "image": "/w/n/wn-highland-syrah_hero-photo.jpg"
+    "image": "/w/n/wn-highland-syrah_hero-photo.png"
   },
   {
     "sku": "wn-fireside-petite-sirah",
@@ -192,7 +192,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Red Wine/Shiraz & Bold Reds",
-    "image": "/w/n/wn-fireside-petite-sirah_hero-photo.jpg"
+    "image": "/w/n/wn-fireside-petite-sirah_hero-photo.png"
   },
   {
     "sku": "wn-terrace-sangiovese",
@@ -202,7 +202,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Red Wine/Shiraz & Bold Reds",
-    "image": "/w/n/wn-terrace-sangiovese_hero-photo.jpg"
+    "image": "/w/n/wn-terrace-sangiovese_hero-photo.png"
   },
   {
     "sku": "wn-golden-valley-chardonnay",
@@ -212,7 +212,7 @@
     "type": "configurable",
     "department": "Wine",
     "category": "White Wine/Chardonnay",
-    "image": "/w/n/wn-golden-valley-chardonnay_hero-photo.jpg",
+    "image": "/w/n/wn-golden-valley-chardonnay_hero-photo.png",
     "variants": [
       "375 ml",
       "750 ml",
@@ -227,7 +227,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "White Wine/Chardonnay",
-    "image": "/w/n/wn-lakeside-unoaked-chardonnay_hero-photo.jpg"
+    "image": "/w/n/wn-lakeside-unoaked-chardonnay_hero-photo.png"
   },
   {
     "sku": "wn-hilltop-reserve-chardonnay",
@@ -237,7 +237,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "White Wine/Chardonnay",
-    "image": "/w/n/wn-hilltop-reserve-chardonnay_hero-photo.jpg"
+    "image": "/w/n/wn-hilltop-reserve-chardonnay_hero-photo.png"
   },
   {
     "sku": "wn-chalk-hill-white-burgundy-style",
@@ -247,7 +247,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "White Wine/Chardonnay",
-    "image": "/w/n/wn-chalk-hill-white-burgundy-style_hero-photo.jpg"
+    "image": "/w/n/wn-chalk-hill-white-burgundy-style_hero-photo.png"
   },
   {
     "sku": "wn-sunny-fields-chardonnay",
@@ -257,7 +257,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "White Wine/Chardonnay",
-    "image": "/w/n/wn-sunny-fields-chardonnay_hero-photo.jpg"
+    "image": "/w/n/wn-sunny-fields-chardonnay_hero-photo.png"
   },
   {
     "sku": "wn-barrel-room-chardonnay",
@@ -267,7 +267,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "White Wine/Chardonnay",
-    "image": "/w/n/wn-barrel-room-chardonnay_hero-photo.jpg"
+    "image": "/w/n/wn-barrel-room-chardonnay_hero-photo.png"
   },
   {
     "sku": "wn-seabreeze-sauvignon-blanc",
@@ -277,7 +277,7 @@
     "type": "configurable",
     "department": "Wine",
     "category": "White Wine/Crisp Whites",
-    "image": "/w/n/wn-seabreeze-sauvignon-blanc_hero-photo.jpg",
+    "image": "/w/n/wn-seabreeze-sauvignon-blanc_hero-photo.png",
     "variants": [
       "375 ml",
       "750 ml",
@@ -292,7 +292,7 @@
     "type": "configurable",
     "department": "Wine",
     "category": "White Wine/Crisp Whites",
-    "image": "/w/n/wn-riverbend-pinot-grigio_hero-photo.jpg",
+    "image": "/w/n/wn-riverbend-pinot-grigio_hero-photo.png",
     "variants": [
       "375 ml",
       "750 ml",
@@ -307,7 +307,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "White Wine/Crisp Whites",
-    "image": "/w/n/wn-stone-terrace-riesling_hero-photo.jpg"
+    "image": "/w/n/wn-stone-terrace-riesling_hero-photo.png"
   },
   {
     "sku": "wn-harbour-albarino",
@@ -317,7 +317,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "White Wine/Crisp Whites",
-    "image": "/w/n/wn-harbour-albarino_hero-photo.jpg"
+    "image": "/w/n/wn-harbour-albarino_hero-photo.png"
   },
   {
     "sku": "wn-meadow-gruner-veltliner",
@@ -327,7 +327,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "White Wine/Crisp Whites",
-    "image": "/w/n/wn-meadow-gruner-veltliner_hero-photo.jpg"
+    "image": "/w/n/wn-meadow-gruner-veltliner_hero-photo.png"
   },
   {
     "sku": "wn-clearwater-vermentino",
@@ -337,7 +337,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "White Wine/Crisp Whites",
-    "image": "/w/n/wn-clearwater-vermentino_hero-photo.jpg"
+    "image": "/w/n/wn-clearwater-vermentino_hero-photo.png"
   },
   {
     "sku": "wn-orchard-gewurztraminer",
@@ -347,7 +347,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "White Wine/Aromatic Whites",
-    "image": "/w/n/wn-orchard-gewurztraminer_hero-photo.jpg"
+    "image": "/w/n/wn-orchard-gewurztraminer_hero-photo.png"
   },
   {
     "sku": "wn-blossom-viognier",
@@ -357,7 +357,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "White Wine/Aromatic Whites",
-    "image": "/w/n/wn-blossom-viognier_hero-photo.jpg"
+    "image": "/w/n/wn-blossom-viognier_hero-photo.png"
   },
   {
     "sku": "wn-sweet-valley-moscato",
@@ -367,7 +367,7 @@
     "type": "configurable",
     "department": "Wine",
     "category": "White Wine/Aromatic Whites",
-    "image": "/w/n/wn-sweet-valley-moscato_hero-photo.jpg",
+    "image": "/w/n/wn-sweet-valley-moscato_hero-photo.png",
     "variants": [
       "375 ml",
       "750 ml",
@@ -382,7 +382,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "White Wine/Aromatic Whites",
-    "image": "/w/n/wn-honeyfield-chenin-blanc_hero-photo.jpg"
+    "image": "/w/n/wn-honeyfield-chenin-blanc_hero-photo.png"
   },
   {
     "sku": "wn-garden-path-torrontes",
@@ -392,7 +392,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "White Wine/Aromatic Whites",
-    "image": "/w/n/wn-garden-path-torrontes_hero-photo.jpg"
+    "image": "/w/n/wn-garden-path-torrontes_hero-photo.png"
   },
   {
     "sku": "wn-amber-skin-contact-white",
@@ -402,7 +402,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "White Wine/Aromatic Whites",
-    "image": "/w/n/wn-amber-skin-contact-white_hero-photo.jpg"
+    "image": "/w/n/wn-amber-skin-contact-white_hero-photo.png"
   },
   {
     "sku": "wn-provence-style-dry-rose",
@@ -412,7 +412,7 @@
     "type": "configurable",
     "department": "Wine",
     "category": "Rose & Sparkling/Rose",
-    "image": "/w/n/wn-provence-style-dry-rose_hero-photo.jpg",
+    "image": "/w/n/wn-provence-style-dry-rose_hero-photo.png",
     "variants": [
       "375 ml",
       "750 ml",
@@ -427,7 +427,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Rose & Sparkling/Rose",
-    "image": "/w/n/wn-summer-garden-rose_hero-photo.jpg"
+    "image": "/w/n/wn-summer-garden-rose_hero-photo.png"
   },
   {
     "sku": "wn-sunset-grenache-rose",
@@ -437,7 +437,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Rose & Sparkling/Rose",
-    "image": "/w/n/wn-sunset-grenache-rose_hero-photo.jpg"
+    "image": "/w/n/wn-sunset-grenache-rose_hero-photo.png"
   },
   {
     "sku": "wn-blush-zinfandel",
@@ -447,7 +447,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Rose & Sparkling/Rose",
-    "image": "/w/n/wn-blush-zinfandel_hero-photo.jpg"
+    "image": "/w/n/wn-blush-zinfandel_hero-photo.png"
   },
   {
     "sku": "wn-rose-magnum-party-bottle",
@@ -457,7 +457,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Rose & Sparkling/Rose",
-    "image": "/w/n/wn-rose-magnum-party-bottle_hero-photo.jpg"
+    "image": "/w/n/wn-rose-magnum-party-bottle_hero-photo.png"
   },
   {
     "sku": "wn-sparkling-rose-brut",
@@ -467,7 +467,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Rose & Sparkling/Rose",
-    "image": "/w/n/wn-sparkling-rose-brut_hero-photo.jpg"
+    "image": "/w/n/wn-sparkling-rose-brut_hero-photo.png"
   },
   {
     "sku": "wn-traditional-method-brut",
@@ -477,7 +477,7 @@
     "type": "configurable",
     "department": "Wine",
     "category": "Rose & Sparkling/Sparkling",
-    "image": "/w/n/wn-traditional-method-brut_hero-photo.jpg",
+    "image": "/w/n/wn-traditional-method-brut_hero-photo.png",
     "variants": [
       "375 ml",
       "750 ml",
@@ -492,7 +492,7 @@
     "type": "configurable",
     "department": "Wine",
     "category": "Rose & Sparkling/Sparkling",
-    "image": "/w/n/wn-celebration-prosecco-style_hero-photo.jpg",
+    "image": "/w/n/wn-celebration-prosecco-style_hero-photo.png",
     "variants": [
       "375 ml",
       "750 ml",
@@ -507,7 +507,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Rose & Sparkling/Sparkling",
-    "image": "/w/n/wn-blanc-de-blancs-reserve_hero-photo.jpg"
+    "image": "/w/n/wn-blanc-de-blancs-reserve_hero-photo.png"
   },
   {
     "sku": "wn-sparkling-moscato",
@@ -517,7 +517,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Rose & Sparkling/Sparkling",
-    "image": "/w/n/wn-sparkling-moscato_hero-photo.jpg"
+    "image": "/w/n/wn-sparkling-moscato_hero-photo.png"
   },
   {
     "sku": "wn-cava-style-brut-nature",
@@ -527,7 +527,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Rose & Sparkling/Sparkling",
-    "image": "/w/n/wn-cava-style-brut-nature_hero-photo.jpg"
+    "image": "/w/n/wn-cava-style-brut-nature_hero-photo.png"
   },
   {
     "sku": "wn-mini-sparkling-4-pack",
@@ -537,7 +537,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Rose & Sparkling/Sparkling",
-    "image": "/w/n/wn-mini-sparkling-4-pack_hero-photo.jpg"
+    "image": "/w/n/wn-mini-sparkling-4-pack_hero-photo.png"
   },
   {
     "sku": "wn-tawny-port-style-10-year",
@@ -547,7 +547,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Fortified & Dessert/Fortified",
-    "image": "/w/n/wn-tawny-port-style-10-year_hero-photo.jpg"
+    "image": "/w/n/wn-tawny-port-style-10-year_hero-photo.png"
   },
   {
     "sku": "wn-ruby-port-style",
@@ -557,7 +557,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Fortified & Dessert/Fortified",
-    "image": "/w/n/wn-ruby-port-style_hero-photo.jpg"
+    "image": "/w/n/wn-ruby-port-style_hero-photo.png"
   },
   {
     "sku": "wn-fino-dry-sherry-style",
@@ -567,7 +567,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Fortified & Dessert/Fortified",
-    "image": "/w/n/wn-fino-dry-sherry-style_hero-photo.jpg"
+    "image": "/w/n/wn-fino-dry-sherry-style_hero-photo.png"
   },
   {
     "sku": "wn-cream-sherry-style",
@@ -577,7 +577,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Fortified & Dessert/Fortified",
-    "image": "/w/n/wn-cream-sherry-style_hero-photo.jpg"
+    "image": "/w/n/wn-cream-sherry-style_hero-photo.png"
   },
   {
     "sku": "wn-madeira-style-reserve",
@@ -587,7 +587,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Fortified & Dessert/Fortified",
-    "image": "/w/n/wn-madeira-style-reserve_hero-photo.jpg"
+    "image": "/w/n/wn-madeira-style-reserve_hero-photo.png"
   },
   {
     "sku": "wn-sweet-vermouth",
@@ -597,7 +597,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Fortified & Dessert/Fortified",
-    "image": "/w/n/wn-sweet-vermouth_hero-photo.jpg"
+    "image": "/w/n/wn-sweet-vermouth_hero-photo.png"
   },
   {
     "sku": "wn-late-harvest-riesling",
@@ -607,7 +607,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Fortified & Dessert/Dessert Wine",
-    "image": "/w/n/wn-late-harvest-riesling_hero-photo.jpg"
+    "image": "/w/n/wn-late-harvest-riesling_hero-photo.png"
   },
   {
     "sku": "wn-ice-wine-style",
@@ -617,7 +617,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Fortified & Dessert/Dessert Wine",
-    "image": "/w/n/wn-ice-wine-style_hero-photo.jpg"
+    "image": "/w/n/wn-ice-wine-style_hero-photo.png"
   },
   {
     "sku": "wn-botrytis-semillon",
@@ -627,7 +627,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Fortified & Dessert/Dessert Wine",
-    "image": "/w/n/wn-botrytis-semillon_hero-photo.jpg"
+    "image": "/w/n/wn-botrytis-semillon_hero-photo.png"
   },
   {
     "sku": "wn-muscat-dessert-wine",
@@ -637,7 +637,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Fortified & Dessert/Dessert Wine",
-    "image": "/w/n/wn-muscat-dessert-wine_hero-photo.jpg"
+    "image": "/w/n/wn-muscat-dessert-wine_hero-photo.png"
   },
   {
     "sku": "wn-red-dessert-wine",
@@ -647,7 +647,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Fortified & Dessert/Dessert Wine",
-    "image": "/w/n/wn-red-dessert-wine_hero-photo.jpg"
+    "image": "/w/n/wn-red-dessert-wine_hero-photo.png"
   },
   {
     "sku": "wn-dessert-wine-trio",
@@ -657,7 +657,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Fortified & Dessert/Dessert Wine",
-    "image": "/w/n/wn-dessert-wine-trio_hero-photo.jpg"
+    "image": "/w/n/wn-dessert-wine-trio_hero-photo.png"
   },
   {
     "sku": "wn-alcohol-free-sparkling-white",
@@ -667,7 +667,7 @@
     "type": "configurable",
     "department": "Wine",
     "category": "Low & No Alcohol/Alcohol-Free",
-    "image": "/w/n/wn-alcohol-free-sparkling-white_hero-photo.jpg",
+    "image": "/w/n/wn-alcohol-free-sparkling-white_hero-photo.png",
     "variants": [
       "Single",
       "3-Pack",
@@ -682,7 +682,7 @@
     "type": "configurable",
     "department": "Wine",
     "category": "Low & No Alcohol/Alcohol-Free",
-    "image": "/w/n/wn-alcohol-free-red_hero-photo.jpg",
+    "image": "/w/n/wn-alcohol-free-red_hero-photo.png",
     "variants": [
       "Single",
       "3-Pack",
@@ -697,7 +697,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Low & No Alcohol/Alcohol-Free",
-    "image": "/w/n/wn-alcohol-free-rose_hero-photo.jpg"
+    "image": "/w/n/wn-alcohol-free-rose_hero-photo.png"
   },
   {
     "sku": "wn-low-alcohol-spritz",
@@ -707,7 +707,7 @@
     "type": "configurable",
     "department": "Wine",
     "category": "Low & No Alcohol/Alcohol-Free",
-    "image": "/w/n/wn-low-alcohol-spritz_hero-photo.jpg",
+    "image": "/w/n/wn-low-alcohol-spritz_hero-photo.png",
     "variants": [
       "Single",
       "3-Pack",
@@ -722,7 +722,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Low & No Alcohol/Alcohol-Free",
-    "image": "/w/n/wn-sparkling-grape-juice_hero-photo.jpg"
+    "image": "/w/n/wn-sparkling-grape-juice_hero-photo.png"
   },
   {
     "sku": "wn-alcohol-free-sangria",
@@ -732,7 +732,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Low & No Alcohol/Alcohol-Free",
-    "image": "/w/n/wn-alcohol-free-sangria_hero-photo.jpg"
+    "image": "/w/n/wn-alcohol-free-sangria_hero-photo.png"
   },
   {
     "sku": "wn-mixed-red-case",
@@ -742,7 +742,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Gifts & Cases/Mixed Cases",
-    "image": "/w/n/wn-mixed-red-case_hero-photo.jpg"
+    "image": "/w/n/wn-mixed-red-case_hero-photo.png"
   },
   {
     "sku": "wn-mixed-white-case",
@@ -752,7 +752,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Gifts & Cases/Mixed Cases",
-    "image": "/w/n/wn-mixed-white-case_hero-photo.jpg"
+    "image": "/w/n/wn-mixed-white-case_hero-photo.png"
   },
   {
     "sku": "wn-summer-rose-case",
@@ -762,7 +762,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Gifts & Cases/Mixed Cases",
-    "image": "/w/n/wn-summer-rose-case_hero-photo.jpg"
+    "image": "/w/n/wn-summer-rose-case_hero-photo.png"
   },
   {
     "sku": "wn-discovery-mixed-case",
@@ -772,7 +772,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Gifts & Cases/Mixed Cases",
-    "image": "/w/n/wn-discovery-mixed-case_hero-photo.jpg"
+    "image": "/w/n/wn-discovery-mixed-case_hero-photo.png"
   },
   {
     "sku": "wn-sparkling-celebration-case",
@@ -782,7 +782,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Gifts & Cases/Mixed Cases",
-    "image": "/w/n/wn-sparkling-celebration-case_hero-photo.jpg"
+    "image": "/w/n/wn-sparkling-celebration-case_hero-photo.png"
   },
   {
     "sku": "wn-everyday-value-case",
@@ -792,7 +792,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Gifts & Cases/Mixed Cases",
-    "image": "/w/n/wn-everyday-value-case_hero-photo.jpg"
+    "image": "/w/n/wn-everyday-value-case_hero-photo.png"
   },
   {
     "sku": "wn-red-wine-gift-box",
@@ -802,7 +802,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Gifts & Cases/Gift Sets",
-    "image": "/w/n/wn-red-wine-gift-box_hero-photo.jpg"
+    "image": "/w/n/wn-red-wine-gift-box_hero-photo.png"
   },
   {
     "sku": "wn-wine-and-cheese-hamper",
@@ -812,7 +812,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Gifts & Cases/Gift Sets",
-    "image": "/w/n/wn-wine-and-cheese-hamper_hero-photo.jpg"
+    "image": "/w/n/wn-wine-and-cheese-hamper_hero-photo.png"
   },
   {
     "sku": "wn-sparkling-and-flutes-gift-set",
@@ -822,7 +822,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Gifts & Cases/Gift Sets",
-    "image": "/w/n/wn-sparkling-and-flutes-gift-set_hero-photo.jpg"
+    "image": "/w/n/wn-sparkling-and-flutes-gift-set_hero-photo.png"
   },
   {
     "sku": "wn-wine-and-chocolate-gift-set",
@@ -832,7 +832,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Gifts & Cases/Gift Sets",
-    "image": "/w/n/wn-wine-and-chocolate-gift-set_hero-photo.jpg"
+    "image": "/w/n/wn-wine-and-chocolate-gift-set_hero-photo.png"
   },
   {
     "sku": "wn-duo-red-and-white-gift-box",
@@ -842,7 +842,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Gifts & Cases/Gift Sets",
-    "image": "/w/n/wn-duo-red-and-white-gift-box_hero-photo.jpg"
+    "image": "/w/n/wn-duo-red-and-white-gift-box_hero-photo.png"
   },
   {
     "sku": "wn-personalised-wine-gift-bag",
@@ -852,7 +852,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Gifts & Cases/Gift Sets",
-    "image": "/w/n/wn-personalised-wine-gift-bag_hero-photo.jpg"
+    "image": "/w/n/wn-personalised-wine-gift-bag_hero-photo.png"
   },
   {
     "sku": "wn-bordeaux-wine-glasses-set",
@@ -862,7 +862,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Accessories/Glassware",
-    "image": "/w/n/wn-bordeaux-wine-glasses-set_hero-photo.jpg"
+    "image": "/w/n/wn-bordeaux-wine-glasses-set_hero-photo.png"
   },
   {
     "sku": "wn-white-wine-glasses-set",
@@ -872,7 +872,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Accessories/Glassware",
-    "image": "/w/n/wn-white-wine-glasses-set_hero-photo.jpg"
+    "image": "/w/n/wn-white-wine-glasses-set_hero-photo.png"
   },
   {
     "sku": "wn-champagne-flutes-pair",
@@ -882,7 +882,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Accessories/Glassware",
-    "image": "/w/n/wn-champagne-flutes-pair_hero-photo.jpg"
+    "image": "/w/n/wn-champagne-flutes-pair_hero-photo.png"
   },
   {
     "sku": "wn-stemless-wine-tumblers",
@@ -892,7 +892,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Accessories/Glassware",
-    "image": "/w/n/wn-stemless-wine-tumblers_hero-photo.jpg"
+    "image": "/w/n/wn-stemless-wine-tumblers_hero-photo.png"
   },
   {
     "sku": "wn-crystal-wine-decanter",
@@ -902,7 +902,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Accessories/Glassware",
-    "image": "/w/n/wn-crystal-wine-decanter_hero-photo.jpg"
+    "image": "/w/n/wn-crystal-wine-decanter_hero-photo.png"
   },
   {
     "sku": "wn-aerating-pourer",
@@ -912,7 +912,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Accessories/Glassware",
-    "image": "/w/n/wn-aerating-pourer_hero-photo.jpg"
+    "image": "/w/n/wn-aerating-pourer_hero-photo.png"
   },
   {
     "sku": "wn-waiters-friend-corkscrew",
@@ -922,7 +922,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Accessories/Openers & Tools",
-    "image": "/w/n/wn-waiters-friend-corkscrew_hero-photo.jpg"
+    "image": "/w/n/wn-waiters-friend-corkscrew_hero-photo.png"
   },
   {
     "sku": "wn-electric-wine-opener",
@@ -932,7 +932,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Accessories/Openers & Tools",
-    "image": "/w/n/wn-electric-wine-opener_hero-photo.jpg"
+    "image": "/w/n/wn-electric-wine-opener_hero-photo.png"
   },
   {
     "sku": "wn-vacuum-wine-stopper-set",
@@ -942,7 +942,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Accessories/Openers & Tools",
-    "image": "/w/n/wn-vacuum-wine-stopper-set_hero-photo.jpg"
+    "image": "/w/n/wn-vacuum-wine-stopper-set_hero-photo.png"
   },
   {
     "sku": "wn-champagne-stopper",
@@ -952,7 +952,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Accessories/Openers & Tools",
-    "image": "/w/n/wn-champagne-stopper_hero-photo.jpg"
+    "image": "/w/n/wn-champagne-stopper_hero-photo.png"
   },
   {
     "sku": "wn-foil-cutter",
@@ -962,7 +962,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Accessories/Openers & Tools",
-    "image": "/w/n/wn-foil-cutter_hero-photo.jpg"
+    "image": "/w/n/wn-foil-cutter_hero-photo.png"
   },
   {
     "sku": "wn-drip-ring-set",
@@ -972,7 +972,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Accessories/Openers & Tools",
-    "image": "/w/n/wn-drip-ring-set_hero-photo.jpg"
+    "image": "/w/n/wn-drip-ring-set_hero-photo.png"
   },
   {
     "sku": "wn-countertop-wine-rack",
@@ -982,7 +982,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Accessories/Storage & Serving",
-    "image": "/w/n/wn-countertop-wine-rack_hero-photo.jpg"
+    "image": "/w/n/wn-countertop-wine-rack_hero-photo.png"
   },
   {
     "sku": "wn-dual-zone-wine-fridge",
@@ -992,7 +992,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Accessories/Storage & Serving",
-    "image": "/w/n/wn-dual-zone-wine-fridge_hero-photo.jpg"
+    "image": "/w/n/wn-dual-zone-wine-fridge_hero-photo.png"
   },
   {
     "sku": "wn-wine-cooler-sleeve",
@@ -1002,7 +1002,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Accessories/Storage & Serving",
-    "image": "/w/n/wn-wine-cooler-sleeve_hero-photo.jpg"
+    "image": "/w/n/wn-wine-cooler-sleeve_hero-photo.png"
   },
   {
     "sku": "wn-stainless-ice-bucket",
@@ -1012,7 +1012,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Accessories/Storage & Serving",
-    "image": "/w/n/wn-stainless-ice-bucket_hero-photo.jpg"
+    "image": "/w/n/wn-stainless-ice-bucket_hero-photo.png"
   },
   {
     "sku": "wn-leather-wine-carrier",
@@ -1022,7 +1022,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Accessories/Storage & Serving",
-    "image": "/w/n/wn-leather-wine-carrier_hero-photo.jpg"
+    "image": "/w/n/wn-leather-wine-carrier_hero-photo.png"
   },
   {
     "sku": "wn-wine-tasting-journal",
@@ -1032,7 +1032,7 @@
     "type": "simple",
     "department": "Wine",
     "category": "Accessories/Storage & Serving",
-    "image": "/w/n/wn-wine-tasting-journal_hero-photo.jpg"
+    "image": "/w/n/wn-wine-tasting-journal_hero-photo.png"
   },
   {
     "sku": "wn-bundle-red-wine",
@@ -1040,7 +1040,7 @@
     "type": "bundle",
     "department": "Wine",
     "category": "Red Wine",
-    "image": "/w/n/wn-ridgeline-reserve-cabernet_hero-photo.jpg",
+    "image": "/w/n/wn-ridgeline-reserve-cabernet_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1049,7 +1049,7 @@
     "type": "grouped",
     "department": "Wine",
     "category": "Red Wine",
-    "image": "/w/n/wn-ridgeline-reserve-cabernet_hero-photo.jpg",
+    "image": "/w/n/wn-ridgeline-reserve-cabernet_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1058,7 +1058,7 @@
     "type": "bundle",
     "department": "Wine",
     "category": "White Wine",
-    "image": "/w/n/wn-lakeside-unoaked-chardonnay_hero-photo.jpg",
+    "image": "/w/n/wn-lakeside-unoaked-chardonnay_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1067,7 +1067,7 @@
     "type": "grouped",
     "department": "Wine",
     "category": "White Wine",
-    "image": "/w/n/wn-lakeside-unoaked-chardonnay_hero-photo.jpg",
+    "image": "/w/n/wn-lakeside-unoaked-chardonnay_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1076,7 +1076,7 @@
     "type": "bundle",
     "department": "Wine",
     "category": "Rose & Sparkling",
-    "image": "/w/n/wn-summer-garden-rose_hero-photo.jpg",
+    "image": "/w/n/wn-summer-garden-rose_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1085,7 +1085,7 @@
     "type": "grouped",
     "department": "Wine",
     "category": "Rose & Sparkling",
-    "image": "/w/n/wn-summer-garden-rose_hero-photo.jpg",
+    "image": "/w/n/wn-summer-garden-rose_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1094,7 +1094,7 @@
     "type": "bundle",
     "department": "Wine",
     "category": "Fortified & Dessert",
-    "image": "/w/n/wn-tawny-port-style-10-year_hero-photo.jpg",
+    "image": "/w/n/wn-tawny-port-style-10-year_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1103,7 +1103,7 @@
     "type": "grouped",
     "department": "Wine",
     "category": "Fortified & Dessert",
-    "image": "/w/n/wn-tawny-port-style-10-year_hero-photo.jpg",
+    "image": "/w/n/wn-tawny-port-style-10-year_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1112,7 +1112,7 @@
     "type": "bundle",
     "department": "Wine",
     "category": "Low & No Alcohol",
-    "image": "/w/n/wn-alcohol-free-rose_hero-photo.jpg",
+    "image": "/w/n/wn-alcohol-free-rose_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1121,7 +1121,7 @@
     "type": "grouped",
     "department": "Wine",
     "category": "Low & No Alcohol",
-    "image": "/w/n/wn-alcohol-free-rose_hero-photo.jpg",
+    "image": "/w/n/wn-alcohol-free-rose_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1130,7 +1130,7 @@
     "type": "bundle",
     "department": "Wine",
     "category": "Gifts & Cases",
-    "image": "/w/n/wn-mixed-red-case_hero-photo.jpg",
+    "image": "/w/n/wn-mixed-red-case_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1139,7 +1139,7 @@
     "type": "grouped",
     "department": "Wine",
     "category": "Gifts & Cases",
-    "image": "/w/n/wn-mixed-red-case_hero-photo.jpg",
+    "image": "/w/n/wn-mixed-red-case_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1148,7 +1148,7 @@
     "type": "bundle",
     "department": "Wine",
     "category": "Accessories",
-    "image": "/w/n/wn-bordeaux-wine-glasses-set_hero-photo.jpg",
+    "image": "/w/n/wn-bordeaux-wine-glasses-set_hero-photo.png",
     "price": 0.0
   },
   {
@@ -1157,7 +1157,7 @@
     "type": "grouped",
     "department": "Wine",
     "category": "Accessories",
-    "image": "/w/n/wn-bordeaux-wine-glasses-set_hero-photo.jpg",
+    "image": "/w/n/wn-bordeaux-wine-glasses-set_hero-photo.png",
     "price": 0.0
   }
 ]
